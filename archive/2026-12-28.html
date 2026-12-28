@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球 IoT 市场每日资讯简报</title>
+<style>
+:root{
+--navy:#0e2438; --navy2:#1b3b56; --accent:#3d7ea6; --accent2:#6aa6c8;
+--ink:#1c2b36; --muted:#5b6b78; --line:#dde4ea; --gray:#f4f6f8; --white:#fff;
+--star:#b07d2b; --a:#1f7a4d; --b:#3d7ea6; --c:#8a6d3b; --d:#8c3a3a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gray);color:var(--ink);
+font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
+a{color:var(--navy2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+.masthead{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:34px 0 26px}
+.masthead .kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);margin:0 0 10px}
+.masthead h1{margin:0 0 8px;font-size:30px;line-height:1.35;font-weight:600;letter-spacing:.01em}
+.masthead .sub{margin:0;color:#c8d6e2;font-size:14px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:22px}
+.meta div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:9px 12px}
+.meta dt{font-size:11px;letter-spacing:.06em;color:#9db6c9;margin:0 0 3px}
+.meta dd{margin:0;font-size:13px;color:#fff;line-height:1.5;word-break:break-word}
+.toolbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);
+backdrop-filter:blur(6px)}
+.toolbar .inner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0}
+#q{flex:1 1 260px;min-width:180px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;font-size:14px;background:#fff;color:var(--ink)}
+#q:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(61,126,166,.14)}
+.filters{display:flex;gap:6px}
+.filters button{border:1px solid var(--line);background:#fff;color:var(--muted);font-size:12px;padding:7px 11px;border-radius:6px;cursor:pointer}
+.filters button.on{background:var(--navy2);color:#fff;border-color:var(--navy2)}
+.btn{border:1px solid var(--line);background:#fff;color:var(--navy2);font-size:13px;padding:8px 13px;border-radius:6px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.hits{font-size:12px;color:var(--muted);min-width:76px}
+.layout{display:grid;grid-template-columns:236px minmax(0,1fr);gap:28px;padding:28px 0 60px;align-items:start}
+nav.toc{position:sticky;top:64px;max-height:calc(100vh - 90px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 10px}
+nav.toc h4{margin:0 0 8px;padding:0 8px;font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:600}
+nav.toc a{display:block;padding:6px 8px;font-size:13px;color:var(--navy2);border-left:2px solid transparent;border-radius:0 4px 4px 0}
+nav.toc a:hover{background:var(--gray);text-decoration:none}
+nav.toc a.active{border-left-color:var(--accent);background:#eef4f8;color:var(--navy);font-weight:600}
+nav.toc .grp{margin:10px 8px 4px;font-size:11px;color:#93a3b0;letter-spacing:.08em}
+main{min-width:0}
+section.sec{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:22px;overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbfcfd,#f4f7fa)}
+.sec-head h2{margin:0;font-size:17px;font-weight:600;color:var(--navy);flex:1;line-height:1.4}
+.sec-head .num{font-size:11px;color:var(--accent);border:1px solid #cfe0ea;background:#f2f8fb;border-radius:4px;padding:2px 7px;letter-spacing:.04em}
+.toggle{border:none;background:none;color:var(--muted);font-size:12px;cursor:pointer;padding:2px 4px}
+.toggle:hover{color:var(--accent)}
+.sec-body{padding:6px 18px 18px}
+.sec.collapsed .sec-body{display:none}
+.sec-body>p{color:#33454f}
+.item{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;padding:14px 16px;margin:14px 0;background:#fff}
+.item h3{margin:0 0 8px;font-size:15.5px;font-weight:600;line-height:1.5;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chips span{font-size:11.5px;color:var(--muted);background:var(--gray);border:1px solid var(--line);border-radius:4px;padding:2px 7px;line-height:1.6}
+.chips .stars{color:var(--star);background:#fdf7ec;border-color:#f0e2c4}
+.chips .conf{font-weight:700}
+.chips .conf.a{color:var(--a);border-color:#bfe0cf;background:#f0faf5}
+.chips .conf.b{color:var(--b);border-color:#c9dfeb;background:#eff7fb}
+.chips .conf.c{color:var(--c);border-color:#e6d9bd;background:#fdf9ef}
+.chips .conf.d{color:var(--d);border-color:#e8c9c9;background:#fdf1f1}
+.fact{margin:0 0 10px;color:#22323d}
+.spec{margin:0 0 10px;padding-left:18px;color:var(--muted);font-size:13.5px}
+.spec li{margin:2px 0}
+.impact,.watch{background:var(--gray);border-radius:6px;padding:9px 12px;margin:8px 0}
+.impact h4,.watch h4{margin:0 0 4px;font-size:12px;letter-spacing:.06em;color:var(--accent);font-weight:600}
+.impact p,.watch p{margin:0;font-size:13.5px;color:#2b3d49}
+.src{font-size:12px;color:var(--muted);margin-top:8px;word-break:break-all}
+.src a{color:var(--accent)}
+.empty{color:var(--muted);font-size:13.5px;background:var(--gray);border:1px dashed var(--line);border-radius:6px;padding:12px 14px;margin:12px 0}
+.chart{margin:16px 0;border:1px solid var(--line);border-radius:6px;padding:12px;background:#fff}
+.chart svg{width:100%;height:auto;display:block}
+.cap{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.cap b{color:var(--navy2);font-weight:600}
+table.chart-table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:13px}
+table.chart-table th,table.chart-table td{border:1px solid var(--line);padding:7px 10px;text-align:left}
+table.chart-table th{background:var(--gray);color:var(--navy);font-weight:600}
+table.dt{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
+table.dt th,table.dt td{border:1px solid var(--line);padding:8px 10px}
+table.dt th{background:var(--gray);color:var(--navy);text-align:left;font-weight:600}
+.note{border-left:3px solid var(--accent);background:#f2f8fb;padding:10px 14px;margin:12px 0;font-size:13.5px;color:#2b3d49}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;background:#eef4f8;color:var(--navy2);border:1px solid #d5e4ec;margin-right:4px}
+h3.sub-h{margin:18px 0 6px;font-size:14.5px;color:var(--navy);font-weight:600}
+footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;line-height:1.8}
+@media (max-width:1000px){
+.layout{grid-template-columns:1fr;gap:18px}
+nav.toc{position:static;max-height:none;display:none}
+.masthead h1{font-size:23px}
+}
+.audit{margin:12px 0 0;padding:7px 10px;border-left:3px solid var(--line);background:#fafbfc;color:var(--muted);font-size:12.5px;line-height:1.6;border-radius:0 4px 4px 0}
+@media print{
+@page{size:A4;margin:14mm}
+body{background:#fff}
+.toolbar,nav.toc,.toggle,#top{display:none !important}
+.layout{display:block;padding:0}
+section.sec{border:1px solid #ccc;page-break-inside:auto;margin-bottom:14px}
+.sec-body{display:block !important}
+.sec-head{page-break-after:avoid;break-after:avoid}
+.item{page-break-inside:auto;break-inside:auto}
+.item .impact,.item .watch,.item .src,.item h3,.item .chips{page-break-inside:avoid;break-inside:avoid}
+.audit{background:#fff;color:#333;border-left-color:#999}
+h3.sub-h,table.dt,.chart,table.chart-table{page-break-inside:avoid;break-inside:avoid}
+.masthead{background:#fff;color:#000;border-bottom:2px solid #0e2438;padding:0 0 14px}
+.masthead .kick{color:#3d7ea6}
+.masthead h1,.masthead .sub{color:#000}
+.meta div{background:#fff;border-color:#ccc}
+.meta dt{color:#555}
+.meta dd{color:#000}
+a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div id="top"></div>
+<header class="masthead">
+<div class="wrap">
+<p class="kick">Global IoT Competitive Intelligence</p>
+<h1>全球 IoT 市场每日资讯简报</h1>
+<p class="sub">2026-12-28 · 六大品类 · 48 小时新品 / 30 天研究报告 / 7 天动态</p>
+<dl class="meta">
+<div><dt>生成时间</dt><dd>2026-12-28 10:15 CST</dd></div>
+<div><dt>数据截止</dt><dd>2026-12-28 09:50 CST</dd></div>
+<div><dt>时区</dt><dd>Asia/Shanghai（UTC+8）</dd></div>
+<div><dt>时间窗口</dt><dd>新品 48h：2026-12-26 09:50 — 2026-12-28 09:50；动态 7d：2026-12-21 — 2026-12-28；研究报告 30d：2026-11-28 — 2026-12-28</dd></div>
+<div><dt>报告版本</dt><dd>v1.0</dd></div>
+<div><dt>口径说明</dt><dd>一手官方优先；份额/价格均注口径；付费报告仅引用公开摘要；“近期观察”＝早于 48h 但仍在 30 天内有战略意义；海外假期与 CES 前静默期已计入检索判断</dd></div>
+</dl>
+</div>
+</header>
+<div class="toolbar">
+<div class="wrap inner">
+<input id="q" type="search" placeholder="搜索关键词：企业 / 型号 / 事件类型 / 地区…" autocomplete="off">
+<div class="filters" id="confFilters">
+<button data-conf="all" class="on">全部</button>
+<button data-conf="A">A 级</button>
+<button data-conf="B">B 级</button>
+<button data-conf="C">C 级</button>
+<button data-conf="D">D 级</button>
+</div>
+<span class="hits" id="hits"></span>
+<button class="btn" onclick="window.print()">打印 / 存 PDF</button>
+<a class="btn" href="#top">回到顶部</a>
+</div>
+</div>
+<div class="wrap layout">
+<nav class="toc" aria-label="目录">
+<h4>目录</h4>
+<div class="grp">概览</div>
+<a href="#summary">执行摘要</a>
+<div class="grp">六大品类</div>
+<a href="#cat-lock">智能门锁</a>
+<a href="#cat-speaker">智能音箱</a>
+<a href="#cat-broadband">无线宽带</a>
+<a href="#cat-router">家庭路由器</a>
+<a href="#cat-auto">车载通信</a>
+<a href="#cat-module">通信模组及芯片</a>
+<div class="grp">研究与竞争</div>
+<a href="#research">市场研究报告</a>
+<a href="#players">企业动态</a>
+<a href="#policy">标准与监管</a>
+<div class="grp">分析</div>
+<a href="#chain">产业链与洞察</a>
+<a href="#watchlist">观察清单</a>
+<div class="grp">附录</div>
+<a href="#gaps">信息缺口</a>
+</nav>
+<main id="content">
+<section class="sec" id="summary">
+<div class="sec-head"><span class="num">01</span><h2>执行摘要</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<div class="note"><strong>本轮 48 小时窗口内只有 1 起“正式发布”与 1 起“开始销售”</strong>：上海海思 12-26 发布 RISC-V 穿戴芯片 Hi3322V，GL.iNet 12-26 在国内开卖首款原生 Mesh 套装云帆 V7。圣诞假期叠加 CES 2027（1 月 6–9 日）前静默期，六品类硬件终端无合规新品——这是节奏，不是需求消失。以下 5 条是当日真正值得记录的变化，其中 3 条带政策或成本含义。</div>
+<ul class="spec">
+<li><strong>智能门锁：苹果把自己的货架变成了 Matter 的背书。</strong>Apple Home Collection 12-16 在美加 Apple Store 开售，其中 LG Smart Deadbolt Lock 起价 349.95 美元，支持 Matter 与 Aliro，UWB 无感开门、本地运行。锁厂进 Apple 渠道的门槛从“协议兼容”升级为“联合设计 + 隐私合规”。</li>
+<li><strong>监管：UWB 规则松绑成了 Aliro 落地的前置条件。</strong>FCC 的 UWB 规则现代化 NPRM 回复意见 2027-01-04 截止；CSA 12-17 白皮书直指“逐案豁免”拖慢智能锁上市。规则比芯片更卡节奏。</li>
+<li><strong>成本：模组涨价不是需求旺，是内存贵。</strong>Counterpoint 2026Q3 全球蜂窝物联网模组出货 +14%、营收 +25%，5G 与 Cat 4 及以上模组成本同比高 15–20%，机构预计短缺 2027 年底前不缓解。</li>
+<li><strong>家庭网络：运营商网关开始抢智能家居入口。</strong>NTT Docomo 的 5G 家用路由 HR03 将于 2027 年 1 月下旬起支持 Matter/Thread，称全球首款 5G 路由兼 Matter Controller——FWA 用户不必再买独立中枢。</li>
+<li><strong>芯片：一颗不到 2 美元的 RISC-V 穿戴芯片。</strong>海思 Hi3322V 把 CPU、NPU（50 GOPS）、2.5D GPU、HiFi3 DSP 与星闪 2.0/蓝牙 6.0 集成在一颗芯片上，官方称价格低于 2 美元、对标 3–4 美元方案。</li>
+</ul>
+</div>
+</section>
+<section class="sec cat" id="cat-lock">
+<div class="sec-head"><span class="num">02</span><h2>智能门锁</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<article class="item" data-cat="智能门锁" data-type="开始销售" data-conf="A" data-value="4"
+data-date="2026-12-16" data-event-date="2026-12-16" data-region="美国 / 加拿大">
+<h3>Apple 自营渠道上架 LG 智能锁：349.95 美元起，Matter + Aliro，UWB 无感开门</h3>
+<div class="chips"><span>2026-12-16</span><span>开始销售</span><span>美国 / 加拿大</span><span>近期观察</span><span class="stars">★★★★</span><span class="conf">A</span></div>
+<p class="fact">12 月 16 日 Apple Home Collection 在美加 Apple Store 门店、官网与 App 开售，其中 LG Smart Deadbolt Lock 起价 349.95 美元，由苹果与 LG、施耐德电气联合设计：iPhone 轻点即配对，无需厂商 App 或额外账号，家庭数据端到端加密存于 iCloud。锁为 Matter 兼容并支持 Aliro，核心开锁功能本地运行。</p>
+<ul class="spec"><li>价格：349.95 美元起（Essence Graphite / Essence Silver）</li><li>开锁方式：UWB 无感（接近即开）、iPhone/手表 NFC 轻点、集成 PIN 键盘、隐藏机械钥匙</li><li>状态感知：开门 / 关门 / 被拆，门在锁闭状态下被打开也会告警</li><li>依赖条件：远程控制与通知需 Home Hub（HomeView、HomePod、HomePod mini 或指定 Apple TV 4K），功能配对需 iOS 27.3+</li><li>其他参数：4×AA 电池、厂商标称约 6 个月（媒体口径）、IP55、LG 标称 ANSI/BHMA Grade 2</li></ul>
+<div class="impact"><h4>商业影响</h4><p>苹果把“门锁”直接摆进自己的货架，等于用零售陈列替 Matter/Aliro 做背书，而不再靠第三方渠道解释协议。对锁厂，进入 Apple 渠道的门槛从“协议兼容”变成“联合设计 + 隐私承诺 + 端到端加密”，这是一道比 HomeKit 认证更硬的门；对国内出海品牌，短期更现实的机会仍在 Amazon 与建材渠道，但要提前把 Aliro 与 UWB 的合规路径跑通。</p></div>
+<div class="watch"><h4>后续观察</h4><p>是否公布销量或补货节奏；Aliro 认证编号与跨平台数字钥匙清单；英国与其他地区上市时间（Floodlight Cam 已排 2027 年初进英国）；HomeView 屏幕的正式上市日。</p></div>
+<div class="src">来源：<a href="https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/" target="_blank" rel="noopener noreferrer">Apple Newsroom（2026-12-16）</a> ／ <a href="https://joesdaily.com/tech/lg-smart-deadbolt-lock-apple-home/" target="_blank" rel="noopener noreferrer">Joe's Daily（2026-12-26，电池与续航细节）</a></div>
+</article>
+<article class="item" data-cat="智能门锁" data-type="正式发布" data-conf="B" data-value="3" data-recent="1"
+data-date="2026-12-16" data-event-date="2026-12-15" data-region="美国">
+<h3>DESLOC 发布 S150 Max：北美首款双摄智能锁，399.99 美元、免订阅三天云存储</h3>
+<div class="chips"><span>2026-12-15</span><span>正式发布</span><span>美国</span><span>近期观察</span><span class="stars">★★★</span><span class="conf">B</span></div>
+<p class="fact">12 月 15 日发布（PR 稿 12-16 发出）：主摄 2.5K 加向下 2K 摄像头，合并纵向视场 176°，可同时看访客与门口包裹；支持 3D 双目红外人脸、24GHz 雷达唤醒、活体检测、弧形指纹与内置 Wi-Fi，含三天免费滚动云存储、不需月费。预售至 2027-01-05，早鸟减 130 美元，2027-01-06 起转为 30 美元优惠，将在 CES 2027 展出。</p>
+<ul class="spec"><li>价格：MSRP 399.99 美元；预售期早鸟价 269.99 美元（减 130）</li><li>影像：2.5K 主摄 + 2K 下视，合并 176° 垂直视场</li><li>识别：3D 双目红外人脸、指纹、PIN；24GHz 雷达唤醒</li><li>供电：15,000mAh 锂电池，厂商标称最长约 9 个月（“标准使用”未定义）</li><li>存储：三天滚动云存储免费，后续付费档未披露</li></ul>
+<div class="impact"><h4>商业影响</h4><p>“锁 + 门铃 + 摄像头”三合一，直接吃掉门铃与猫眼的预算份额；对国内厂商，双摄加下视已是验证过的卖点，北美渠道真正的差异在“免订阅”这个叙事——它把长期使用成本压到零，也把对手的云服务收入模型摆上台面。对做惯订阅的厂商，这是定价战而非参数战。</p></div>
+<div class="watch"><h4>后续观察</h4><p>CES 现场公布的发货日与最终价；9 个月续航的测试条件；是否补进 Amazon、Home Depot 等渠道；云存储付费档的定价与容量；是否会跟进 Matter/Aliro。</p></div>
+<div class="src">来源：<a href="https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/desloc-introduces-s150-max-north-americas-first-duocam-smart-lock-designed-for-better-package-protection/2490900" target="_blank" rel="noopener noreferrer">PR Newswire 原稿（经 The Manila Times，2026-12-16）</a></div>
+</article>
+<p class="audit" data-audit="智能门锁">双名检索台账｜中文名：无（本轮两条均为海外品牌与海外渠道，无中国厂商新品）｜英文名或型号：LG Smart Deadbolt Lock（Apple Home Collection）、DESLOC S150 Max｜结论：已查</p>
+</div>
+</section>
+<section class="sec cat" id="cat-speaker">
+<div class="sec-head"><span class="num">03</span><h2>智能音箱</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<div class="note">本轮未核实到符合 7 天窗口的厂商正式发布新品。检索到的“Google Home Speaker 2026 年 12 月上市”一说与 Google 官方博客不符（官方为 2026-06-17 发布、06-25 开架），按旧闻错标处理，未采用；详见“信息缺口”。</div>
+<article class="item" data-cat="智能音箱" data-type="市场研究" data-conf="C" data-value="3"
+data-date="2026-12-09" data-event-date="2026-12-09" data-region="中国">
+<h3>洛图：1–8 月中国智能音箱线上 181.2 万台、同比 −42.7%，均价反升至 277.6 元</h3>
+<div class="chips"><span>2026-12-09</span><span>市场研究</span><span>中国</span><span>线上零售</span><span>近期观察</span><span class="stars">★★★</span><span class="conf">C</span></div>
+<p class="fact">据 IT168 12 月 9 日引用洛图科技（RUNTO）月度数据：2026 年 1–8 月中国智能音箱线上销量 181.2 万台，同比 −42.7%；销额 5.0 亿元，同比 −39.7%；同期均价升至 277.6 元，同比 +5.1%。结构上，2026 年一季度千元以上机型同比 +16.3%，百元内机型同比 −65.4%。</p>
+<ul class="spec"><li>指标定义：中国线上零售市场的销量 / 销额 / 均价，非全渠道出货</li><li>周期：2026 年 1–8 月累计；结构数据为 2026Q1 同比</li><li>单位：万台 / 亿元 / 元；属性：实际（机构月度统计）</li><li>来源：洛图科技（RUNTO），经媒体引用，未见完整报告页</li></ul>
+<div class="impact"><h4>商业影响</h4><p>量跌四成而均价上行，是“低端出清、带屏与大模型接棒”的价格结构变化，而不是需求整体消失。对本轮“无新品”的判断是重要补充：品类并非没有变化，只是变化发生在形态迁移与价格带上，不发生在发布会上。对供应链，屏、摄像头与本地 NPU 的需求仍在，单个扬声器单元的需求在退。</p></div>
+<div class="watch"><h4>后续观察</h4><p>洛图 12 月单月与 2026 全年数据是否延续“量跌价升”；千元档占比是否继续上行；CES 2027 带屏中枢类展品的定价；大模型语音是否带来换机而非新增。</p></div>
+<div class="src">来源：<a href="https://sound.it168.com/a2026/1209/6962/000006962174.shtml" target="_blank" rel="noopener noreferrer">IT168 音频频道（2026-12-09，引洛图科技月度数据）</a></div>
+</article>
+<p class="audit" data-audit="智能音箱">双名检索台账｜中文名：无（本条为洛图市场数据，非产品发布）｜英文名或型号：无（同上，未见符合窗口的中国厂商新品）｜结论：已查</p>
+</div>
+</section>
+<section class="sec cat" id="cat-broadband">
+<div class="sec-head"><span class="num">04</span><h2>无线宽带</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<article class="item" data-cat="无线宽带" data-type="商用部署" data-conf="C" data-value="3"
+data-date="2026-12-28" data-event-date="2026-12-28" data-region="阿联酋 / 中国港澳">
+<h3>U6GHz 的 2026 盘点：etisalat 9-29 现网上线，du 用商用 CPE 跑出 5Gbps 单用户下行</h3>
+<div class="chips"><span>2026-12-28</span><span>商用部署</span><span>阿联酋 / 中国港澳</span><span>频谱</span><span class="stars">★★★</span><span class="conf">C</span></div>
+<p class="fact">C114 12 月 28 日年度盘点：阿联酋 etisalat 9 月 29 日在现网启用 U6GHz（6425–6775MHz，350MHz 连续带宽），10 月商用发布，现场下行峰值 10Gbps；du 11 月在迪拜现网用单台商用 U6GHz CPE 实现超过 5Gbps 的单用户下行，全部聚合载波均来自 U6GHz。港澳同期推进：澳门电讯 10 月在美狮美高梅落地商用场景，中国电信（澳门）完成示范基站安装并实测，中国移动香港建成全港首个 U6GHz 商用网络。</p>
+<ul class="spec"><li>频段：6425–6775MHz（350MHz 连续），可与 C-band 共站</li><li>实测：etisalat 现场下行峰值 10Gbps、单小区容量 >50Gbps（结合 TDD 频段）；du 单用户 >5Gbps</li><li>终端：商用 U6GHz CPE，型号与供应商未披露</li><li>口径：以上为运营商现网测试值，不等于普通用户可用速率</li></ul>
+<div class="impact"><h4>商业影响</h4><p>U6GHz 把 FWA 的“千兆入户”从毫米波的短距覆盖推到中距可用，代价是 CPE 的射频前端与天线要重做、成本上行。对国内 CPE 厂，这是 2027 年最容易拿到的新频段项目型机会——跟运营商 capex 走，而不是跟零售渠道走。</p></div>
+<div class="watch"><h4>后续观察</h4><p>du 与 C-band 聚合到单用户 10Gbps 的时间表；CPE 供应商与型号公开；中国移动香港的商用套餐与覆盖范围；WRC-27 相关议程对 U6GHz 的定位。</p></div>
+<div class="src">来源：<a href="http://www.c114.com.cn/news/16/a1323378.html" target="_blank" rel="noopener noreferrer">C114 通信网（2026-12-28，U6GHz 年度盘点）</a></div>
+</article>
+<p class="audit" data-audit="无线宽带">双名检索台账｜中文名：无（本条为海外运营商与频谱进展，无中国厂商终端发布）｜英文名或型号：U6GHz 商用 CPE（型号与供应商未披露）｜结论：已查</p>
+</div>
+</section>
+<section class="sec cat" id="cat-router">
+<div class="sec-head"><span class="num">05</span><h2>家庭路由器</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<article class="item" data-cat="家庭路由器" data-type="开始销售" data-conf="B" data-value="4"
+data-date="2026-12-26" data-event-date="2026-12-26" data-region="中国">
+<h3>GL.iNet 云帆 V7（Velica 7，GL-VB7200BE）国内开售：主路由 1,099 元，补上原生 Mesh</h3>
+<div class="chips"><span>2026-12-26</span><span>开始销售</span><span>中国</span><span>Wi-Fi 7 / Mesh</span><span class="stars">★★★★</span><span class="conf">B</span></div>
+<p class="fact">12 月 26 日国内开售。媒体口径的主路由首发价 1,099 元、一母一子套装 1,529 元；同期京东在售的 VB7200BE 子母套装到手价 1,099 元，两条口径不一致，以京东结算价与官方标价为准前不作定论。主路由为双频 Wi-Fi 7 BE7200、5 个 2.5GbE 口、1.47 英寸触屏；子节点 BE3600、2 个 2.5GbE 口。原生 Mesh 支持出厂配对、单 SSID 漫游与有线回程，旧款 GL 路由升级固件后可加入同一 Mesh。</p>
+<ul class="spec"><li>主路由：BE7200 双频（5GHz 约 5,764Mbps + 2.4GHz 1,376Mbps），5×2.5GbE，1.47 英寸触屏</li><li>子节点：BE3600（无线规格为主路由一半，属设计取舍，非故障）</li><li>回程：无线回程或 2.5GbE 有线回程；出厂即配对，支持单 SSID 漫游</li><li>价格：主路由 1,099 元 / 套装 1,529 元（媒体首发口径）；京东套装到手 1,099 元（促销口径）</li><li>区域：官方英文站标注美国暂不发售</li></ul>
+<div class="impact"><h4>商业影响</h4><p>GL.iNet 的优势是 OpenWrt 与可玩性，短板一直是“大户型没原生 Mesh”，这次补齐。但“子节点砍一半无线规格”会在对比评测里被放大，友商很容易用“同价全规格”攻击它。对国内 Mesh 市场，1,099 元档多了一个“可刷机 + 全 2.5G 口”的选项，压力先落在同价位的入门 Wi-Fi 7 套装上。</p></div>
+<div class="watch"><h4>后续观察</h4><p>是否推出与主路由同规格的节点（这是它最可能被逼出来的一步）；京东促销结束后的真实成交价；海外版上市时间与美国解禁；旧款 GL 路由加入 Mesh 的固件兼容清单。</p></div>
+<div class="src">来源：<a href="https://www.iholyshit.com/en/china-glinet-velica7-mesh-1099yuan-20261226" target="_blank" rel="noopener noreferrer">iHolyShit（2026-12-26，规格与首发价）</a> ／ <a href="https://forum.gl-inet.com/t/high-performance-wi-fi-7-whole-home-mesh-system/72402" target="_blank" rel="noopener noreferrer">GL.iNet 官方论坛（2026-10-28，官方规格与“美国暂不发售”）</a></div>
+</article>
+<article class="item" data-cat="家庭路由器" data-type="预告" data-conf="C" data-value="3"
+data-date="2026-12-26" data-event-date="2027-01-31" data-region="日本">
+<h3>Docomo HR03 将于 2027 年 1 月下旬支持 Matter/Thread，称全球首款 5G 路由兼 Matter Controller</h3>
+<div class="chips"><span>2026-12-26</span><span>预告</span><span>日本</span><span>5G / Matter</span><span class="stars">★★★</span><span class="conf">C</span></div>
+<p class="fact">据 HomeKit News 12 月 26 日报道，NTT Docomo 将在 2027 年 1 月下旬起为 11 月 26 日开卖的 5G 家用路由 HR03 增加 Matter 支持，通过与日本智能家居公司 LinkJapan 的 HomeLink App 实现；官方规格列 Matter over Wi-Fi 与 Matter over Thread。Docomo 称其将成为全球首款可作 Matter Controller 的 5G 家用宽带路由。硬件为三频 Wi-Fi 7（2.4/5/6GHz）配 10Gbps 与 2.5Gbps 网口，日本售价 95,040 日元。</p>
+<ul class="spec"><li>蜂窝回传：5G，亦可切换 Docomo 光纤服务</li><li>Wi-Fi：三频 Wi-Fi 7（2.4 / 5 / 6GHz）</li><li>有线：10GbE + 2.5GbE</li><li>Matter 能力：经 HomeLink App，Matter over Wi-Fi 与 Matter over Thread；2027-01 下旬起提供</li><li>价格：95,040 日元（Docomo 线上商店）</li></ul>
+<div class="impact"><h4>商业影响</h4><p>“蜂窝回传 + Matter 控制器”意味着 FWA 用户不必再买独立中枢，运营商网关第一次成为智能家居入口。对 CPE 厂，Matter 控制器从“加分项”变成运营商招标项；对平台方，这是 Apple、Google 之外的第三种本地控制器来源，也说明智能家居入口正在从“音箱”移向“网关”。</p></div>
+<div class="watch"><h4>后续观察</h4><p>功能是否按期在 1 月下旬上线；是否同时具备 Thread 边界路由能力；HomeLink 可接入的设备清单；Docomo 是否把该能力下放到其他网关；其他运营商（T-Mobile、Vodafone）是否跟进。</p></div>
+<div class="src">来源：<a href="https://homekitnews.com/2026/12/26/docomos-5g-home-router-to-gain-matter-and-thread-support/" target="_blank" rel="noopener noreferrer">HomeKit News（2026-12-26）</a></div>
+</article>
+<p class="audit" data-audit="家庭路由器">双名检索台账｜中文名：云帆 V7 子母路由套装｜英文名或型号：Velica 7 Mesh System（主 GL-VB7200BE / 节点 GL-VB3600BE）；Docomo HR03｜结论：已查</p>
+</div>
+</section>
+<section class="sec cat" id="cat-auto">
+<div class="sec-head"><span class="num">06</span><h2>车载通信</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<article class="item" data-cat="车载通信" data-type="合作并购" data-conf="C" data-value="3"
+data-date="2026-12-26" data-event-date="2026-12-25" data-region="印度">
+<h3>印度 Minda 与经纬恒润签署合作协议，覆盖车载连接、ADAS 与车身电子</h3>
+<div class="chips"><span>2026-12-25</span><span>合作并购</span><span>印度</span><span>本地化</span><span class="stars">★★★</span><span class="conf">C</span></div>
+<p class="fact">12 月 25 日，印度汽车零部件厂 Minda Corporation 依据 SEBI Reg 30 向交易所披露与北京经纬恒润（Hirain Technologies）签署商业合作协议，面向印度乘用车与商用车，覆盖车载连接（vehicle connectivity）、车身与舒适电子、ADAS 与电动车技术四类。披露文件列明股权交换比例、合资比例与付款均不适用，即该协议为商业合作而非股权交易。恒润称已累计量产交付超过 300 万个区域控制器（Zonal Control Unit）。</p>
+<ul class="spec"><li>范围：车载连接 / 车身与舒适电子 / ADAS / 电动车技术</li><li>市场：印度，乘用车 + 商用车</li><li>交易性质：商业合作协议，非股权、无付款，金额未披露</li><li>时间：2026-12-25 交易所披露</li></ul>
+<div class="impact"><h4>商业影响</h4><p>印度本地 Tier1 用中国 Tier1 的技术补“连接 + 区域架构”，是中国车载电子“技术输出 + 本地化生产”的新形态。对中国模组厂，这类合作通常先带出 T-Box 与模组的间接定点，再谈本地产能——比直接拿整车项目更快落地。印度 2027 年 7 月起新车强制紧急呼叫（AECS），会放大这一层的需求。</p></div>
+<div class="watch"><h4>后续观察</h4><p>是否公布具体产品线与首个客户；是否延伸到 T-Box / NAD 的实际供货；印度本地化产能与 IATF 16949 进展；AECS 强标下紧急呼叫方案的认证路径。</p></div>
+<div class="src">来源：<a href="https://www.autoguideindia.com/auto-makers/partnerships/minda-corporation-partners-hirain-for-ev-and-automotive-technology-in-india/" target="_blank" rel="noopener noreferrer">Autoguide India（2026-12-26，引 SEBI Reg 30 披露原文）</a> ／ <a href="https://hexawealth.in/news/mindacorp-hirain-china-partnership-auto-electronics" target="_blank" rel="noopener noreferrer">HexaWealth（2026-12-25，合作范围与恒润量产数据）</a></div>
+</article>
+<p class="audit" data-audit="车载通信">双名检索台账｜中文名：经纬恒润（区域控制器 / T-Box 平台）｜英文名或型号：Hirain Technologies（Zonal Control Unit，型号未披露）｜结论：已查</p>
+</div>
+</section>
+<section class="sec cat" id="cat-module">
+<div class="sec-head"><span class="num">07</span><h2>通信模组及芯片</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<article class="item" data-cat="通信模组及芯片" data-type="正式发布" data-conf="B" data-value="4"
+data-date="2026-12-26" data-event-date="2026-12-26" data-region="中国">
+<h3>上海海思发布 Hi3322V：RISC-V 穿戴芯片，单颗不到 2 美元，支持星闪 2.0</h3>
+<div class="chips"><span>2026-12-26</span><span>正式发布</span><span>中国</span><span>RISC-V / 穿戴</span><span class="stars">★★★★</span><span class="conf">B</span></div>
+<p class="fact">12 月 26 日“2026 上海海思开发者大会”（武汉）上，上海海思面向轻智能终端发布 RISC-V 芯片 Hi3322V，目标场景为智能手表、带屏 AI 音箱、桌面日历屏、家电小屏与两轮车中控。芯片为 RISC-V 双核：主核 MCPU 266MHz、连接核 BCPU 64MHz，主核深度睡眠时由连接核维持无线连接；集成 Nano NPU（200MHz，INT8 50 GOPS）、自研 2.5D GPU、HiFi3 DSP；无线支持星闪 2.0（SLE 2.0）与蓝牙 6.0 双模，支持 LiteOS 与 OpenHarmony。海思称单颗价格低于 2 美元，对标市场 3–4 美元方案。</p>
+<ul class="spec"><li>CPU：RISC-V 双核，主核 266MHz + 连接核 64MHz</li><li>AI：Nano NPU，INT8 50 GOPS，官方称关键词检测 1.1ms</li><li>图形与音频：自研 2.5D GPU（8 倍抗锯齿、多图层、高斯模糊）/ HiFi3 DSP 300MHz</li><li>无线：星闪 2.0 + BT/BLE 6.0 双模；内置 TEE</li><li>封装与环境：TFBGA 5.9×7.4mm，−30℃～+85℃</li><li>配套：HiDiTing（谛听）模组 = Hi3322 + Hi2131 Cat 1 + Hi2871W GNSS</li><li>价格：低于 2 美元（厂商口径，未含模组与外围）</li></ul>
+<div class="impact"><h4>商业影响</h4><p>“一颗芯片顶五颗”的集成路线把带屏小设备的 BOM 直接压下来，代价是绑定星闪与 OpenHarmony 生态。对国内白牌手表、家电小屏与两轮车中控，这是 2027 年最直接的成本变量；对高通、联发科的穿戴线，价格带被正面冲击。真正需要观察的不是芯片本身，而是下游能否在一年内做出有量的小屏终端。</p></div>
+<div class="watch"><h4>后续观察</h4><p>首批采用终端与上市时间；OpenHarmony 应用数（官方称已超 100 款）；星闪 2.0 在手机侧的配对支持范围；海外是否出货（目前强调国内生态）；HiDiTing 模组报价。</p></div>
+<div class="src">来源：<a href="http://news.qq.com/rain/a/20261226A0C7A300" target="_blank" rel="noopener noreferrer">IT之家（经腾讯新闻，2026-12-26，官方规格表）</a> ／ <a href="https://www.163.com/dy/article/LF3FBM4B05527PMU.html" target="_blank" rel="noopener noreferrer">IT时代网（2026-12-26，价格与场景口径）</a></div>
+</article>
+<p class="audit" data-audit="通信模组及芯片">双名检索台账｜中文名：海思 Hi3322V（配套谛听 HiDiTing 模组）｜英文名或型号：HiSilicon Hi3322V（官网型号 Hi3322V100）｜结论：已查</p>
+</div>
+</section>
+<section class="sec" id="research">
+<div class="sec-head"><span class="num">08</span><h2>近 30 天专业市场研究报告</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<div class="chart" data-chart
+data-title="2026Q3 全球蜂窝物联网模组：出货量、营收与 5G 出货同比增速"
+data-unit="%"
+data-period="2026Q3 同比（YOY）"
+data-region="全球"
+data-scope="蜂窝物联网模组（模组口径，不含终端整机）；5G 仅为其细分制式"
+data-nature="实际（机构估算）"
+data-source="Counterpoint Research《全球蜂窝物联网模组与芯片组追踪 2026Q3》，经 C114 报道（2026-12-11）"
+data-source-url="http://www.c114.com.cn/iot/2488/a1322593.html">
+<script type="application/json">
+[{"label":"出货量","value":14},{"label":"营收","value":25},{"label":"5G 出货","value":31}]
+</script>
+</div>
+<table class="chart-table"><caption>2026Q3 全球蜂窝物联网模组同比增速 · 全球 · 模组口径（非终端出货）· 单位 % · 实际（机构估算）· Counterpoint Research</caption>
+<thead><tr><th>指标</th><th>2026Q3 同比</th><th>口径说明</th></tr></thead>
+<tbody>
+<tr><td>模组出货量</td><td>+14%</td><td>按数量计，全球</td></tr>
+<tr><td>模组营收</td><td>+25%</td><td>按金额计，全球；涨价驱动</td></tr>
+<tr><td>5G 模组出货</td><td>+31%</td><td>制式细分，基数小，集中在汽车与 FWA</td></tr>
+<tr><td>4G Cat 1 bis 占比</td><td>近 60%</td><td>占模组出货量，已成最主流制式</td></tr>
+</tbody></table>
+<article class="item" data-cat="通信模组及芯片" data-type="市场研究" data-conf="B" data-value="5"
+data-date="2026-12-11" data-event-date="2026-12-11" data-region="全球">
+<h3>Counterpoint：Q3 模组出货 +14%、营收 +25%，存储短缺把价格推高且 2027 年底前不缓解</h3>
+<div class="chips"><span>2026-12-11</span><span>市场研究</span><span>全球</span><span>第三方口径</span><span class="stars">★★★★★</span><span class="conf">B</span></div>
+<p class="fact">Counterpoint Research《全球蜂窝物联网模组与芯片组追踪（2026Q3）》：当季全球蜂窝物联网模组出货同比 +14%，营收同比 +25%，增量主要来自智能电表、POS 终端与 IP 摄像头。4G Cat 1 bis 占出货近 60%，已成最广泛制式；5G 出货同比 +31% 但基数小，集中在汽车与 FWA。厂商端移远出货 +20%、份额 36.5%（同比 +2pp），中国移动份额 11.6%（出货 +22%）；中国市场出货 +8%，印度 +12%。存储原厂优先供 AI 服务器，5G 与 4G Cat 4 及以上模组成本同比高 15–20%，机构预计短缺 2027 年底前不缓解。</p>
+<ul class="spec"><li>指标定义：蜂窝物联网模组出货量 / 营收同比，模组口径，非终端整机</li><li>周期：2026 年第三季度；地域：全球，含区域拆分</li><li>单位：同比百分比、出货份额百分比；属性：实际（机构估算）</li><li>份额：移远 36.5%、中国移动 11.6%、Lierda 出货 +53%、Telit 为中国以外第二大</li></ul>
+<div class="impact"><h4>商业影响</h4><p>量价背离说明涨价来自内存而非需求：营收增速几乎是出货增速的两倍，下游表计、摄像头、POS 的换机预算会被挤压，RedCap 的成本下降曲线随之后移。对模组厂，2027 年是“保供 + 保价”的一年；对终端厂，提前锁价与改用 Cat 1 bis 是最现实的对冲。</p></div>
+<div class="watch"><h4>后续观察</h4><p>2026Q4 与全年数据是否延续量价背离；存储合约价拐点；Cat 1 bis 份额是否突破 60%；移远在北美份额是否继续流失；eRedCap 2027–2028 商用节奏。</p></div>
+<div class="src">来源：<a href="http://www.c114.com.cn/iot/2488/a1322593.html" target="_blank" rel="noopener noreferrer">C114 通信网（2026-12-11，引 Counterpoint 2026Q3 追踪报告）</a></div>
+</article>
+<p class="audit" data-audit="研究报告">说明｜本节图表与条目均为 Counterpoint 的模组口径数据，不可与终端出货量、模组厂营收财报混用；5G 占比为“新增连接中的占比”而非存量占比。</p>
+</div>
+</section>
+<section class="sec" id="players">
+<div class="sec-head"><span class="num">09</span><h2>重点企业 / 竞争动态</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<article class="item" data-cat="智能门锁" data-type="预告" data-conf="C" data-value="3"
+data-date="2026-12-19" data-event-date="2027-01-06" data-region="韩国 / 全球">
+<h3>UNIUNI 的 SAVVY SPACE AI 获 CES 2027 智能家居类 Best of Innovation</h3>
+<div class="chips"><span>2026-12-19</span><span>预告</span><span>韩国</span><span>居家看护</span><span class="stars">★★★</span><span class="conf">C</span></div>
+<p class="fact">12 月 19 日，韩国 UNIUNI 宣布其居家安全方案 SAVVY SPACE AI 获 CES 2027 智能家居类 Best of Innovation（该类别最高档）。公司称已在公共设施安装 1,100 台以上设备、支持约 150 起真实救援案例，并连续三年获 CES 创新奖（2025/2026/2027）。方案按房间（浴室、卧室、客厅）自适应检测跌倒、晕厥、长时间无活动、烟雾与火灾，强调本地处理与隐私保护。</p>
+<ul class="spec"><li>类别：CES 2027 Smart Home，Best of Innovation</li><li>能力：跌倒 / 晕厥 / 长时间无活动 / 烟雾 / 火灾，按房间自适应</li><li>部署：公共设施 1,100+ 台、约 150 起救援（均为公司口径）</li><li>价格与上市：未披露</li></ul>
+<div class="impact"><h4>商业影响</h4><p>“隐私优先的居家看护”是智能家居里增速最确定、又最缺标准供给的一块：Matter 生态至今没有成熟的跌倒检测设备类型。对传感器、毫米波雷达与 UWB 方案商，这类产品定义可直接复制到门锁、摄像头与网关的“看护模式”上。</p></div>
+<div class="watch"><h4>后续观察</h4><p>是否公布传感方案（雷达/红外/UWB）与 BOM；是否接入 Matter 或仅自有 App；CES 现场演示的误报率；日韩与北美渠道落地时间。</p></div>
+<div class="src">来源：<a href="https://www.openpr.com/news/4720674/saving-lives-without-compromising-privacy-uniuni-wins-ces-2027" target="_blank" rel="noopener noreferrer">openPR（2026-12-19，UNIUNI 发布稿）</a></div>
+</article>
+</div>
+</section>
+<section class="sec" id="policy">
+<div class="sec-head"><span class="num">10</span><h2>标准、监管与频谱政策</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<article class="item" data-cat="智能门锁" data-type="监管政策" data-conf="A" data-value="4"
+data-date="2026-12-17" data-event-date="2026-12-17" data-region="美国 / 全球">
+<h3>FCC 拟现代化 UWB 规则，CSA 白皮书把“规则松绑”与 Aliro 智能锁直接绑定</h3>
+<div class="chips"><span>2026-12-17</span><span>监管政策</span><span>美国 / 全球</span><span>UWB / Aliro</span><span class="stars">★★★★</span><span class="conf">A</span></div>
+<p class="fact">FCC 于 10 月 1 日发布 NPRM（FCC 26-66，ET Docket 26-245）《Unleashing the Power of Unlicensed Ultra-Wideband Devices》，拟更新 2002 年制定的 Part 15 Subpart F 规则：更新设备定义与测量方法、放宽部分限制、新增面向新兴应用的设备类别。评论期 12 月 2 日截止，回复意见 2027 年 1 月 4 日截止。12 月 17 日 CSA 发布白皮书《Updated Ultra-Wideband Regulations Support the Aliro Ecosystem》，指出多款 UWB 产品此前需逐案申请 FCC 豁免才能上市，规则现代化可减少产品专属审批，并小幅提升允许功率以改善手机放后袋、手袋等遮挡场景的可用性。</p>
+<ul class="spec"><li>文件：FCC 26-66 / ET Docket 26-245（NPRM），通过 2026-09-30、发布 2026-10-01</li><li>联邦公报：91 FR 68912（2026-11-02）；回复意见截止 2027-01-04</li><li>CSA 白皮书：2026-12-17 发布，聚焦 Aliro（NFC + BLE + UWB 组合）</li><li>现状约束：部分 UWB 门锁与读头依赖产品专属豁免，审批周期与不确定性高</li></ul>
+<div class="impact"><h4>商业影响</h4><p>Aliro 的“无感开门”体验同时受制于 UWB 功率上限与设备定义，规则一旦松绑，门锁、读头与手机的互操作成本会明显下降——这对做 UWB 锁的厂商，比芯片降价更实质。反过来，若回复意见阶段被频谱安全团体阻击，Aliro 的北美落地节奏就会被推迟，Apple 刚上架的 Home Collection 锁也会失去最有差异化的功能。</p></div>
+<div class="watch"><h4>后续观察</h4><p>2027-01-04 回复意见与后续 Report &amp; Order 时间；允许功率是否真的上调；Aliro 认证产品清单是否扩容；欧盟是否跟进等效规则。</p></div>
+<div class="src">来源：<a href="https://www.govinfo.gov/content/pkg/FR-2026-11-02/html/2026-22337.htm" target="_blank" rel="noopener noreferrer">美国联邦公报 91 FR 68912（2026-11-02，FCC NPRM 全文）</a> ／ <a href="https://csa-iot.org/wp-content/uploads/2026/12/Aliro_UWB-Regs-Paper_for-Publication.pdf" target="_blank" rel="noopener noreferrer">CSA 白皮书（2026-12-17，PDF）</a></div>
+</article>
+<article class="item" data-cat="通信模组及芯片" data-type="监管政策" data-conf="C" data-value="2"
+data-date="2026-12-26" data-event-date="2026-12-26" data-region="中国">
+<h3>河北成为工信部 6G 部省协同试点首批省份，雄安推“6G + 空天信息”示范区</h3>
+<div class="chips"><span>2026-12-26</span><span>监管政策</span><span>中国</span><span>6G / 卫星</span><span class="stars">★★</span><span class="conf">C</span></div>
+<p class="fact">12 月 26 日，河北省 6G 产业创新发展专题推进会在雄安新区召开。会议提出构建“一核引领、多点联动、全链条协同”的 6G 创新发展格局，打造 6G 与空天信息、卫星互联网的示范区，聚焦星地融合与通感智能；据会议披露，河北是工信部 6G 创新发展部省协同试点的首批省份。创芯慧联作为雄安新区受邀企业代表参会，称其卫星终端直连芯片已量产发货，并已形成 IoT-NTN、NR-NTN 与 5G RedCap 多模宽带 SDR 单芯片产品线。</p>
+<ul class="spec"><li>层级：工信部 6G 创新发展部省协同试点，首批省份</li><li>重点方向：星地融合、通感智能、空天信息与卫星互联网</li><li>参会企业：创芯慧联（卫星通信 / 空天一体化 / 基站芯片），总部落地雄安人工智能产业园</li><li>资金与频率安排：未披露</li></ul>
+<div class="impact"><h4>商业影响</h4><p>6G 的政策资源开始从部委文件落到“省级示范区 + 具体企业”，卫星直连芯片是这一轮最先有订单的环节。对模组厂，NR-NTN 的国内配套窗口在 2027–2028 年，早于标准冻结；对设备厂，真正的门槛是外场测试资源，而不是芯片可获得性。</p></div>
+<div class="watch"><h4>后续观察</h4><p>试点配套资金与试验频率安排；创芯慧联多模 SDR 芯片的量产客户；星地融合外场测试的公开结果；雄安示范区的建设时间表。</p></div>
+<div class="src">来源：<a href="http://qiye.eastday.com/n34/20261226/4b9d1f12ed5b4c19badd6231b2e6fd0b.html" target="_blank" rel="noopener noreferrer">东方网企业频道（2026-12-26）</a> ／ <a href="https://www.doit.com.cn/itnews/885900374118469.html" target="_blank" rel="noopener noreferrer">DOIT（2026-12-28，同一会议稿）</a></div>
+</article>
+<p class="audit" data-audit="标准与监管">双名检索台账｜中文名：无（适用于全品类）｜英文名或型号：FCC 26-66 / ET Docket 26-245、Aliro、NR-NTN / IoT-NTN｜结论：已查</p>
+</div>
+</section>
+<section class="sec" id="chain">
+<div class="sec-head"><span class="num">11</span><h2>产业链影响与当日洞察</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<h3 class="sub-h">一、事实层：48 小时只有“一颗芯片”和“一套路由”</h3>
+<p>本轮 48 小时窗口（12-26 09:50 — 12-28 09:50）内，六品类只有 1 起正式发布（海思 Hi3322V，12-26）与 1 起开始销售（GL.iNet 云帆 V7，12-26）。12 月 25–26 是西方圣诞假期，CES 2027 又要在 1 月 6–9 日开幕，厂商把硬件发布压到展期是常规操作。判断“静默”要比判断“热闹”更谨慎：这两起事件恰好一个在芯片端降 BOM，一个在整机端补短板，都不是噪音。</p>
+<h3 class="sub-h">二、推断层：这一轮卡住生态的是“渠道 + 监管 + 成本”三道门</h3>
+<ul class="spec">
+<li><strong>渠道门</strong>：Apple 把 LG 锁、摄像头、门铃直接摆进自营货架（12-16），Matter/Aliro 第一次有了“苹果背书”的零售入口。对锁厂，这意味着要么接受联合设计与隐私条款，要么留在 Amazon 与建材渠道。</li>
+<li><strong>监管门</strong>：UWB 的功率与设备定义由 2002 年的规则管着，多款锁靠逐案豁免上市；FCC 的 NPRM 回复意见到 2027-01-04，CSA 12-17 白皮书把这件事说透。标准再好，规则不放行就落不了地。</li>
+<li><strong>成本门</strong>：Counterpoint 的数据说明模组涨价源于存储，5G 与 Cat 4 及以上模组成本同比高 15–20%，且 2027 年底前不缓解。这直接压住 RedCap 的降本曲线与下游换机预算。</li>
+<li><strong>入口迁移</strong>：Docomo 让 5G 家用路由兼做 Matter 控制器，GL.iNet 把 Mesh 补进 OpenWrt 生态——智能家居的入口正从“音箱”移向“网关与路由”，这与洛图“音箱量跌价升”的数据是同一件事的两面。</li>
+<li><strong>垂直整合</strong>：海思用一颗不到 2 美元的芯片把 CPU、NPU、GPU、DSP、星闪与蓝牙收进 5.9×7.4mm 封装，说明在带屏小设备上，“集成度换成本”的路线又回来了。</li>
+</ul>
+<p>结论：2027 年的竞争不只在“谁先发布”，而在“谁能过渠道门、谁能在规则窗口内拿到认证、谁能在存储涨价周期里守住 BOM”。这三件事都不在发布会现场。</p>
+<h3 class="sub-h">三、预测层（有条件，均可验证）</h3>
+<ul class="spec">
+<li><strong>若</strong> FCC 在 2027 年上半年发布 Report &amp; Order 并上调 UWB 允许功率，<strong>则</strong> 2027 下半年北美会出现一批“无需逐案豁免”的 UWB 锁与读头；<strong>验证指标</strong>：FCC 订单发布时间与豁免申请数量的变化。</li>
+<li><strong>若</strong> 内存短缺在 2027 年底前不缓解，<strong>则</strong> 2027 年模组 ASP 将继续上行，RedCap 的规模化推迟到 2028 年；<strong>验证指标</strong>：Counterpoint 季度营收/出货增速差是否继续扩大。</li>
+<li><strong>若</strong> GL.iNet 在 12 个月内推出与主路由同规格的节点，<strong>则</strong> 说明“半规格节点”只是首发的价格锚；<strong>验证指标</strong>：官方 SKU 与套装价格是否重排。</li>
+<li><strong>若</strong> Docomo 的 Matter 能力按期在 1 月下旬上线，<strong>则</strong> 2027 年运营商网关招标会把 Matter 控制器写成硬指标；<strong>验证指标</strong>：其他运营商网关固件更新说明中是否出现 Matter Controller。</li>
+<li><strong>若</strong> 海思 Hi3322V 的首批终端在 2027 上半年上市且定价低于 500 元，<strong>则</strong> 国内带屏穿戴与家电小屏会出现一轮换芯；<strong>验证指标</strong>：采用该芯片的终端数量与 OpenHarmony 应用数。</li>
+</ul>
+<h3 class="sub-h">四、对中国厂商的直接含义</h3>
+<p>三条可操作判断：一是出海门锁要把“UWB 合规路径”当项目前置项，而不是认证收尾项；二是 2027 年的模组报价谈判应绑定存储价格条款，别用 2026 年的成本模型做长约；三是“网关兼中枢”是可抢的入口，国内运营商网关与 Mesh 套装都可以把 Matter Controller 做成标配，成本只增加一颗射频与一段固件。</p>
+</div>
+</section>
+<section class="sec" id="watchlist">
+<div class="sec-head"><span class="num">12</span><h2>未来 30 天观察清单</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<table class="dt">
+<thead><tr><th>时间点</th><th>看什么</th><th>为什么重要</th><th>验证指标</th></tr></thead>
+<tbody>
+<tr><td>2027-01-04</td><td>FCC UWB 规则 NPRM 回复意见截止</td><td>决定 Aliro 智能锁在北美能否摆脱逐案豁免</td><td>回复意见数量与主要反对方；后续 R&amp;O 时间</td></tr>
+<tr><td>2027-01-06 — 01-09</td><td>CES 2027：DESLOC、UNIUNI、THIRDREALITY、Xthings、海思生态终端</td><td>静默期积压的新品在四天集中释放</td><td>现场价、上市季度、认证状态</td></tr>
+<tr><td>2027 年 1 月下旬</td><td>Docomo HR03 的 Matter/Thread 功能上线</td><td>首个“5G 路由兼 Matter 控制器”是否兑现</td><td>固件更新说明；是否含 Thread 边界路由</td></tr>
+<tr><td>2027 年 1 月</td><td>TCL X11 系列上市首销；GL.iNet 后续 SKU</td><td>国内“屏 + 双摄 + 掌静脉”与“半规格节点”的真实转化</td><td>首月线上量额；是否推出同规格节点</td></tr>
+<tr><td>2027 年 1 月</td><td>Counterpoint 2026Q4 与全年模组数据</td><td>验证“涨价来自存储、需求未过热”的判断</td><td>营收/出货增速差；Cat 1 bis 份额</td></tr>
+<tr><td>2027 年上半年</td><td>海思 Hi3322V 首批终端</td><td>决定“一颗芯片顶五颗”能否变成有量的小屏市场</td><td>终端数量、定价带、OpenHarmony 应用数</td></tr>
+<tr><td>持续</td><td>U6GHz 商用 CPE 供应商公开</td><td>2027 年最确定的 FWA 新频段项目来源</td><td>CPE 型号、运营商招标结果</td></tr>
+<tr><td>持续</td><td>Apple Home Collection 地区扩张（英国等）</td><td>决定“苹果货架背书”能覆盖多大市场</td><td>新增国家、补货节奏、销量披露</td></tr>
+</tbody></table>
+</div>
+</section>
+<section class="sec" id="gaps">
+<div class="sec-head"><span class="num">13</span><h2>信息缺口与待核实事项</h2><button class="toggle" aria-expanded="true">收起</button></div>
+<div class="sec-body">
+<ul class="spec">
+<li><strong>48 小时窗口内没有终端级“正式发布”</strong>：只有海思 Hi3322V（芯片）与 GL.iNet 云帆 V7（开始销售）。六品类硬件新品为零，依据是圣诞假期与 CES 前静默期，本轮未用旧闻填充。</li>
+<li><strong>一条“Google Home Speaker 2026 年 12 月上市”稿被判定为旧闻错标</strong>：Google 官方博客为 2026-06-17 发布、06-25 开架销售（99.99 美元，Gemini for Home）。该稿把上市时间写成 12 月，未采用。</li>
+<li><strong>Kigen 车规 eSIM 的 GSMA eSA 认证稿为旧闻重发</strong>：原稿日期 2026-09-29，12-28 再现于聚合站，超出 30 天窗口，未采用。</li>
+<li><strong>一条“Bose 发布智能音箱”稿被判为垃圾稿</strong>：产品名异常、发布方为医院站点域名、参数与 2026 年政策描述混乱，按 D 级处理并剔除。</li>
+<li><strong>GL.iNet 价格口径不一</strong>：媒体首发口径为主路由 1,099 元、套装 1,529 元；京东同期套装到手 1,099 元。两者不可混作定价，需以官方标价页确认。</li>
+<li><strong>Counterpoint 中国出货增速口径冲突</strong>：同一份追踪报告的中文报道同时出现“中国出货 +8%”与“两位数增长”，本轮采用 +8% 并标注冲突。</li>
+<li><strong>Docomo Matter 为厂商预告</strong>：功能尚未上线，无第三方实测；“全球首款 5G 路由兼 Matter Controller”为公司表述。</li>
+<li><strong>UNIUNI 数字为公司自述</strong>：1,100 台安装、约 150 起救援均来自其发布稿，未独立核验；CES 奖项证书亦未见官方名录截图。</li>
+<li><strong>洛图数据为媒体引用</strong>：未见完整报告页，量/额/均价三项口径以媒体转述为准，未做二次核算。</li>
+<li><strong>U6GHz 实测值为运营商现网极限</strong>：10Gbps 与 5Gbps 均为特定站址与商用 CPE 的测试结果，不代表普通用户可获速率。</li>
+</ul>
+</div>
+</section>
+</main>
+</div>
+<script>
+(function(){
+document.querySelectorAll('.sec-head .toggle').forEach(function(btn){
+btn.addEventListener('click', function(){
+var sec = btn.closest('section');
+sec.classList.toggle('collapsed');
+btn.textContent = sec.classList.contains('collapsed') ? '展开' : '收起';
+});
+});
+})();
+</script>
+<script>
+(function(){
+var items = Array.prototype.slice.call(document.querySelectorAll('article.item'));
+var q = document.getElementById('q');
+var hits = document.getElementById('hits');
+var activeConf = 'all';
+var confBtns = document.querySelectorAll('#confFilters button');
+function apply(){
+var kw = (q.value || '').trim().toLowerCase();
+var n = 0;
+items.forEach(function(el){
+var conf = el.getAttribute('data-conf') || '';
+var okConf = (activeConf === 'all') || (conf === activeConf);
+var okKw = !kw || el.textContent.toLowerCase().indexOf(kw) > -1;
+var show = okConf && okKw;
+el.style.display = show ? '' : 'none';
+if (show) n++;
+});
+hits.textContent = kw || activeConf !== 'all' ? ('命中 ' + n + ' / ' + items.length) : ('条目 ' + items.length);
+}
+if (q) q.addEventListener('input', apply);
+confBtns.forEach(function(b){
+b.addEventListener('click', function(){
+confBtns.forEach(function(x){ x.classList.remove('on'); });
+b.classList.add('on');
+activeConf = b.getAttribute('data-conf');
+apply();
+});
+});
+apply();
+})();
+</script>
+<script>
+(function(){
+var NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, text){
+var n = document.createElementNS(NS, tag);
+for (var k in attrs) { n.setAttribute(k, attrs[k]); }
+if (text !== undefined) { n.appendChild(document.createTextNode(text)); }
+return n;
+}
+function render(box){
+var holder = box.querySelector('script[type="application/json"]');
+if (!holder) return;
+var data;
+try { data = JSON.parse(holder.textContent); } catch(e){ return; }
+if (!Array.isArray(data) || !data.length) return;
+var unit = box.getAttribute('data-unit') || '';
+var W = 660, H = 280, L = 56, R = 18, T = 22, B = 44;
+var plotW = W - L - R, plotH = H - T - B;
+var max = Math.max.apply(null, data.map(function(d){ return Number(d.value) || 0; }));
+if (max <= 0) max = 1;
+function niceCeil(v){
+if (!(v > 0)) return 0;
+var e = Math.pow(10, Math.floor(Math.log10(v)));
+var m = v / e;
+var nm = m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10;
+return nm * e;
+}
+var gstep = niceCeil(max / 4);
+var nice = gstep * 4;
+if (nice < max) nice = max * 1.1;
+var svg = el('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img',
+'aria-label': (box.getAttribute('data-title') || '数据图')});
+var ticks = 4, i, v, y;
+for (i = 0; i <= ticks; i++) {
+v = nice * i / ticks;
+y = T + plotH - plotH * i / ticks;
+svg.appendChild(el('line', {x1: L, y1: y, x2: W - R, y2: y, stroke: '#e6ecf1', 'stroke-width': 1}));
+var lab = el('text', {x: L - 8, y: y + 4, 'text-anchor': 'end', fill: '#7d8d99', 'font-size': 11},
+(Math.round(v * 10) / 10).toString());
+svg.appendChild(lab);
+}
+var slot = plotW / data.length, bw = Math.min(slot * 0.56, 54);
+data.forEach(function(d, idx){
+var val = Number(d.value) || 0;
+var h = plotH * val / nice;
+var x = L + slot * idx + (slot - bw) / 2;
+var yTop = T + plotH - h;
+svg.appendChild(el('rect', {x: x, y: yTop, width: bw, height: Math.max(h, 1),
+fill: (d.color || '#3d7ea6'), rx: 2, opacity: d.estimate ? 0.55 : 1}));
+svg.appendChild(el('text', {x: x + bw / 2, y: yTop - 6, 'text-anchor': 'middle',
+fill: '#1b3b56', 'font-size': 11.5, 'font-weight': 600}, val.toString()));
+svg.appendChild(el('text', {x: x + bw / 2, y: H - B + 18, 'text-anchor': 'middle',
+fill: '#5b6b78', 'font-size': 11.5}, String(d.label)));
+});
+svg.appendChild(el('line', {x1: L, y1: T + plotH, x2: W - R, y2: T + plotH, stroke: '#b7c4cd', 'stroke-width': 1}));
+svg.appendChild(el('text', {x: L, y: T - 8, 'text-anchor': 'start', fill: '#93a3b0', 'font-size': 11}, unit));
+box.insertBefore(svg, holder);
+box.insertAdjacentHTML('beforeend',
+'<div class="cap"><b>' + (box.getAttribute('data-title') || '') + '</b>　' +
+'周期：' + (box.getAttribute('data-period') || '未标注') + '；' +
+'地域：' + (box.getAttribute('data-region') || '未标注') + '；' +
+'口径：' + (box.getAttribute('data-scope') || '未标注') + '；' +
+'单位：' + unit + '；' +
+'属性：' + (box.getAttribute('data-nature') || '未标注') + '。' +
+'来源：' + (box.getAttribute('data-source-url')
+? '<a href="' + box.getAttribute('data-source-url') + '" target="_blank" rel="noopener">' + (box.getAttribute('data-source') || '来源') + '</a>'
+: (box.getAttribute('data-source') || '未标注')) + '</div>');
+}
+document.querySelectorAll('[data-chart]').forEach(render);
+})();
+</script>
+<script>
+(function(){
+var links = document.querySelectorAll('nav.toc a');
+var secs = Array.prototype.slice.call(document.querySelectorAll('section.sec[id]'));
+if (!secs.length) return;
+var io = new IntersectionObserver(function(entries){
+entries.forEach(function(en){
+if (!en.isIntersecting) return;
+links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+});
+}, {rootMargin: '-70px 0px -70% 0px'});
+secs.forEach(function(s){ io.observe(s); });
+})();
+</script>
+<script>
+(function(){
+document.querySelectorAll('a[href^="http"]').forEach(function(a){
+a.target = '_blank';
+a.rel = 'noopener noreferrer';
+});
+})();
+</script>
+</body>
+</html>
