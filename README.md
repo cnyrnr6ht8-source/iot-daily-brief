@@ -2,9 +2,12 @@
 
 单文件 HTML 报告，零外部依赖，由 GitHub Pages 托管。
 
-- 最新一期：2026-12-26（13 节 / 19 条条目 / 20 条来源链接）
-- 访问地址：https://cnyrnr6ht8-source.github.io/iot-daily-brief/
-- 结构：`index.html` 永远是最新一期；历史期可另存为 `archive/YYYY-MM-DD.html`
-- 部署：`.github/workflows/pages.yml` 在 push 到 `main` 时自动发布（Pages 源 = GitHub Actions）
+- 访问地址（链接永远不变）：https://cnyrnr6ht8-source.github.io/iot-daily-brief/
+- 结构：`index.html` 永远是最新一期；每期同时归档到 `archive/YYYY-MM-DD.html`
+- 当前最新：2026-12-28（13 节 / 12 条条目 / 18 条来源链接）
+- 历史归档：`archive/2026-12-26.html`、`archive/2026-12-28.html`
+- 更新方式：每天覆盖 `index.html`、新增当期归档，push 到 `main` 后 Pages 自动重建
+- Pages 源：Deploy from a branch / main / 根目录；`.nojekyll` 用于跳过 Jekyll 处理
+- `archive/` 与 `index.html` 内容一致，方便按期检索与引用
 
-数据口径：一手官方优先，份额/价格均注口径；付费报告仅引用公开摘要；不构成投资建议。
+数据口径：一手官方优先，份额/价格均注口径；付费报告仅引用公开摘要；不构成投资建议，也不是采购或投资建议。
