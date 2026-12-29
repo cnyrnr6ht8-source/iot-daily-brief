@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球 IoT 市场每日资讯简报 · 2026-12-29</title>
+<style>
+:root{
+  --navy:#0e2438; --navy2:#1b3b56; --accent:#3d7ea6; --accent2:#6aa6c8;
+  --ink:#1c2b36; --muted:#5b6b78; --line:#dde4ea; --gray:#f4f6f8; --white:#fff;
+  --star:#b07d2b; --a:#1f7a4d; --b:#3d7ea6; --c:#8a6d3b; --d:#8c3a3a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gray);color:var(--ink);
+  font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
+a{color:var(--navy2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+
+/* header */
+.masthead{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:34px 0 26px}
+.masthead .kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);margin:0 0 10px}
+.masthead h1{margin:0 0 8px;font-size:30px;line-height:1.35;font-weight:600;letter-spacing:.01em}
+.masthead .sub{margin:0;color:#c8d6e2;font-size:14px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:22px}
+.meta div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:9px 12px}
+.meta dt{font-size:11px;letter-spacing:.06em;color:#9db6c9;margin:0 0 3px}
+.meta dd{margin:0;font-size:13px;color:#fff;line-height:1.5;word-break:break-word}
+
+/* toolbar */
+.toolbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);
+  backdrop-filter:blur(6px)}
+.toolbar .inner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0}
+#q{flex:1 1 260px;min-width:180px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;font-size:14px;background:#fff;color:var(--ink)}
+#q:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(61,126,166,.14)}
+.filters{display:flex;gap:6px}
+.filters button{border:1px solid var(--line);background:#fff;color:var(--muted);font-size:12px;padding:7px 11px;border-radius:6px;cursor:pointer}
+.filters button.on{background:var(--navy2);color:#fff;border-color:var(--navy2)}
+.btn{border:1px solid var(--line);background:#fff;color:var(--navy2);font-size:13px;padding:8px 13px;border-radius:6px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.hits{font-size:12px;color:var(--muted);min-width:76px}
+
+/* layout */
+.layout{display:grid;grid-template-columns:236px minmax(0,1fr);gap:28px;padding:28px 0 60px;align-items:start}
+nav.toc{position:sticky;top:64px;max-height:calc(100vh - 90px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 10px}
+nav.toc h4{margin:0 0 8px;padding:0 8px;font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:600}
+nav.toc a{display:block;padding:6px 8px;font-size:13px;color:var(--navy2);border-left:2px solid transparent;border-radius:0 4px 4px 0}
+nav.toc a:hover{background:var(--gray);text-decoration:none}
+nav.toc a.active{border-left-color:var(--accent);background:#eef4f8;color:var(--navy);font-weight:600}
+nav.toc .grp{margin:10px 8px 4px;font-size:11px;color:#93a3b0;letter-spacing:.08em}
+
+/* sections */
+main{min-width:0}
+section.sec{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:22px;overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbfcfd,#f4f7fa)}
+.sec-head h2{margin:0;font-size:17px;font-weight:600;color:var(--navy);flex:1;line-height:1.4}
+.sec-head .num{font-size:11px;color:var(--accent);border:1px solid #cfe0ea;background:#f2f8fb;border-radius:4px;padding:2px 7px;letter-spacing:.04em}
+.toggle{border:none;background:none;color:var(--muted);font-size:12px;cursor:pointer;padding:2px 4px}
+.toggle:hover{color:var(--accent)}
+.sec-body{padding:6px 18px 18px}
+.sec.collapsed .sec-body{display:none}
+.sec-body>p{color:#33454f}
+
+/* items */
+.item{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;padding:14px 16px;margin:14px 0;background:#fff}
+.item h3{margin:0 0 8px;font-size:15.5px;font-weight:600;line-height:1.5;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chips span{font-size:11.5px;color:var(--muted);background:var(--gray);border:1px solid var(--line);border-radius:4px;padding:2px 7px;line-height:1.6}
+.chips .stars{color:var(--star);background:#fdf7ec;border-color:#f0e2c4}
+.chips .conf{font-weight:700}
+.chips .conf.a{color:var(--a);border-color:#bfe0cf;background:#f0faf5}
+.chips .conf.b{color:var(--b);border-color:#c9dfeb;background:#eff7fb}
+.chips .conf.c{color:var(--c);border-color:#e6d9bd;background:#fdf9ef}
+.chips .conf.d{color:var(--d);border-color:#e8c9c9;background:#fdf1f1}
+.chips .win{color:#8a3a3a;background:#fdf1f1;border-color:#e8c9c9;font-weight:600}
+.fact{margin:0 0 10px;color:#22323d}
+.spec{margin:0 0 10px;padding-left:18px;color:var(--muted);font-size:13.5px}
+.spec li{margin:2px 0}
+.impact,.watch{background:var(--gray);border-radius:6px;padding:9px 12px;margin:8px 0}
+.impact h4,.watch h4{margin:0 0 4px;font-size:12px;letter-spacing:.06em;color:var(--accent);font-weight:600}
+.impact p,.watch p{margin:0;font-size:13.5px;color:#2b3d49}
+.why{background:#fdf7ec;border-left:3px solid #b07d2b;padding:9px 12px;margin:8px 0;border-radius:0 6px 6px 0}
+.why h4{margin:0 0 4px;font-size:12px;letter-spacing:.06em;color:#8a6d3b;font-weight:600}
+.why p{margin:0;font-size:13.5px;color:#2b3d49}
+.src{font-size:12px;color:var(--muted);margin-top:8px;word-break:break-all}
+.src a{color:var(--accent)}
+.empty{color:var(--muted);font-size:13.5px;background:var(--gray);border:1px dashed var(--line);border-radius:6px;padding:12px 14px;margin:12px 0}
+
+/* tables & callouts */
+table.dt{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
+table.dt th,table.dt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+table.dt th{background:var(--gray);color:var(--navy);text-align:left;font-weight:600}
+.note{border-left:3px solid var(--accent);background:#f2f8fb;padding:10px 14px;margin:12px 0;font-size:13.5px;color:#2b3d49}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;background:#eef4f8;color:var(--navy2);border:1px solid #d5e4ec;margin-right:4px}
+h3.sub-h{margin:18px 0 6px;font-size:14.5px;color:var(--navy);font-weight:600}
+footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;line-height:1.8}
+
+@media (max-width:1000px){
+  .layout{grid-template-columns:1fr;gap:18px}
+  nav.toc{position:static;max-height:none;display:none}
+  .masthead h1{font-size:23px}
+}
+.audit{margin:12px 0 0;padding:7px 10px;border-left:3px solid var(--line);background:#fafbfc;color:var(--muted);font-size:12.5px;line-height:1.6;border-radius:0 4px 4px 0}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff}
+  .toolbar,nav.toc,.toggle,#top{display:none !important}
+  .layout{display:block;padding:0}
+  section.sec{border:1px solid #ccc;page-break-inside:auto;margin-bottom:14px}
+  .sec-body{display:block !important}
+  .sec-head{page-break-after:avoid;break-after:avoid}
+  .item{page-break-inside:auto;break-inside:auto}
+  .item .impact,.item .watch,.item .src,.item h3,.item .chips{page-break-inside:avoid;break-inside:avoid}
+  .audit{background:#fff;color:#333;border-left-color:#999}
+  h3.sub-h,table.dt{page-break-inside:avoid;break-inside:avoid}
+  .masthead{background:#fff;color:#000;border-bottom:2px solid #0e2438;padding:0 0 14px}
+  .masthead .kick{color:#3d7ea6}
+  .masthead h1,.masthead .sub{color:#000}
+  .meta div{background:#fff;border-color:#ccc}
+  .meta dt{color:#555}
+  .meta dd{color:#000}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div id="top"></div>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="kick">Global IoT Competitive Intelligence</p>
+    <h1>全球 IoT 市场每日资讯简报</h1>
+    <p class="sub">2026-12-29 · 六大品类 · 48 小时新品 / 30 天研究报告 / 7 天动态</p>
+    <dl class="meta">
+      <div><dt>生成时间</dt><dd>2026-12-29 09:09 CST</dd></div>
+      <div><dt>数据截止</dt><dd>2026-12-29 09:06 CST</dd></div>
+      <div><dt>时区</dt><dd>Asia/Shanghai（UTC+8）</dd></div>
+      <div><dt>时间窗口</dt><dd>新品 48h：2026-12-27 08:30 — 2026-12-29 08:30；动态 7d：2026-12-22 — 2026-12-29；研究报告 30d：2026-11-29 — 2026-12-29</dd></div>
+      <div><dt>报告版本</dt><dd>v1.0</dd></div>
+      <div><dt>口径说明</dt><dd>一手官方优先；份额/价格均注口径；付费报告仅引用公开摘要；事实、推断、预测分层标注</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap inner">
+    <input id="q" type="search" placeholder="搜索关键词：企业 / 型号 / 事件类型 / 地区…" autocomplete="off">
+    <div class="filters" id="confFilters">
+      <button data-conf="all" class="on">全部</button>
+      <button data-conf="A">A 级</button>
+      <button data-conf="B">B 级</button>
+      <button data-conf="C">C 级</button>
+      <button data-conf="D">D 级</button>
+    </div>
+    <span class="hits" id="hits"></span>
+    <button class="btn" onclick="window.print()">打印 / 存 PDF</button>
+    <a class="btn" href="#top">回到顶部</a>
+  </div>
+</div>
+
+<div class="wrap layout">
+  <nav class="toc" aria-label="目录">
+    <h4>目录</h4>
+    <div class="grp">概览</div>
+    <a href="#summary">执行摘要</a>
+    <div class="grp">六大品类</div>
+    <a href="#cat-lock">智能门锁</a>
+    <a href="#cat-speaker">智能音箱</a>
+    <a href="#cat-broadband">无线宽带</a>
+    <a href="#cat-router">家庭路由器</a>
+    <a href="#cat-auto">车载通信</a>
+    <a href="#cat-module">通信模组及芯片</a>
+    <div class="grp">研究与竞争</div>
+    <a href="#research">市场研究报告</a>
+    <a href="#players">企业动态</a>
+    <a href="#policy">标准与监管</a>
+    <div class="grp">分析</div>
+    <a href="#chain">产业链与洞察</a>
+    <a href="#watchlist">观察清单</a>
+    <div class="grp">附录</div>
+    <a href="#gaps">信息缺口</a>
+    <a href="#dedup">跨期去重台账</a>
+  </nav>
+  <main id="content">
+
+    <section class="sec" id="summary">
+      <div class="sec-head"><span class="num">01</span><h2>执行摘要</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <div class="note">本期 6 条品类动态 + 2 份研究报告。48 小时窗口内未核实到厂商“正式发布”的全新产品；以下为 7 天窗口内可核验的变化。</div>
+        <ol>
+          <li><b>印度 FWA 持续放量，Jio 一家独大。</b>TRAI 11 月统计：FWA 电话用户 1,983 万（环比 +1.56%），Jio 占 77.60%、拿走当月 97.7% 的 FWA 净增；Omdia 预测全球 FWA 用户 2030 年达 1.5 亿，印度 3,700 万居首。影响环节：FWA CPE 与 5G 模组需求。</li>
+          <li><b>车联网 TCU 产能向印度下沉。</b>LG 电子印度公司成立首个汽车 B2B 业务，Sri City 工厂先产 TCU，已锁定一家全球车企项目，目标 2028 年销售；董事会已批准，仍待股东会 MOA 变更与监管批准。</li>
+          <li><b>蜂窝模组走向多制式共封装。</b>Telit Cinterion CMB100 四款制式（5G NR RedCap / LTE Cat 4 / Cat 1 bis / Cat M1）共用同一封装，由 Mouser 全球铺货；广和通基于展锐 V620 的 5G FWA 模组 FG670-EAU 通过欧盟 CE 认证。</li>
+          <li><b>eRedCap 商用节奏排到 2027 下半年。</b>Sequans 目标 2027 年底向客户送样 eRedCap 芯片，AT&T 计划 2027H2 经 5G SA 软件升级全国商用；芯片成本目标对标 Cat 1 bis。</li>
+          <li><b>中国智能锁换新线再添新品。</b>TCL X11 系列三款（X11 Pro / X11D Pro / X11D Ultra）12 月中旬预售，2027 年 1 月上市，覆盖 2000–4000 元档，标配 5 吋双屏、AI 语音与双摄。智能音箱、家庭路由器两品类本轮未核实到符合窗口的动态。</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec cat" id="cat-lock">
+      <div class="sec-head"><span class="num">02</span><h2>智能门锁</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+
+        <article class="item" data-cat="智能门锁" data-type="开放预订" data-conf="C" data-value="3"
+                 data-date="2026-12-23" data-event-date="2026-12-23" data-region="中国" data-window="in">
+          <h3>TCL 开启 X11 系列智能锁预售：三款覆盖 2000–4000 元档，2027 年 1 月上市</h3>
+          <div class="chips">
+            <span>2026-12-23</span><span>开放预订</span><span>中国</span>
+            <span class="stars">★★★☆☆</span><span class="conf">C</span><span>新</span>
+          </div>
+          <p class="fact">TCL 于 12 月中旬开启 X11 系列智能锁预售，2027 年 1 月三款同步上市；X11 Pro、X11D Pro、X11D Ultra 分别对应 2000、3000、4000 元价格段。</p>
+          <ul class="spec">
+            <li>屏幕：全系 5 吋双屏（门外 720×1280、500 尼特、触控响应 &lt;100ms；门内 5 吋 IPS），门上即可完成人脸/指纹录入。</li>
+            <li>感知：上下双摄（上 400 万像素 160°、下 200 万像素 120°），24GHz 毫米波雷达抓拍，包裹检测与双向音视频对讲。</li>
+            <li>语音：端侧 AI 语音芯片 + 伏羲 AI 大模型，支持普通话、四川话、闽南话、广东话、上海话，离线可用。</li>
+            <li>高端款：X11D Ultra 增掌静脉识别与离家守护；双锂电池；事件具体日期未披露，预售启动于 12 月中旬。</li>
+            <li>行业背景（奥维云网，经智电网转述）：2026 年前三季度中国智能门锁线上零售量 498.2 万套，同比 −12.7%；零售额 44.9 亿元，同比 −22.8%。</li>
+          </ul>
+          <div class="impact"><h4>商业影响</h4><p>中国智能锁市场从首装进入换新升级阶段，多摄、大屏、AI 语音成为中高端主打卖点；TCL 以三档价位段切入主流换新市场，对同价位段国产锁厂形成直接竞争。</p></div>
+          <div class="watch"><h4>后续观察</h4><p>2027 年 1 月正式开售价与 SKU 口径、线上线下铺货进度；Ultra 款掌静脉识别的实际良品率与用户反馈。</p></div>
+          <div class="src">来源：<a href="http://news.zdwang.com/a/202612/23104235.html" target="_blank" rel="noopener noreferrer">智电网 · TCL 发布 X11 系列智能锁（2026-12-23）</a></div>
+        </article>
+
+        <p class="audit" data-audit="智能门锁">双名检索台账｜中文名：TCL X11 系列（X11 Pro / X11D Pro / X11D Ultra）｜英文名或型号：未见独立英文名，型号 X11 Pro、X11D Pro、X11D Ultra｜结论：已查</p>
+      </div>
+    </section>
+
+    <section class="sec cat" id="cat-speaker">
+      <div class="sec-head"><span class="num">03</span><h2>智能音箱</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <div class="empty">本轮未核实到符合 7 天窗口的智能音箱新品、新报告或品牌动态。已执行检索：中文“智能音箱 新品 发布 上市 after:2026-12-26”；英文“smart speaker launch release after:2026-12-26”；品牌侧 Amazon Echo、Google Home、Apple HomePod、小米、华为、声阔、绿联近期动态。匿名传闻线索见“信息缺口”章节，未进入正文。</div>
+        <p class="audit" data-audit="智能音箱">双名检索台账｜中文名：无（本轮未检索到中国厂商新品）｜英文名或型号：未核实到｜结论：未核实到</p>
+      </div>
+    </section>
+
+    <section class="sec cat" id="cat-broadband">
+      <div class="sec-head"><span class="num">04</span><h2>无线宽带（FWA CPE / 终端）</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+
+        <article class="item" data-cat="无线宽带" data-type="商用部署" data-conf="B" data-value="4"
+                 data-date="2026-12-24" data-event-date="2026-11-30" data-region="印度" data-window="in">
+          <h3>印度 TRAI 11 月：FWA 电话用户 1,983 万，Jio 占 77.60% 并拿走 97.7% 净增</h3>
+          <div class="chips">
+            <span>2026-12-24 发布</span><span>商用部署</span><span>印度</span>
+            <span class="stars">★★★★☆</span><span class="conf">B</span><span>新</span>
+          </div>
+          <p class="fact">据 TRAI 订阅报告（2026-12-24 发布），2026 年 11 月印度 FWA 电话用户 1,983 万，环比 +1.56%；其中 5G FWA 1,381 万，免许可频段（UBR）FWA 602 万。</p>
+          <ul class="spec">
+            <li>广义 FWA 宽带（含无电话业务连接）：2,025 万（10 月 1,998 万）。</li>
+            <li>运营商份额：Reliance Jio 1,571 万（77.60%，当月净增 297,821）；Bharti Airtel 412 万（20.33%，净增 6,903）；BSNL 22 万（1.08%）；IBUS 12 万（0.57%）；Intech Online 2 万（0.10%）。</li>
+            <li>口径提示：TRAI 口径下“FWA 电话用户”与“广义 FWA 宽带连接”不可混用；上述为机构统计实际值，非厂商自述。</li>
+            <li>同期背景：印度 M2M 用户 1.5177 亿（环比 +1.94%），Airtel 占 M2M 当月净增 58.2%。</li>
+          </ul>
+          <div class="impact"><h4>商业影响</h4><p>印度是当前 FWA 增长最快的大众市场之一，Jio 凭借 JioAirFiber 形成主导格局；持续放量直接拉动 5G FWA CPE 与配套模组采购，二线运营商的 CPE 选型空间有限。</p></div>
+          <div class="watch"><h4>后续观察</h4><p>2027 年 1 月下旬发布的 12 月 TRAI 月报：FWA 净增是否延续、5G FWA 占比变化、Airtel 能否缩小份额差距。</p></div>
+          <div class="src">来源：<a href="https://telecomlead.com/telecom-services/india-telecom-subscribers-november-2026-jio-airtel-vi-bsnl-129218" target="_blank" rel="noopener noreferrer">TelecomLead · TRAI November 2026 Telecom Subscribers（2026-12-24，原始口径：TRAI 订阅报告）</a></div>
+        </article>
+
+        <p class="audit" data-audit="无线宽带">双名检索台账｜中文名：无（本条为海外主体统计与预测）｜英文名或型号：FWA / 5G FWA / UBR FWA｜结论：已查</p>
+      </div>
+    </section>
+
+    <section class="sec cat" id="cat-router">
+      <div class="sec-head"><span class="num">05</span><h2>家庭路由器</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <div class="empty">本轮未核实到符合 7 天窗口的家庭路由器新品、上市或官方动态。已执行检索：中文“路由器 新品 发布 WiFi 7/8 after:2026-12-26”；英文“Wi-Fi 7 / Wi-Fi 8 home router launch after:2026-12-26”；品牌侧 GL.iNet、Ubiquiti、TP-Link、小米、华为、华硕、Netgear 近期动态。检索中出现的电商聚合页、旧闻转载不计入事实来源。</div>
+        <p class="audit" data-audit="家庭路由器">双名检索台账｜中文名：无｜英文名或型号：未核实到｜结论：未核实到</p>
+      </div>
+    </section>
+
+    <section class="sec cat" id="cat-auto">
+      <div class="sec-head"><span class="num">06</span><h2>车载通信（T-Box / TCU）</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+
+        <article class="item" data-cat="车载通信" data-type="合作并购" data-conf="C" data-value="4"
+                 data-date="2026-12-23" data-event-date="2026-12-23" data-region="印度 / 韩国" data-window="in">
+          <h3>LG 电子印度进入 Vehicle Solutions 业务：Sri City 工厂先做 TCU，锁定一家全球车企项目，目标 2028 年销售</h3>
+          <div class="chips">
+            <span>2026-12-23</span><span>合作并购</span><span>印度 / 韩国</span>
+            <span class="stars">★★★★☆</span><span class="conf">C</span><span>新</span>
+          </div>
+          <p class="fact">LG Electronics India 于 2026-12-23（新德里）宣布进入汽车 Vehicle Solutions（VS）业务，为其首个汽车 B2B 业务线；拟在安得拉邦 Sri City 第三工厂分期建设 VS 产线，首期生产网联汽车 TCU（远程信息处理终端）。</p>
+          <ul class="spec">
+            <li>项目节点：已获得一家全球车企的 TCU 定点项目；2027 年建厂与产线分期安装，2028 年完成产品验证、SOP 并启动销售；客户名称未披露。</li>
+            <li>审批状态：业务线已于 2026-11-05 经董事会批准；尚待股东批准公司章程大纲（MOA）变更及适用监管批准。</li>
+            <li>全球基数：LG 2025 年居全球车联网（telematics）市场第一，份额 23%；VS 公司 2025 年收入 KRW 11.13 万亿（约 77.1 亿美元），在 15 个国家约 18,300 名员工。</li>
+            <li>市场背景（第三方测算，经稿件引用）：印度汽车电子市场 2022 年 91 亿美元，预计 2032 年达 637 亿美元；LGE India 当前 B2B 约占收入 10–11%，目标三年内超 15%。</li>
+          </ul>
+          <div class="impact"><h4>商业影响</h4><p>全球车联网 Tier1 将产能向印度本地化转移，受益于“Make in India”政策与本地车企、在印跨国车企需求；对印度本土 TCU 供应链及在印布局的模组厂商构成新的合作与竞争变量。</p></div>
+          <div class="watch"><h4>后续观察</h4><p>定点客户身份披露、MOA 变更与监管审批结果；2027 年产线建设进度；首批 TCU 的通信模组选型与车规认证。</p></div>
+          <div class="src">来源：<a href="https://theindiawatch.co.in/lg-electronics-india-enters-vehicle-solutions-business" target="_blank" rel="noopener noreferrer">The India Watch · LG Electronics India Enters Vehicle Solutions Business（2026-12-23，转述 LG 新闻稿）</a></div>
+        </article>
+
+        <p class="audit" data-audit="车载通信">双名检索台账｜中文名：无（LG Electronics India，海外主体）｜英文名或型号：Vehicle Solutions（VS）/ TCU（Telematics Control Unit）｜结论：已查</p>
+      </div>
+    </section>
+
+    <section class="sec cat" id="cat-module">
+      <div class="sec-head"><span class="num">07</span><h2>通信模组及芯片</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+
+        <article class="item" data-cat="通信模组及芯片" data-type="认证" data-conf="C" data-value="3"
+                 data-date="2026-12-28" data-event-date="2026-12-28" data-region="中国 / 欧盟" data-window="in">
+          <h3>广和通 FG670-EAU 5G FWA 模组通过欧盟 CE 认证，基于紫光展锐 V620 平台</h3>
+          <div class="chips">
+            <span>2026-12-28</span><span>认证</span><span>中国 / 欧盟</span>
+            <span class="stars">★★★☆☆</span><span class="conf">C</span><span>新</span>
+          </div>
+          <p class="fact">广和通新一代 5G FWA 模组 FG670-EAU 正式通过欧盟 CE 认证，射频性能、电磁兼容与电气安全相关测试及技术文件审核均已通过，具备面向全球客户规模化交付条件。</p>
+          <ul class="spec">
+            <li>平台：紫光展锐新一代 5G FWA 平台 V620。</li>
+            <li>认证口径：CE 覆盖射频、EMC、电气安全合规；具体频段、传输速率与配套 CPE 机型未在公开消息中披露。</li>
+            <li>来源说明：消息经证券时报·人民财讯转述广和通口径；本轮未在广和通官网检索到对应新闻稿，可信度按 C 级处理。</li>
+          </ul>
+          <div class="impact"><h4>商业影响</h4><p>展锐 V620 平台在 5G FWA 模组侧再落一子，CE 认证打开欧洲与出海终端客户的合规通道；对基于高通平台的同类 FWA 模组形成价位段竞争。</p></div>
+          <div class="watch"><h4>后续观察</h4><p>配套 CPE 终端机型与客户名单；V620 平台在欧洲运营商的认证清单；2027 年一季度出货口径。</p></div>
+          <div class="src">来源：<a href="https://stcn.com/article/detail/4397950.html" target="_blank" rel="noopener noreferrer">证券时报·人民财讯 · 广和通 FG670-EAU 通过 CE 认证（2026-12-28）</a></div>
+        </article>
+
+        <article class="item" data-cat="通信模组及芯片" data-type="出货" data-conf="B" data-value="3"
+                 data-date="2026-12-22" data-event-date="2026-12-22" data-region="全球 / 欧洲" data-window="in">
+          <h3>Telit Cinterion CMB100 嵌入式模组入驻 Mouser：RedCap / Cat 4 / Cat 1 bis / Cat M1 共用封装</h3>
+          <div class="chips">
+            <span>2026-12-22</span><span>出货</span><span>全球 / 欧洲</span>
+            <span class="stars">★★★☆☆</span><span class="conf">B</span><span>新</span>
+          </div>
+          <p class="fact">Mouser Electronics 开始备货销售 Telit Cinterion CMB100 系列嵌入式蜂窝模组；四款制式共用同一 PCB 封装，支持在不同连接制式间迁移。</p>
+          <ul class="spec">
+            <li>制式：5G NR RedCap、LTE Cat 4、LTE Cat 1 bis、Cat M1。</li>
+            <li>接口与能力：USB / UART / GPIO；内置 TCP/IP 与 UDP/IP 协议栈；集成 GNSS；零接触入网、远程配置与 FOTA。</li>
+            <li>开发生态：配套 CMB100 开发板，板载 STM32 主控，兼容约 2,000 款 mikroBUS Click 扩展板，支持四款模组变体。</li>
+            <li>应用场景：IoT 设备、智能传感器与监测设备、商用与工业产品、超紧凑计算系统。</li>
+          </ul>
+          <div class="impact"><h4>商业影响</h4><p>多制式共封装降低客户认证、库存与设计迁移成本，模组分销渠道进一步下沉到工程师选型环节；RedCap 版本与 Cat 1 bis 版本直接对标国内同类多模模组。</p></div>
+          <div class="watch"><h4>后续观察</h4><p>RedCap 变体的量产机型与客户；CMB100 在欧洲运营商的认证进展；定价与供货周期。</p></div>
+          <div class="src">来源：<a href="https://www.mouser.com/en/new/telit-cinterion/telit-cinterion-cmb100-embedded-modems/" target="_blank" rel="noopener noreferrer">Mouser Electronics · Telit Cinterion CMB100 Embedded Modems 产品页（2026-12-22）</a>；<a href="https://www.militaryaerospace.com/directory/communications-and-peripherals/data-buses-and-networking-wireless-networks/press-release/55426764/telit-cinterions-cmb100-embedded-modems-now-available-at-mouser-reduce-development-complexity-and-time-to-market" target="_blank" rel="noopener noreferrer">Military Aerospace 转载 Mouser 新闻稿（2026-12-22）</a></div>
+        </article>
+
+        <article class="item" data-cat="通信模组及芯片" data-type="预告" data-conf="C" data-value="4"
+                 data-date="2026-12-25" data-event-date="2026-12-20" data-region="法国 / 美国" data-window="in">
+          <h3>Sequans 目标 2027 年底送样 eRedCap 芯片，AT&amp;T 计划 2027H2 全国商用</h3>
+          <div class="chips">
+            <span>2026-12-25 整合报道</span><span>预告</span><span>法国 / 美国</span>
+            <span class="stars">★★★★☆</span><span class="conf">C</span><span>新</span>
+          </div>
+          <p class="fact">Sequans 称其 eRedCap 测试芯片已在内部六个月，目标 2027 年底向客户送样；AT&amp;T 计划 2027 年下半年经 5G 独立组网（SA）软件升级全国商用 eRedCap，更广泛部署预计在 2028 年。</p>
+          <ul class="spec">
+            <li>速率：Ericsson 侧口径 eRedCap 峰值双向各 10 Mbps；应用包括智能电表、资产追踪、低端摄像头与非流媒体车载远程通信。</li>
+            <li>模组路线：两款 pin 兼容、同软件接口模组——Monarch（回退 LTE-M）、Calliope（回退 Cat 1 bis）；不规划 2G/3G 回退。</li>
+            <li>网络前提：5G SA 为 eRedCap 前提，全球约 100 张 SA 网络；Ericsson 预计网络基础设施 2027H2 就绪。</li>
+            <li>成本：芯片成本目标对标 Cat 1 bis；全双工模组较半双工版本示例溢价 1–2 美元（厂家估算，随产量与频段变化）；AT&amp;T 认证是合规销售前提。</li>
+            <li>来源说明：原始报道 American Market News 2026-12-20，Droam 2026-12-25 整合 Ericsson 与模组侧信息；属公司计划/运营商规划，非承诺。</li>
+          </ul>
+          <div class="impact"><h4>商业影响</h4><p>eRedCap 定位填补 Cat 1 bis 与 RedCap 之间的低中速段，2027H2 是北美商用关键节点；Sequans、AT&amp;T、Ericsson 三方节奏为模组厂排产与认证提供时间坐标。</p></div>
+          <div class="watch"><h4>后续观察</h4><p>2027 年底送样节点；AT&amp;T 认证名单与合规模组型号；2028 年规模化部署口径。</p></div>
+          <div class="src">来源：<a href="https://droam.news/iot-m2m/sequans-targets-eredcap-chip-samples-as-att-eyes-2027-launch/" target="_blank" rel="noopener noreferrer">Droam · Sequans targets eRedCap chip samples as AT&amp;T eyes 2027 launch（2026-12-25）</a></div>
+        </article>
+
+        <p class="audit" data-audit="通信模组及芯片">双名检索台账｜中文名：广和通 FG670-EAU、泰利特 CMB100、Sequans eRedCap｜英文名或型号：FG670-EAU / CMB100（5G NR RedCap、LTE Cat 4、Cat 1 bis、Cat M1）/ Monarch、Calliope｜结论：已查</p>
+      </div>
+    </section>
+
+    <section class="sec" id="research">
+      <div class="sec-head"><span class="num">08</span><h2>近 30 天专业市场研究报告</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <div class="note">仅收滚动 30 天内专业机构报告；付费报告只引用公开摘要，指标、周期、地域、口径与预测属性均标注。</div>
+        <table class="dt">
+          <thead><tr><th>机构</th><th>报告 / 核心结论</th><th>指标与口径</th><th>报告日期</th><th>来源</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Omdia</td>
+              <td>全球 FWA 用户预计 2024 年 7,100 万增至 2030 年 1.5 亿；5G FWA 细分 CAGR 23%；2030 年 FWA 服务总收入 460 亿美元，高端 5G 服务占更大份额。地区：印度 2030 年 3,700 万（占全球 40%，最大市场）；美国 2,000 万；尼日利亚、意大利、日本进入前五。分析师 Nicole McCormick。<b>付费报告，仅引用公开摘要。</b></td>
+              <td>指标：FWA 订阅用户数（百万）、服务收入（十亿美元）；周期：2024–2030；地域：全球及主要市场；属性：机构预测；口径：FWA 含 4G LTE、5G 与专有 FWA/WiMax，摘要中“1.5 亿”为全球 FWA 用户口径。</td>
+              <td>2026-12-22</td>
+              <td><a href="https://www.199it.com/archives/1791589.html" target="_blank" rel="noopener noreferrer">199IT 转述 Omdia 公开摘要</a></td>
+            </tr>
+            <tr>
+              <td>中国信通院（CAICT）工物所</td>
+              <td>《智能物联网技术与应用研究报告（2026 年）》：从智能嵌入、能力协同、反馈闭环三个维度界定智能物联网内涵；演进脉络为物品识别→感知互联→泛在连接→智联阶段；研判关键技术、典型应用、产业链布局与商业模式。引用《推动物联网产业创新发展行动方案（2026—2028 年）》；ITU-T 2026 年 6 月批准 Y.4618《智能物联网——参考模型与要求》。</td>
+              <td>指标：定性框架与阶段划分；周期：2026 年；地域：中国为主，参照国际标准；属性：官方研究观点；无市场规模预测数字。</td>
+              <td>2026-12-25</td>
+              <td><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261225414174150570.pdf" target="_blank" rel="noopener noreferrer">中国信通院官方报告 PDF</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="players">
+      <div class="sec-head"><span class="num">09</span><h2>重点企业 / 竞争动态</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <ul>
+          <li><b>广和通（Fibocom）：</b>5G FWA 模组 FG670-EAU（展锐 V620）通过欧盟 CE，具备规模化交付条件；官方新闻稿待补，当前为媒体转述口径。</li>
+          <li><b>Telit Cinterion：</b>CMB100 多制式模组经 Mouser 全球铺货，RedCap/Cat 4/Cat 1 bis/Cat M1 共封装，配套 STM32 开发板与 mikroBUS 生态。</li>
+          <li><b>Sequans：</b>eRedCap 芯片 2027 年底送样目标；Monarch/Calliope 两款 pin 兼容模组分别回退 LTE-M、Cat 1 bis；成本目标对标 Cat 1 bis。</li>
+          <li><b>LG Electronics India：</b>进入汽车 VS 业务，Sri City 工厂先产 TCU，锁定一家全球车企项目，2028 年销售；审批与客户身份待披露。</li>
+          <li><b>运营商侧：</b>Reliance Jio 印度 FWA 份额 77.60%，当月净增占比 97.7%；Airtel 在 M2M 连接份额领先（61.07%）。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="policy">
+      <div class="sec-head"><span class="num">10</span><h2>标准、监管与频谱政策</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <div class="empty">本轮 7 天窗口内未核实到新发布或生效的 IoT 相关标准、监管文件或频谱政策。已检索：工信部/CAICT 公告、FCC、Ofcom、欧盟、3GPP/GSMA/WFA/CSA/Thread Group 近期动态；上期已报的 FCC UWB 规则现代化、CSA Aliro 白皮书、河北 6G 部省协同试点无实质新增。报告内引用的 ITU-T Y.4618 为 2026 年 6 月批准的既有标准，列入研究报告背景，不视为本期政策进展。</div>
+      </div>
+    </section>
+
+    <section class="sec" id="chain">
+      <div class="sec-head"><span class="num">11</span><h2>产业链影响与当日洞察</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <h3 class="sub-h">1. FWA：运营商扩张传导到 CPE 与模组需求</h3>
+        <p><b>事实：</b>印度 11 月 FWA 电话用户 1,983 万、环比 +1.56%，Jio 主导；Omdia 预测 2030 年全球 FWA 1.5 亿、印度居首。<b>推断：</b>大众市场 FWA 放量优先拉动室内 CPE 与 5G 模组出货，价格敏感型市场对模组成本与认证速度要求提高。<b>预测（机构口径）：</b>2030 年 FWA 服务收入 460 亿美元，高端 5G 服务占比上升；该预测来自 Omdia 付费报告公开摘要，实际节奏取决于网络覆盖与套餐捆绑。</p>
+        <h3 class="sub-h">2. 模组：多制式共封装 + eRedCap 补位</h3>
+        <p><b>事实：</b>CMB100 四制式共用封装；Sequans eRedCap 2027 年底送样、AT&amp;T 2027H2 商用。<b>推断：</b>共封装降低认证与库存成本，是模组厂应对制式碎片化的通用策略；eRedCap 成熟后将在电表、追踪、低端摄像头等中速场景分流部分 Cat 1 bis 需求。<b>待验证：</b>eRedCap 实际成本能否贴近 Cat 1 bis，取决于量产规模与频段。</p>
+        <h3 class="sub-h">3. 车载通信：TCU 本地化制造与新进入者</h3>
+        <p><b>事实：</b>LG 在印度布局 TCU 产线并锁定全球车企项目。<b>推断：</b>印度汽车电子本地化政策与本土车联网需求，吸引消费电子与座舱 Tier1 向下游终端延伸；前期 TCU 仍以成熟蜂窝模组为主，车规认证是进入门槛。<b>风险提示：</b>LG 印度业务尚待 MOA 变更与监管批准，项目节点存在不确定性。</p>
+        <h3 class="sub-h">4. 消费端：智能锁换新驱动多摄/大屏/AI 语音</h3>
+        <p><b>事实：</b>奥维云网口径前三季度线上零售量额双降，但中高端价格段逆势增长；TCL X11 三款以双屏、双摄、端侧语音切入换新市场。<b>推断：</b>换新用户更关注全家可用性与门口看护，双摄、大屏与本地语音成为差异化配置；具体份额变化需待后续零售月报验证。</p>
+      </div>
+    </section>
+
+    <section class="sec" id="watchlist">
+      <div class="sec-head"><span class="num">12</span><h2>未来 30 天观察清单</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <table class="dt">
+          <thead><tr><th>观察项</th><th>验证指标</th><th>时间点</th></tr></thead>
+          <tbody>
+            <tr><td>印度 FWA 月度走势</td><td>12 月 FWA 电话用户净增、5G FWA 占比、Jio/Airtel 份额变化</td><td>2027-01 下旬（TRAI 12 月月报）</td></tr>
+            <tr><td>TCL X11 系列上市表现</td><td>三款实际开售价、SKU 口径、线上线下铺货与首月零售量</td><td>2027-01 上市后</td></tr>
+            <tr><td>LG India VS 业务落地</td><td>定点客户身份、MOA 变更与监管审批、2027 产线进度、TCU 模组选型</td><td>2027 年上半年</td></tr>
+            <tr><td>eRedCap 商用节奏</td><td>Sequans 送样节点、AT&amp;T 认证模组名单、2028 规模化部署口径</td><td>2027 年底送样；2027H2 商用</td></tr>
+            <tr><td>展锐 V620 FWA 模组出海</td><td>FG670-EAU 配套 CPE 机型、欧洲运营商认证、一季度出货口径</td><td>2027 年一季度</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="gaps">
+      <div class="sec-head"><span class="num">13</span><h2>信息缺口与待核实事项</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <ul>
+          <li><b>OpenAI 智能音箱（D 级线索，不入结论）：</b>媒体传其智能音箱最早推迟至 2027 年 3/4 月发布，售价或超 300 美元、无屏、带摄像头与麦克风；来源为匿名报道与供应链信息，未获官方证实，仅作待核实线索。</li>
+          <li><b>Nordic nRF93M1 / nRF91M1 量产：</b>官方新闻稿日期 2026-12-10，已超出 7 天窗口；本轮未纳入正文，下期若无新进展不再列。</li>
+          <li><b>甄鸿芯（MaxWave Micro / 智汇芯联）5G-A 无源 IoT 标签：</b>基于 3GPP R19 的无电池芯片与标签在 2026 年 6G 发展大会展示，通信距离 150–200 米，已在仓储、制造、医院、博物馆/档案等场景开展 10 个试点；12 月 28 日地方媒体为企业专访，事件本身窗口外，待后续官方产品发布口径。</li>
+          <li><b>EZVIZ Y3000FVP Plus 阿联酋上市：</b>BusinessWire 原始稿件日期 2025-08-18，12 月聚合站转载，属旧闻回收，未纳入本期。</li>
+          <li><b>Ubiquiti Whole-Home WiFi（UniFi Express 7 / UX7）：</b>官方博客 2026-11-26、首发 2026-09-02，超出 30 天窗口；Notebookcheck 12-22 为迟来报道。</li>
+          <li><b>TP-Link 日本 Wi-Fi 8 系列（Archer 8 Ultra BN800）：</b>发布日期 2026-12-02，超出 7 天窗口。</li>
+          <li><b>Harman 印度浦那工厂扩建（INR 3.45B / 约 4,200 万美元）：</b>事件日期 2025-10-27，旧闻。</li>
+          <li><b>美格 SLM750 日本 SoftBank / Docomo / KDDI 认证：</b>官方页面日期 2022-11-02，旧闻被聚合站转载。</li>
+          <li><b>空检索记录：</b>“智能音箱 新品 after:2026-12-26”“家庭路由器新品 after:2026-12-26”“5G CPE 品牌新品 after:2026-12-26”“车载 T-Box 定点/量产 after:2026-12-26”“IoT 政策/标准 after:2026-12-22”——本轮未发现符合窗口与可信度要求的新条目。以上为“本轮未核实到”，不等同于相关市场没有发生变化。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="dedup">
+      <div class="sec-head"><span class="num">14</span><h2>跨期去重与窗口合规台账</h2><button class="toggle" aria-expanded="true">收起</button></div>
+      <div class="sec-body">
+        <h3 class="sub-h">① 本期剔除（上期已报、无实质新增）</h3>
+        <table class="dt">
+          <thead><tr><th>上期条目（2026-12-28 期）</th><th>品类</th><th>剔除理由</th></tr></thead>
+          <tbody>
+            <tr><td>DESLOC S150 Max 北美双摄智能锁 399.99 美元</td><td>智能门锁</td><td>同产品，本期无价格/渠道/认证新增，剔除。</td></tr>
+            <tr><td>洛图：2026 年 1–8 月中国音箱线上 181.2 万台、同比 −42.7%、均价 277.6 元</td><td>智能音箱</td><td>同一份统计，本期无新口径数据，剔除。</td></tr>
+            <tr><td>etisalat 9-29 上线 U6GHz；du 商用 CPE 5Gbps</td><td>无线宽带</td><td>同事件，本期无新增，剔除。</td></tr>
+            <tr><td>GL.iNet 云帆 V7（Velica 7 / GL-VB7200BE）国内开售主路由 1,099 元</td><td>家庭路由器</td><td>同产品，本期无新增 SKU/价格信息，剔除。</td></tr>
+            <tr><td>Docomo HR03 2027 年 1 月下旬支持 Matter/Thread</td><td>家庭路由器</td><td>同预告，本期无新增，剔除。</td></tr>
+            <tr><td>印度 Minda × 经纬恒润合作协议</td><td>车载通信</td><td>同合作事件，本期无定点/量产新增，剔除。</td></tr>
+            <tr><td>上海海思 Hi3322V RISC-V 穿戴芯片（&lt;2 美元、星闪 2.0）</td><td>模组芯片</td><td>同产品，本期无新增，剔除。</td></tr>
+            <tr><td>Counterpoint Q3 模组出货 +14%、营收 +25%，存储短缺 2027 年底前不缓解</td><td>模组芯片</td><td>同一份报告；本期转载补充 Quectel 36.5% 份额、Cat 1 bis 近 60% 占比等细节，但属同一报告口径复述，无新增统计周期或口径修正，剔除。</td></tr>
+            <tr><td>韩国 UNIUNI SAVVY SPACE AI 获 CES 2027 Best of Innovation</td><td>企业动态</td><td>同事件，本期无新增，剔除。</td></tr>
+            <tr><td>FCC 拟现代化 UWB 规则；CSA 白皮书绑定 Aliro 智能锁</td><td>标准监管</td><td>同政策/标准进展，本期无新增文件或生效节点，剔除。</td></tr>
+            <tr><td>河北成为工信部 6G 部省协同试点首批省份、雄安示范区</td><td>标准监管</td><td>同政策事件，本期无新增，剔除。</td></tr>
+          </tbody>
+        </table>
+        <h3 class="sub-h">② 本期较上期更新</h3>
+        <p>无。本期 6 条品类动态均为上期未覆盖的新主体/新事件；上期报告条目本期无实质新增。</p>
+        <h3 class="sub-h">③ 窗口外纳入依据</h3>
+        <p>本期未将窗口外条目纳入正文。窗口外线索（Nordic 量产稿 12-10、EZVIZ 阿联酋 2025-08、甄鸿芯 6G 大会展示等）已列入“信息缺口”，未占正文条目。</p>
+        <p class="audit" data-audit="跨期去重">跨期去重台账｜上期：2026-12-28 期（11 条已推）｜比对范围：archive/2026-12-28.html 全部条目｜剔除：11 条｜更新：0 条｜窗口外：0 条纳入｜结论：本期无同产品、同事件、同报告新增，上期条目全部剔除；本期 6 条品类动态 + 2 份研究报告均为新线索。</p>
+      </div>
+    </section>
+
+    <footer class="rpt">
+      数据截止：2026-12-29 09:06 CST｜时区：Asia/Shanghai（UTC+8）｜生成时间：2026-12-29 09:09 CST<br>
+      本报告仅基于公开来源整理，事实、推断、预测分层标注；不构成投资建议。<br>
+      报告为独立 HTML 文件，请下载后本地归档；本系统不托管、不写入用户设备或云盘。
+    </footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.sec-head .toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var sec = btn.closest('section');
+      sec.classList.toggle('collapsed');
+      btn.textContent = sec.classList.contains('collapsed') ? '展开' : '收起';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var items = Array.prototype.slice.call(document.querySelectorAll('article.item'));
+  var q = document.getElementById('q');
+  var hits = document.getElementById('hits');
+  var activeConf = 'all';
+  var confBtns = document.querySelectorAll('#confFilters button');
+  function apply(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var n = 0;
+    items.forEach(function(el){
+      var conf = el.getAttribute('data-conf') || '';
+      var okConf = (activeConf === 'all') || (conf === activeConf);
+      var okKw = !kw || el.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = okConf && okKw;
+      el.style.display = show ? '' : 'none';
+      if (show) n++;
+    });
+    hits.textContent = kw || activeConf !== 'all' ? ('命中 ' + n + ' / ' + items.length) : ('条目 ' + items.length);
+  }
+  if (q) q.addEventListener('input', apply);
+  confBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      confBtns.forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      activeConf = b.getAttribute('data-conf');
+      apply();
+    });
+  });
+  apply();
+})();
+</script>
+<script>
+(function(){
+  var links = document.querySelectorAll('nav.toc a');
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section.sec[id]'));
+  if (!secs.length) return;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+    });
+  }, {rootMargin: '-70px 0px -70% 0px'});
+  secs.forEach(function(s){ io.observe(s); });
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('a[href^="http"]').forEach(function(a){
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+  });
+})();
+</script>
+</body>
+</html>
