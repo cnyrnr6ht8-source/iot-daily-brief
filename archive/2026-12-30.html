@@ -87,12 +87,21 @@ section.sec{background:#fff;border:1px solid var(--line);border-radius:8px;margi
 .src a{color:var(--accent)}
 .empty{color:var(--muted);font-size:13.5px;background:var(--gray);border:1px dashed var(--line);border-radius:6px;padding:12px 14px;margin:12px 0}
 
+/* charts */
+.chart{margin:16px 0;border:1px solid var(--line);border-radius:6px;padding:12px;background:#fff}
+.chart svg{width:100%;height:auto;display:block}
+.cap{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.cap b{color:var(--navy2);font-weight:600}
+table.chart-table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:13px}
+table.chart-table th,table.chart-table td{border:1px solid var(--line);padding:7px 10px;text-align:left}
+table.chart-table th{background:var(--gray);color:var(--navy);font-weight:600}
+
 /* tables & callouts */
 table.dt{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
 table.dt th,table.dt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
 table.dt th{background:var(--gray);color:var(--navy);text-align:left;font-weight:600}
 .note{border-left:3px solid var(--accent);background:#f2f8fb;padding:10px 14px;margin:12px 0;font-size:13.5px;color:#2b3d49}
-tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;background:#eef4f8;color:var(--navy2);border:1px solid #d5e4ec;margin-right:4px}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;background:#eef4f8;color:var(--navy2);border:1px solid #d5e4ec;margin-right:4px}
 h3.sub-h{margin:18px 0 6px;font-size:14.5px;color:var(--navy);font-weight:600}
 footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;line-height:1.8}
 
@@ -113,7 +122,7 @@ footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;
   .item{page-break-inside:auto;break-inside:auto}
   .item .impact,.item .watch,.item .why,.item .src,.item h3,.item .chips{page-break-inside:avoid;break-inside:avoid}
   .audit{background:#fff;color:#333;border-left-color:#999}
-  h3.sub-h,table.dt{page-break-inside:avoid;break-inside:avoid}
+  h3.sub-h,table.dt,.chart,table.chart-table{page-break-inside:avoid;break-inside:avoid}
   .masthead{background:#fff;color:#000;border-bottom:2px solid #0e2438;padding:0 0 14px}
   .masthead .kick{color:#3d7ea6}
   .masthead h1,.masthead .sub{color:#000}
