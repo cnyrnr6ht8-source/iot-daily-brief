@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球 IoT 市场每日资讯简报 2026-12-30</title>
+<style>
+:root{
+  --navy:#0e2438; --navy2:#1b3b56; --accent:#3d7ea6; --accent2:#6aa6c8;
+  --ink:#1c2b36; --muted:#5b6b78; --line:#dde4ea; --gray:#f4f6f8; --white:#fff;
+  --star:#b07d2b; --a:#1f7a4d; --b:#3d7ea6; --c:#8a6d3b; --d:#8c3a3a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gray);color:var(--ink);
+  font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
+a{color:var(--navy2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+
+/* header */
+.masthead{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:34px 0 26px}
+.masthead .kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);margin:0 0 10px}
+.masthead h1{margin:0 0 8px;font-size:30px;line-height:1.35;font-weight:600;letter-spacing:.01em}
+.masthead .sub{margin:0;color:#c8d6e2;font-size:14px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:22px}
+.meta div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:9px 12px}
+.meta dt{font-size:11px;letter-spacing:.06em;color:#9db6c9;margin:0 0 3px}
+.meta dd{margin:0;font-size:13px;color:#fff;line-height:1.5;word-break:break-word}
+
+/* toolbar */
+.toolbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);
+  backdrop-filter:blur(6px)}
+.toolbar .inner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0}
+#q{flex:1 1 260px;min-width:180px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;font-size:14px;background:#fff;color:var(--ink)}
+#q:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(61,126,166,.14)}
+.filters{display:flex;gap:6px}
+.filters button{border:1px solid var(--line);background:#fff;color:var(--muted);font-size:12px;padding:7px 11px;border-radius:6px;cursor:pointer}
+.filters button.on{background:var(--navy2);color:#fff;border-color:var(--navy2)}
+.btn{border:1px solid var(--line);background:#fff;color:var(--navy2);font-size:13px;padding:8px 13px;border-radius:6px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.hits{font-size:12px;color:var(--muted);min-width:76px}
+
+/* layout */
+.layout{display:grid;grid-template-columns:236px minmax(0,1fr);gap:28px;padding:28px 0 60px;align-items:start}
+nav.toc{position:sticky;top:64px;max-height:calc(100vh - 90px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 10px}
+nav.toc h4{margin:0 0 8px;padding:0 8px;font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:600}
+nav.toc a{display:block;padding:6px 8px;font-size:13px;color:var(--navy2);border-left:2px solid transparent;border-radius:0 4px 4px 0}
+nav.toc a:hover{background:var(--gray);text-decoration:none}
+nav.toc a.active{border-left-color:var(--accent);background:#eef4f8;color:var(--navy);font-weight:600}
+nav.toc .grp{margin:10px 8px 4px;font-size:11px;color:#93a3b0;letter-spacing:.08em}
+
+/* sections */
+main{min-width:0}
+section.sec{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:22px;overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbfcfd,#f4f7fa)}
+.sec-head h2{margin:0;font-size:17px;font-weight:600;color:var(--navy);flex:1;line-height:1.4}
+.sec-head .num{font-size:11px;color:var(--accent);border:1px solid #cfe0ea;background:#f2f8fb;border-radius:4px;padding:2px 7px;letter-spacing:.04em}
+.toggle{border:none;background:none;color:var(--muted);font-size:12px;cursor:pointer;padding:2px 4px}
+.toggle:hover{color:var(--accent)}
+.sec-body{padding:6px 18px 18px}
+.sec.collapsed .sec-body{display:none}
+.sec-body>p{color:#33454f}
+
+/* items */
+.item{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;padding:14px 16px;margin:14px 0;background:#fff}
+.item h3{margin:0 0 8px;font-size:15.5px;font-weight:600;line-height:1.5;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chips span{font-size:11.5px;color:var(--muted);background:var(--gray);border:1px solid var(--line);border-radius:4px;padding:2px 7px;line-height:1.6}
+.chips .stars{color:var(--star);background:#fdf7ec;border-color:#f0e2c4}
+.chips .conf{font-weight:700}
+.chips .conf.a{color:var(--a);border-color:#bfe0cf;background:#f0faf5}
+.chips .conf.b{color:var(--b);border-color:#c9dfeb;background:#eff7fb}
+.chips .conf.c{color:var(--c);border-color:#e6d9bd;background:#fdf9ef}
+.chips .conf.d{color:var(--d);border-color:#e8c9c9;background:#fdf1f1}
+.chips .win{color:#8a3a3a;background:#fdf1f1;border-color:#e8c9c9;font-weight:600}
+.fact{margin:0 0 10px;color:#22323d}
+.spec{margin:0 0 10px;padding-left:18px;color:var(--muted);font-size:13.5px}
+.spec li{margin:2px 0}
+.impact,.watch{background:var(--gray);border-radius:6px;padding:9px 12px;margin:8px 0}
+.impact h4,.watch h4{margin:0 0 4px;font-size:12px;letter-spacing:.06em;color:var(--accent);font-weight:600}
+.impact p,.watch p{margin:0;font-size:13.5px;color:#2b3d49}
+.why{background:#fdf7ec;border-left:3px solid #b07d2b;padding:9px 12px;margin:8px 0;border-radius:0 6px 6px 0}
+.why h4{margin:0 0 4px;font-size:12px;letter-spacing:.06em;color:#8a6d3b;font-weight:600}
+.why p{margin:0;font-size:13.5px;color:#2b3d49}
+.src{font-size:12px;color:var(--muted);margin-top:8px;word-break:break-all}
+.src a{color:var(--accent)}
+.empty{color:var(--muted);font-size:13.5px;background:var(--gray);border:1px dashed var(--line);border-radius:6px;padding:12px 14px;margin:12px 0}
+
+/* tables & callouts */
+table.dt{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
+table.dt th,table.dt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+table.dt th{background:var(--gray);color:var(--navy);text-align:left;font-weight:600}
+.note{border-left:3px solid var(--accent);background:#f2f8fb;padding:10px 14px;margin:12px 0;font-size:13.5px;color:#2b3d49}
+tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;background:#eef4f8;color:var(--navy2);border:1px solid #d5e4ec;margin-right:4px}
+h3.sub-h{margin:18px 0 6px;font-size:14.5px;color:var(--navy);font-weight:600}
+footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;line-height:1.8}
+
+@media (max-width:1000px){
+  .layout{grid-template-columns:1fr;gap:18px}
+  nav.toc{position:static;max-height:none;display:none}
+  .masthead h1{font-size:23px}
+}
+.audit{margin:12px 0 0;padding:7px 10px;border-left:3px solid var(--line);background:#fafbfc;color:var(--muted);font-size:12.5px;line-height:1.6;border-radius:0 4px 4px 0}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff}
+  .toolbar,nav.toc,.toggle,#top{display:none !important}
+  .layout{display:block;padding:0}
+  section.sec{border:1px solid #ccc;page-break-inside:auto;margin-bottom:14px}
+  .sec-body{display:block !important}
+  .sec-head{page-break-after:avoid;break-after:avoid}
+  .item{page-break-inside:auto;break-inside:auto}
+  .item .impact,.item .watch,.item .why,.item .src,.item h3,.item .chips{page-break-inside:avoid;break-inside:avoid}
+  .audit{background:#fff;color:#333;border-left-color:#999}
+  h3.sub-h,table.dt{page-break-inside:avoid;break-inside:avoid}
+  .masthead{background:#fff;color:#000;border-bottom:2px solid #0e2438;padding:0 0 14px}
+  .masthead .kick{color:#3d7ea6}
+  .masthead h1,.masthead .sub{color:#000}
+  .meta div{background:#fff;border-color:#ccc}
+  .meta dt{color:#555}
+  .meta dd{color:#000}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div id="top"></div>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="kick">Global IoT Competitive Intelligence</p>
+    <h1>全球 IoT 市场每日资讯简报</h1>
+    <p class="sub">2026-12-30 · 六大品类 · 48 小时新品 / 30 天研究报告 / 7 天动态</p>
+    <dl class="meta">
+      <div><dt>生成时间</dt><dd>2026-12-30 09:10 CST</dd></div>
+      <div><dt>数据截止</dt><dd>2026-12-30 09:06 CST</dd></div>
+      <div><dt>时区</dt><dd>Asia/Shanghai（UTC+8）</dd></div>
+      <div><dt>时间窗口</dt><dd>新品 48h：2026-12-28 09:06 — 2026-12-30 09:06；动态 7d：2026-12-23 — 2026-12-30；研究报告 30d：2026-11-30 — 2026-12-30</dd></div>
+      <div><dt>报告版本</dt><dd>v1.0</dd></div>
+      <div><dt>口径说明</dt><dd>一手官方优先；份额/价格均注口径；付费报告仅引用公开摘要；不同机构口径不可互比</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap inner">
+    <input id="q" type="search" placeholder="搜索关键词：企业 / 型号 / 事件类型 / 地区…" autocomplete="off">
+    <div class="filters" id="confFilters">
+      <button data-conf="all" class="on">全部</button>
+      <button data-conf="A">A 级</button>
+      <button data-conf="B">B 级</button>
+      <button data-conf="C">C 级</button>
+      <button data-conf="D">D 级</button>
+    </div>
+    <span class="hits" id="hits"></span>
+    <button class="btn" onclick="window.print()">打印 / 存 PDF</button>
+    <a class="btn" href="#top">回到顶部</a>
+  </div>
+</div>
+
+<div class="wrap layout">
+  <nav class="toc" aria-label="目录">
+    <h4>目录</h4>
+    <div class="grp">概览</div>
+    <a href="#summary">执行摘要</a>
+    <div class="grp">六大品类</div>
+    <a href="#cat-lock">智能门锁</a>
+    <a href="#cat-speaker">智能音箱</a>
+    <a href="#cat-broadband">无线宽带</a>
+    <a href="#cat-router">家庭路由器</a>
+    <a href="#cat-auto">车载通信</a>
+    <a href="#cat-module">通信模组及芯片</a>
+    <div class="grp">研究与竞争</div>
+    <a href="#research">市场研究报告</a>
+    <a href="#players">企业动态</a>
+    <a href="#policy">标准与监管</a>
+    <div class="grp">分析</div>
+    <a href="#chain">产业链与洞察</a>
+    <a href="#watchlist">观察清单</a>
+    <div class="grp">附录</div>
+    <a href="#gaps">信息缺口</a>
+    <a href="#dedup">跨期去重台账</a>
+  </nav>
+  <main id="content">
+
+<section class="sec" id="summary">
+  <div class="sec-head"><span class="num">01</span><h2>执行摘要</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">
+      <p>本轮未核实到严格落在 48 小时窗口内、且有一手来源佐证的正式新品；门锁品牌 LNDU 凌度 H02 公告日为 12-28（临界），列入近期观察。本期 3 条品类动态 + 1 份研究报告。</p>
+      <p><b>1. 国内门锁大盘量额仍承压，结构升级转向 AI 与多摄。</b>洛图、奥维两家机构 11 月线上监测口径不同、绝对值不可互比，但均指向销量微降、零售额下滑、价格重心下沉；AI 智能锁、多摄、猫眼大屏成为头部产品的升级主线。</p>
+      <p><b>2. 美国 FWA 覆盖增长停滞，约束从需求转向网络容量。</b>CostQuest 12 月版公开摘要：T-Mobile 8.45M、Verizon 6.37M、AT&amp;T Internet Air 2.23M 订阅；半年内全国可服务覆盖仅 +0.24%，Verizon 覆盖收缩、T-Mobile 扩张。</p>
+      <p><b>3. RedCap 出现语音化北美认证坐标。</b>Telit Cinterion FE910C04-WW 成为 Verizon 首个通过 VoNR 认证的 5G RedCap 模组（公告 12-16、认证 11 月完成，窗口外纳入，依据见卡片）。</p>
+      <p><b>4. 智能音箱、家庭路由器、车载通信、模组新品四个方向本轮窗口内未核实到新的合规事件；标准与监管本轮无新文件落地。</b>年末展会前静默期为可能背景，不等于相关市场没有活动（见信息缺口）。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec cat" id="cat-lock">
+  <div class="sec-head"><span class="num">02</span><h2>智能门锁</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+
+<article class="item" data-cat="智能门锁" data-type="正式发布" data-conf="A" data-value="3"
+         data-date="2026-12-28" data-event-date="2026-12-28" data-region="中国（品牌，官网面向海外）"
+         data-window="in" data-recent="1">
+  <h3>LNDU 凌度发布 H02 全自动智能锁：3D 人脸 + 掌静脉 + 猫眼大屏</h3>
+  <div class="chips"><span>2026-12-28</span><span>正式发布</span><span>近期观察</span><span>中国</span><span class="stars">★★★☆☆</span><span class="conf a">A</span></div>
+  <p class="fact">LNDU Group（凌度，深圳多美捷科技）英文官网发布 H02 全自动智能锁，集成 AI 3D 人脸与掌静脉识别、室内大屏与猫眼摄像头，面向住宅入户安防。</p>
+  <ul class="spec">
+    <li>识别方式：AI 3D 人脸、掌静脉、指纹等；PIR + 雷达移动侦测</li>
+    <li>屏幕与猫眼：4.5 英寸 HD 室内屏；高清猫眼摄像头，视场角 &gt;120°，红外夜视</li>
+    <li>锁体：全自动电子锁体，C 级锁芯；电池 4200mAh；配套 LNDU Home App</li>
+    <li>合规：符合 GA/T73-2015 智能门锁通用技术条件；售价、上市区域、FCC/CE 认证状态未披露</li>
+    <li>同品牌另一款执手锁 A03 Pro 于 12-25 公告，规格更低，本期不单独成条</li>
+  </ul>
+  <div class="impact"><h4>商业影响</h4><p>事实：该品牌原以车载电子/行车记录仪产品为主业，本次借 3D 人脸 + 掌静脉组合切入智能门锁。推断：属于消费电子 OEM 向安防品类延伸的个案，信号意义大于份额意义；多生物识别 + 大屏正在成为中低价位段产品的标配叙事。</p></div>
+  <div class="watch"><h4>后续观察</h4><p>2027Q1 内是否披露售价、目标市场与海外无线认证；同系列机型是否进入亚马逊等海外渠道。</p></div>
+  <div class="src">来源：<a href="https://lndu.com/en/news-activity/247.html" target="_blank" rel="noopener noreferrer">LNDU Group · H02 Full-Automatic Smart Lock News（2026-12-28）</a></div>
+</article>
+
+<article class="item" data-cat="智能门锁" data-type="市场研究" data-conf="B" data-value="3"
+         data-date="2026-12-27" data-event-date="2026-11" data-region="中国" data-window="in">
+  <h3>2026 年 11 月中国智能门锁线上月报：两机构口径分列，量额双降、AI 与多摄占比抬升</h3>
+  <div class="chips"><span>2026-11 统计周期</span><span>市场研究</span><span>中国</span><span class="stars">★★★☆☆</span><span class="conf b">B</span></div>
+  <p class="fact">洛图科技（RUNTO）与奥维云网（AVC）分别发布 11 月线上监测数据；两机构统计渠道与口径不同，绝对值不可直接比较，仅可分别观察各自趋势。</p>
+  <ul class="spec">
+    <li>洛图科技（线上全渠道）：11 月销量 85.7 万套，同比 -0.4%、环比 +1.0%；销额 7.8 亿元，同比 -8.2%、环比 -5.8%。TOP4 品牌销量合计 47.1%、销额合计 64.8%。小米销额份额 21.0%（同比 -1.3pct、环比 +0.5pct）居首，销量份额 14.8%；成交均价 1291.4 元（同比 +5.6%、环比 +2.8%）。德施曼销量 16.3% 第一、销额 20.9% 第二；凯迪仕销量 12.0%、销额 16.5% 第三；萤石销量 3.4%、销额 6.5%。</li>
+    <li>奥维云网（线上，含传统电商与内容电商）：零售量 74.5 万套，同比 -7.8%；零售额 7.1 亿元，同比 -20.8%；均价 953 元，同比 -14.1%；环比零售量 -3.1%、零售额 -5.4%。500 元以下产品销量占比 27%（同比 +7.5pct）；千元以下销量占比突破六成（同比 +8.7pct）、销额占比 35%。猫眼大屏销量/销额占比 60%/80%；人脸识别销额占比 78%（同比 +10.2pct）；AI 智能锁销额占比 47%（同比 +20.3pct）、销量占比 +12.1pct；多摄产品销额占比 36%（同比 +17.5pct）。</li>
+    <li>口径提示：洛图与奥维样本渠道、均价计算方式不同；本报告不将两家数字拼成同一趋势线。</li>
+  </ul>
+  <div class="impact"><h4>商业影响</h4><p>事实：大盘量额同比下行、价格重心下沉。推断：人脸识别、多摄、猫眼大屏逐步走向标配后，其溢价空间被压缩；AI 智能锁与多摄是厂商对冲均价下行的主要结构抓手。品牌端小米以生态与中价位段走量，德施曼守中高端，凯迪仕、萤石居第三梯队。</p></div>
+  <div class="watch"><h4>后续观察</h4><p>12 月及 2027 年 1 月两机构月报：AI 智能锁销额占比、千元以下销量占比是否继续抬升；头部品牌份额排序是否变化。</p></div>
+  <div class="src">来源：<a href="https://pchome.tech/article/news/smart-lock-online-sales-november-xiaomi-desman" target="_blank" rel="noopener noreferrer">PChome 转述洛图科技（RUNTO）2026 年 11 月线上数据（2026-12-21）</a>；<a href="https://pchome.tech/article/news/smart-lock-online-market-november-ai-growth" target="_blank" rel="noopener noreferrer">PChome 转述奥维云网（AVC）2026 年 11 月线上监测（2026-12-27）</a></div>
+</article>
+
+<p class="audit" data-audit="智能门锁">双名检索台账｜中文名：凌度 H02 全自动智能锁（凌度集团，LNDU Group）｜英文名或型号：LNDU H02；同品牌 A03 Pro｜结论：已查</p>
+  </div>
+</section>
+
+<section class="sec cat" id="cat-speaker">
+  <div class="sec-head"><span class="num">03</span><h2>智能音箱</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="empty">本轮未核实到符合窗口的智能音箱动态。已执行检索：<code>smart speaker launch OR shipments 2026 December</code>（recency:7）；<code>中国 智能音箱 市场 销量 2026 洛图 OR 奥维</code>（recency:30）；<code>洛图 2026年11月 智能音箱 线上 销量 销售额</code>。命中线索均为窗口外旧闻（Echo Show 16 于 12-16 开始发货、HomePod mini 2 于 10-30 发货），11 月音箱月度机构数据本轮未检索到公开稿。</div>
+    <p class="audit" data-audit="智能音箱">双名检索台账｜中文名：无（本轮未命中中国厂商音箱线索）｜英文名或型号：Amazon Echo Show 16、HomePod mini 2（均为窗口外旧闻，未纳入）｜结论：未核实到</p>
+  </div>
+</section>
+
+<section class="sec cat" id="cat-broadband">
+  <div class="sec-head"><span class="num">04</span><h2>无线宽带</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="empty">本轮未核实到窗口内的 FWA 运营商部署或 CPE 新品动态。已执行检索：<code>FWA fixed wireless access subscribers net adds December 2026 operator</code>（recency:7）；<code>5G CPE launch OR certification December 2026</code>；<code>T-Mobile OR Verizon OR AT&amp;T fixed wireless home internet subscribers December 2026</code>。美国市场 FWA 订阅与覆盖变化见研究章节 CostQuest 12 月版报告；印度 TRAI 11 月订阅数据与上期同周期，已去重。</div>
+    <p class="audit" data-audit="无线宽带">双名检索台账｜中文名：无（本轮线索均为海外运营商/机构数据）｜英文名或型号：CostQuest U.S. Licensed FWA Market（见研究章节）｜结论：已查</p>
+  </div>
+</section>
+
+<section class="sec cat" id="cat-router">
+  <div class="sec-head"><span class="num">05</span><h2>家庭路由器</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="empty">本轮未核实到符合窗口的家庭路由器新品或渠道动态。已执行检索：<code>Wi-Fi 7 router launch OR mesh router December 2026</code>；<code>路由器 新品 发布 上市 2026年12月 小米 OR 华为 OR TP-Link OR 中兴</code>；<code>Wi-Fi 8 IEEE 802.11bn progress 2026</code>。命中线索均超 7 天窗口（D-Link C36 BE3600 澳新 11-26、Ruijie RG-EW3600BE PRO 12-17、华为 Mesh X2 Pro 全球 12-10），未纳入正文。</div>
+    <p class="audit" data-audit="家庭路由器">双名检索台账｜中文名：无（未命中窗口内中国厂商路由器新品）｜英文名或型号：D-Link C36 BE3600（澳新，11-26 窗口外）｜结论：未核实到</p>
+  </div>
+</section>
+
+<section class="sec cat" id="cat-auto">
+  <div class="sec-head"><span class="num">06</span><h2>车载通信</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="empty">本轮未核实到符合窗口的车载通信定点、量产或模组动态。已执行检索：<code>T-Box OR NAD automotive connectivity design win OR mass production OR 5G modem December 2026</code>；<code>车联网 T-Box 定点 量产 5G模组 2026年12月下旬</code>；<code>车载通信 OR 车联网 模组 OR T-Box 合作 量产 定点 2026年12月下旬</code>。命中内容以旧稿转载与低质量行业聚合站为主，未取得窗口内可核验的一手事件。</div>
+    <p class="audit" data-audit="车载通信">双名检索台账｜中文名：无｜英文名或型号：T-Box / NAD / 5G automotive modem｜结论：未核实到</p>
+  </div>
+</section>
+
+<section class="sec cat" id="cat-module">
+  <div class="sec-head"><span class="num">07</span><h2>通信模组及芯片</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+
+<article class="item" data-cat="通信模组及芯片" data-type="认证" data-conf="A" data-value="4"
+         data-date="2026-12-16" data-event-date="2026-11" data-region="北美/美国" data-window="out">
+  <h3>Telit FE910C04-WW 成为 Verizon 首个通过 VoNR 认证的 5G RedCap 模组</h3>
+  <div class="chips"><span>2026-12-16 公告</span><span>认证</span><span>北美</span><span class="stars">★★★★☆</span><span class="conf a">A</span><span class="win">窗口外 +7 天</span></div>
+  <p class="fact">Telit Cinterion 宣布 FE910C04-WW 成为美国 Verizon 网络上首个通过 VoNR（5G 新空口语音）认证的 5G RedCap 模组；Verizon 于 2026 年 11 月完成该认证。</p>
+  <ul class="spec">
+    <li>制式：3GPP Release 17 RedCap，5G NR sub-6 GHz SA，LTE Cat 4 回退；支持 5G SA 直连 VoNR，语音无需回落 LTE</li>
+    <li>形态：28.2 × 28.2 × 2.4 mm LGA 封装，与 xE910 模组家族共用封装；集成 GNSS</li>
+    <li>认证库：Verizon Open Development 认证目录可查 FE910C04-WWD 条目；其余频段/区域版本与配套 CPE 未在本稿披露</li>
+  </ul>
+  <div class="why"><h4>纳入依据 · 窗口外 7 天</h4><p>这是 RedCap 语音能力进入北美运营商认证体系的首个公开坐标，关系到语音类 IoT 终端（可穿戴、手持对讲、视频对讲、工业手持设备）从 VoLTE 向 5G SA 迁移的路线；价值 ★★★★☆。下期处理：跟踪其他模组厂 RedCap VoNR 认证与搭载终端量产消息；若 30 天内无第二家跟进或终端落地，本条目不再重复列示。</p></div>
+  <div class="impact"><h4>商业影响</h4><p>链路：模组通过运营商认证 → 语音类 RedCap 终端获得准入前提 → 北美 RedCap 语音方案可选范围扩大。受益方为 Telit 在北美 RedCap 语音模组的卡位。注意：认证通过仅代表满足网络准入要求，不代表真实网络下的语音质量与覆盖已达标。</p></div>
+  <div class="watch"><h4>后续观察</h4><p>AT&amp;T、T-Mobile 是否跟进 RedCap VoNR 认证；搭载该模组的语音终端机型与商用时间表；其他模组厂（Quectel、Fibocom、u-blox 等）同类认证进展。</p></div>
+  <div class="src">来源：<a href="https://www.telit.com/press/telit-cinterion-fe910c04-ww-becomes-first-5g-redcap-module-approved-for-vonr-on-verizon/" target="_blank" rel="noopener noreferrer">Telit Cinterion 官方新闻稿（2026-12-16）</a>；<a href="https://opendevelopment.verizonwireless.com/design-and-build/approved-modules/module/33661" target="_blank" rel="noopener noreferrer">Verizon Open Development 认证目录 · FE910C04-WWD</a></div>
+</article>
+
+<p class="audit" data-audit="通信模组及芯片">双名检索台账｜中文名：无（本条为海外模组厂商）｜英文名或型号：Telit Cinterion FE910C04-WW / FE910C04-WWD｜结论：已查</p>
+  </div>
+</section>
+
+<section class="sec" id="research">
+  <div class="sec-head"><span class="num">08</span><h2>近 30 天专业市场研究报告</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">只收专业研究机构产品（滚动 30 天）；覆盖面积（BSL）与订阅用户为两套口径，不可混用。付费/墙内内容未抓取。</div>
+    <table class="dt">
+      <thead><tr><th>机构</th><th>报告/核心结论</th><th>指标与口径</th><th>报告日期</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>CostQuest（美国宽带覆盖分析机构）</td>
+          <td>《Broadband in America: U.S. Licensed Fixed Wireless Access Market》2026 年 12 月版。结论：美国持证 FWA 可服务覆盖增长停滞，下一步增长取决于移动网络容量、固定移动捆绑、卫星与 WISP 竞争及联邦光纤建设节奏。</td>
+          <td>订阅用户（运营商披露口径）：T-Mobile 8.45M、Verizon 6.37M、AT&amp;T Internet Air 2.23M。可服务覆盖（BSL，FCC BDC 口径）：全国 57,625,435 BSL，2025-12 至 2026-06 仅 +0.24%；Verizon 覆盖约 -1.8M BSL（-5.8%），T-Mobile 约 +2.5M BSL（+9.8%），AT&amp;T +12.1%。BEAD 奖励中持证 FWA 占获奖 BSL 的 12%；SpaceX 通知州级宽带办公室放弃约 7.38 亿美元 BEAD 支持。数据周期：FCC BDC v8（2025-12）→ v9（2026-06）；BEAD 图数据截至 2026-11-25，仍为初步值。公开摘要 + 公开 PDF，非付费全文。</td>
+          <td>2026-12-10</td>
+          <td><a href="https://www.costquest.com/resources/articles/broadband-in-america/broadband-in-america-report-us-licensed-fixed-wireless-access-market-winter-2026-edition/" target="_blank" rel="noopener noreferrer">CostQuest 官方报告页</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec" id="players">
+  <div class="sec-head"><span class="num">09</span><h2>重点企业 / 竞争动态</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">
+      <p><b>Telit Cinterion：</b>FE910C04-WW 取得 Verizon RedCap VoNR 认证，卡位北美语音类 RedCap 终端（详见模组章节）。</p>
+      <p><b>LNDU 凌度（深圳多美捷科技）：</b>发布 H02 全自动智能锁，由车载电子品类延伸至入户安防；海外认证与售价待披露。</p>
+      <p><b>小米 / 德施曼 / 凯迪仕 / 萤石：</b>洛图 11 月线上口径下分居销额、销量与第三梯队；小米均价 1291.4 元，德施曼守中高端。品牌格局数据为单月线上口径，不等同全渠道全年份额。</p>
+      <p><b>T-Mobile / Verizon / AT&amp;T：</b>CostQuest 口径下美国 FWA 订阅分列 8.45M / 6.37M / 2.23M；覆盖扩张与收缩方向分化，Verizon 以 16 亿美元收购 Starry（2026-01-30 交割）补充多 dwelling 专用 FWA 容量。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="policy">
+  <div class="sec-head"><span class="num">10</span><h2>标准、监管与频谱政策</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">本轮未核实到窗口内新发布或生效的标准、监管与频谱文件。窗口外政策线索（TC260 网络安全标签实践指南征求意见稿 2026-11-20、三部门《新一代通信网建设实施方案》2026-11-26）已列入信息缺口台账，不在正文展开。</div>
+  </div>
+</section>
+
+<section class="sec" id="chain">
+  <div class="sec-head"><span class="num">11</span><h2>产业链影响与当日洞察</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">
+      <p><b>门锁：</b>国内线上大盘量额承压 → 价格重心下沉（奥维口径千元以下销量占比破六成）→ 头部厂商以 AI 识别、多摄、猫眼大屏做结构升级对冲均价下行 → 品牌端分化为生态走量（小米）与中高端守势（德施曼）；海外 OEM 品牌开始以同类功能叙事试水。缺证据环节：国内线下工程渠道与海外出货本轮无数据，不做推断。</p>
+      <p><b>无线宽带（美国）：</b>可服务覆盖半年仅 +0.24% → 增长约束从需求转向移动网络容量 → 运营商分化为扩覆盖（T-Mobile）与收缩提质（Verizon）→ 下一阶段竞争在固定移动捆绑、专用 FWA 容量建设与 BEAD 资金落地。事实层为 CostQuest 公开摘要；“容量约束”为机构判断转述，非本报告测算。</p>
+      <p><b>模组：</b>RedCap 先解决数据连接，语音化是第二能力台阶；北美运营商认证路径打通后，语音类 RedCap 方案才具备准入前提。认证坐标先于终端落地出现，属产业链上游信号。</p>
+      <p>分层说明：以上份额、订阅、占比均为事实并标注口径；品牌分化与容量约束为推断；本报告不作行情或出货预测。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="watchlist">
+  <div class="sec-head"><span class="num">12</span><h2>未来 30 天观察清单</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <table class="dt">
+      <thead><tr><th>观察项</th><th>验证指标</th><th>时间点</th></tr></thead>
+      <tbody>
+        <tr><td>国内门锁线上结构升级</td><td>洛图/奥维 12 月及 1 月月报：AI 智能锁销额占比、千元以下销量占比、头部品牌份额排序</td><td>2027 年 1 月下旬</td></tr>
+        <tr><td>RedCap 语音化北美进展</td><td>其他模组厂 RedCap VoNR 认证；搭载终端机型；AT&amp;T/T-Mobile 认证目录更新</td><td>2027Q1</td></tr>
+        <tr><td>美国 FWA 竞争与资金落地</td><td>运营商 4Q26 订阅披露；BEAD 第二轮（BOB2）安排；卫星运营商 BEAD 取舍</td><td>2027Q1</td></tr>
+        <tr><td>CES 2027 前后新品</td><td>门锁、音箱、Wi-Fi 7/8 路由器、车载连接产品正式发布与开售信息</td><td>2027 年 1 月上旬展会期</td></tr>
+        <tr><td>LNDU H02/A03 Pro 商业化</td><td>售价、目标市场、FCC/CE 认证、渠道上架情况</td><td>2027Q1</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec" id="gaps">
+  <div class="sec-head"><span class="num">13</span><h2>信息缺口与待核实事项</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">
+      <h3 class="sub-h">窗口外 / 旧闻回收线索（未纳入正文）</h3>
+      <p>· Häfele Classical Digital Lock（NWID-8700）：原始印度发布稿为 2025-09-22，12-28 聚合站转载，旧闻回收。<br>
+      · D-Link C36 BE3600 澳新发售（11-26）；Ruijie Reyee RG-EW3600BE PRO（12-17）；华为 Mesh X2 Pro 全球发布（12-10）。<br>
+      · Telit Cinterion 美国宾夕法尼亚工厂开业（12-17）；Quectel × Canonical 智能模组 Ubuntu 认证合作（12-01）；Ericsson × Altair ALT1550 eRedCap 首次网络连接（11-19）；Quectel EG216Q-GL / BG950Q-GL 稿件（11-12）；SIMCom SIM9650W（MWC 2026，3 月发布）。<br>
+      · Omdia 卫星 IoT 连接预测（2026-08-25，超 30 天）；Broadcom Wi-Fi 8 硅片生态（2025-10-14）；克罗地亚 HAKOM Q3 FWA 报告（12-15）；印尼 Surge FWA 用户报道（12-07）；Echo Show 16 开始发货（12-16）。</p>
+      <h3 class="sub-h">政策窗口外线索</h3>
+      <p>· TC260《网络安全标签》相关实践指南征求意见稿（2026-11-20，意见截止 12-20），覆盖智能门锁、智能音箱、儿童手表等品类；<br>
+      · 工信部、网信办、发改委《新一代通信网建设实施方案》（2026-11-26），涉及 5G-A/6G、卫星互联网、车联网规模化部署。两份文件均超本轮动态/研究窗口，后续出现配套解读或地方落地文件时再评估纳入。</p>
+      <h3 class="sub-h">D 级与未证实线索</h3>
+      <p>· 匿名供应链消息称 OpenAI 智能音箱推迟至 2027 年 3/4 月最早推出；单一未证实来源，仅在此登记，不进入结论。</p>
+      <h3 class="sub-h">空检索说明（没有发现，不等于没有发生）</h3>
+      <p>智能音箱、家庭路由器、车载通信三个方向本轮窗口内未检索到可核验新事件；年末 CES 展会前为厂商常见静默期，不排除存在仅通过本地渠道或线下发布的产品。电商聚合页、招聘页、企业信息查询站未作为事实来源。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="dedup">
+  <div class="sec-head"><span class="num">14</span><h2>跨期去重与窗口合规台账</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <h3 class="sub-h">① 本期剔除（上期已报、本期无实质新增）</h3>
+    <table class="dt">
+      <thead><tr><th>上期条目</th><th>上期期号</th><th>本期比对结论</th></tr></thead>
+      <tbody>
+        <tr><td>TCL X11 系列（X11 Pro / X11D Pro / X11D Ultra）预售</td><td>2026-12-29</td><td>无新价格、认证、开卖或渠道新增，剔除</td></tr>
+        <tr><td>印度 TRAI 11 月 FWA 电话用户（Jio 15.71M 等）</td><td>2026-12-29</td><td>同报告周期；核对 PIB 12-24 原始件无新增数据，剔除</td></tr>
+        <tr><td>LG Electronics India 进入 Vehicle Solutions 业务</td><td>2026-12-29</td><td>无新定点、量产节点或监管批准进展，剔除</td></tr>
+        <tr><td>广和通 FG670-EAU 通过欧盟 CE</td><td>2026-12-29</td><td>无新频段、客户或交付信息，剔除</td></tr>
+        <tr><td>Telit CMB100 嵌入式模组入驻 Mouser 备货</td><td>2026-12-29</td><td>与本期 FE910 为不同模组，无关联新增，剔除</td></tr>
+        <tr><td>Sequans eRedCap 芯片送样与 AT&amp;T 2027H2 商用节奏</td><td>2026-12-29</td><td>无时间表或客户更新，剔除</td></tr>
+        <tr><td>Omdia 全球 FWA 用户预测（2030 年 1.5 亿）</td><td>2026-12-29</td><td>同报告公开摘要复述，剔除</td></tr>
+        <tr><td>信通院《智能物联网技术与应用研究报告（2026 年）》</td><td>2026-12-29</td><td>无新版本或补充口径，剔除</td></tr>
+        <tr><td>Counterpoint Q3 模组出货/份额（12-25 转载补充口径）</td><td>2026-12-28 已剔</td><td>无新统计周期或口径修正，仍属同一报告复述，剔除</td></tr>
+      </tbody>
+    </table>
+    <h3 class="sub-h">② 本期较上期更新</h3>
+    <p>无。本期纳入条目与上期产品、事件、报告均不重叠。</p>
+    <h3 class="sub-h">③ 窗口外纳入依据</h3>
+    <table class="dt">
+      <thead><tr><th>条目</th><th>窗口外天数</th><th>纳入依据与下期处理</th></tr></thead>
+      <tbody>
+        <tr><td>Telit FE910C04-WW Verizon RedCap VoNR 认证（公告 12-16，认证完成于 11 月）</td><td>+7 天</td><td>RedCap 语音进入北美运营商认证体系的首个公开坐标；价值 ★★★★☆。30 天内若无第二家跟进或终端落地，不再重复列示。</td></tr>
+      </tbody>
+    </table>
+    <p class="audit" data-audit="跨期去重">跨期去重台账｜上期：2026-12-29（另比对 2026-12-28 已剔清单）｜比对范围：六品类动态 + 研究报告｜剔除：9 条｜更新：0 条｜窗口外：1 条｜结论：本期新增线索与上期无实质重叠，窗口外仅纳入 1 条高价值认证坐标。</p>
+  </div>
+</section>
+
+    <footer class="rpt">
+      数据截止：2026-12-30 09:06 CST｜时区：Asia/Shanghai（UTC+8）｜生成时间：2026-12-30 09:10 CST<br>本报告仅基于公开来源整理，事实、推断、预测分层标注；不构成投资建议。<br>报告为独立 HTML 文件，请下载后本地归档；本系统不托管、不写入用户设备或云盘。
+    </footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.sec-head .toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var sec = btn.closest('section');
+      sec.classList.toggle('collapsed');
+      btn.textContent = sec.classList.contains('collapsed') ? '展开' : '收起';
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var items = Array.prototype.slice.call(document.querySelectorAll('article.item'));
+  var q = document.getElementById('q');
+  var hits = document.getElementById('hits');
+  var activeConf = 'all';
+  var confBtns = document.querySelectorAll('#confFilters button');
+  function apply(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var n = 0;
+    items.forEach(function(el){
+      var conf = el.getAttribute('data-conf') || '';
+      var okConf = (activeConf === 'all') || (conf === activeConf);
+      var okKw = !kw || el.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = okConf && okKw;
+      el.style.display = show ? '' : 'none';
+      if (show) n++;
+    });
+    hits.textContent = kw || activeConf !== 'all' ? ('命中 ' + n + ' / ' + items.length) : ('条目 ' + items.length);
+  }
+  if (q) q.addEventListener('input', apply);
+  confBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      confBtns.forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      activeConf = b.getAttribute('data-conf');
+      apply();
+    });
+  });
+  apply();
+})();
+</script>
+<script>
+(function(){
+  var links = document.querySelectorAll('nav.toc a');
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section.sec[id]'));
+  if (!secs.length) return;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+    });
+  }, {rootMargin: '-70px 0px -70% 0px'});
+  secs.forEach(function(s){ io.observe(s); });
+})();
+</script>
+<script>
+(function(){
+  /* 外部链接一律新窗口打开，避免覆盖当前报告页；站内锚点不受影响 */
+  document.querySelectorAll('a[href^="http"]').forEach(function(a){
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+  });
+})();
+</script>
+</body>
+</html>
