@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>全球 IoT 市场每日资讯简报 · 2026-12-29</title>
+<title>全球 IoT 市场每日资讯简报 2026-12-30</title>
 <style>
 :root{
   --navy:#0e2438; --navy2:#1b3b56; --accent:#3d7ea6; --accent2:#6aa6c8;
@@ -87,6 +87,15 @@ section.sec{background:#fff;border:1px solid var(--line);border-radius:8px;margi
 .src a{color:var(--accent)}
 .empty{color:var(--muted);font-size:13.5px;background:var(--gray);border:1px dashed var(--line);border-radius:6px;padding:12px 14px;margin:12px 0}
 
+/* charts */
+.chart{margin:16px 0;border:1px solid var(--line);border-radius:6px;padding:12px;background:#fff}
+.chart svg{width:100%;height:auto;display:block}
+.cap{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.cap b{color:var(--navy2);font-weight:600}
+table.chart-table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:13px}
+table.chart-table th,table.chart-table td{border:1px solid var(--line);padding:7px 10px;text-align:left}
+table.chart-table th{background:var(--gray);color:var(--navy);font-weight:600}
+
 /* tables & callouts */
 table.dt{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
 table.dt th,table.dt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
@@ -111,9 +120,9 @@ footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;
   .sec-body{display:block !important}
   .sec-head{page-break-after:avoid;break-after:avoid}
   .item{page-break-inside:auto;break-inside:auto}
-  .item .impact,.item .watch,.item .src,.item h3,.item .chips{page-break-inside:avoid;break-inside:avoid}
+  .item .impact,.item .watch,.item .why,.item .src,.item h3,.item .chips{page-break-inside:avoid;break-inside:avoid}
   .audit{background:#fff;color:#333;border-left-color:#999}
-  h3.sub-h,table.dt{page-break-inside:avoid;break-inside:avoid}
+  h3.sub-h,table.dt,.chart,table.chart-table{page-break-inside:avoid;break-inside:avoid}
   .masthead{background:#fff;color:#000;border-bottom:2px solid #0e2438;padding:0 0 14px}
   .masthead .kick{color:#3d7ea6}
   .masthead h1,.masthead .sub{color:#000}
@@ -131,14 +140,14 @@ footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;
   <div class="wrap">
     <p class="kick">Global IoT Competitive Intelligence</p>
     <h1>全球 IoT 市场每日资讯简报</h1>
-    <p class="sub">2026-12-29 · 六大品类 · 48 小时新品 / 30 天研究报告 / 7 天动态</p>
+    <p class="sub">2026-12-30 · 六大品类 · 48 小时新品 / 30 天研究报告 / 7 天动态</p>
     <dl class="meta">
-      <div><dt>生成时间</dt><dd>2026-12-29 09:09 CST</dd></div>
-      <div><dt>数据截止</dt><dd>2026-12-29 09:06 CST</dd></div>
+      <div><dt>生成时间</dt><dd>2026-12-30 09:10 CST</dd></div>
+      <div><dt>数据截止</dt><dd>2026-12-30 09:06 CST</dd></div>
       <div><dt>时区</dt><dd>Asia/Shanghai（UTC+8）</dd></div>
-      <div><dt>时间窗口</dt><dd>新品 48h：2026-12-27 08:30 — 2026-12-29 08:30；动态 7d：2026-12-22 — 2026-12-29；研究报告 30d：2026-11-29 — 2026-12-29</dd></div>
+      <div><dt>时间窗口</dt><dd>新品 48h：2026-12-28 09:06 — 2026-12-30 09:06；动态 7d：2026-12-23 — 2026-12-30；研究报告 30d：2026-11-30 — 2026-12-30</dd></div>
       <div><dt>报告版本</dt><dd>v1.0</dd></div>
-      <div><dt>口径说明</dt><dd>一手官方优先；份额/价格均注口径；付费报告仅引用公开摘要；事实、推断、预测分层标注</dd></div>
+      <div><dt>口径说明</dt><dd>一手官方优先；份额/价格均注口径；付费报告仅引用公开摘要；不同机构口径不可互比</dd></div>
     </dl>
   </div>
 </header>
@@ -184,308 +193,235 @@ footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;
   </nav>
   <main id="content">
 
-    <section class="sec" id="summary">
-      <div class="sec-head"><span class="num">01</span><h2>执行摘要</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <div class="note">本期 6 条品类动态 + 2 份研究报告。48 小时窗口内未核实到厂商“正式发布”的全新产品；以下为 7 天窗口内可核验的变化。</div>
-        <ol>
-          <li><b>印度 FWA 持续放量，Jio 一家独大。</b>TRAI 11 月统计：FWA 电话用户 1,983 万（环比 +1.56%），Jio 占 77.60%、拿走当月 97.7% 的 FWA 净增；Omdia 预测全球 FWA 用户 2030 年达 1.5 亿，印度 3,700 万居首。影响环节：FWA CPE 与 5G 模组需求。</li>
-          <li><b>车联网 TCU 产能向印度下沉。</b>LG 电子印度公司成立首个汽车 B2B 业务，Sri City 工厂先产 TCU，已锁定一家全球车企项目，目标 2028 年销售；董事会已批准，仍待股东会 MOA 变更与监管批准。</li>
-          <li><b>蜂窝模组走向多制式共封装。</b>Telit Cinterion CMB100 四款制式（5G NR RedCap / LTE Cat 4 / Cat 1 bis / Cat M1）共用同一封装，由 Mouser 全球铺货；广和通基于展锐 V620 的 5G FWA 模组 FG670-EAU 通过欧盟 CE 认证。</li>
-          <li><b>eRedCap 商用节奏排到 2027 下半年。</b>Sequans 目标 2027 年底向客户送样 eRedCap 芯片，AT&T 计划 2027H2 经 5G SA 软件升级全国商用；芯片成本目标对标 Cat 1 bis。</li>
-          <li><b>中国智能锁换新线再添新品。</b>TCL X11 系列三款（X11 Pro / X11D Pro / X11D Ultra）12 月中旬预售，2027 年 1 月上市，覆盖 2000–4000 元档，标配 5 吋双屏、AI 语音与双摄。智能音箱、家庭路由器两品类本轮未核实到符合窗口的动态。</li>
-        </ol>
-      </div>
-    </section>
+<section class="sec" id="summary">
+  <div class="sec-head"><span class="num">01</span><h2>执行摘要</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">
+      <p>本轮未核实到严格落在 48 小时窗口内、且有一手来源佐证的正式新品；门锁品牌 LNDU 凌度 H02 公告日为 12-28（临界），列入近期观察。本期 3 条品类动态 + 1 份研究报告。</p>
+      <p><b>1. 国内门锁大盘量额仍承压，结构升级转向 AI 与多摄。</b>洛图、奥维两家机构 11 月线上监测口径不同、绝对值不可互比，但均指向销量微降、零售额下滑、价格重心下沉；AI 智能锁、多摄、猫眼大屏成为头部产品的升级主线。</p>
+      <p><b>2. 美国 FWA 覆盖增长停滞，约束从需求转向网络容量。</b>CostQuest 12 月版公开摘要：T-Mobile 8.45M、Verizon 6.37M、AT&amp;T Internet Air 2.23M 订阅；半年内全国可服务覆盖仅 +0.24%，Verizon 覆盖收缩、T-Mobile 扩张。</p>
+      <p><b>3. RedCap 出现语音化北美认证坐标。</b>Telit Cinterion FE910C04-WW 成为 Verizon 首个通过 VoNR 认证的 5G RedCap 模组（公告 12-16、认证 11 月完成，窗口外纳入，依据见卡片）。</p>
+      <p><b>4. 智能音箱、家庭路由器、车载通信、模组新品四个方向本轮窗口内未核实到新的合规事件；标准与监管本轮无新文件落地。</b>年末展会前静默期为可能背景，不等于相关市场没有活动（见信息缺口）。</p>
+    </div>
+  </div>
+</section>
 
-    <section class="sec cat" id="cat-lock">
-      <div class="sec-head"><span class="num">02</span><h2>智能门锁</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
+<section class="sec cat" id="cat-lock">
+  <div class="sec-head"><span class="num">02</span><h2>智能门锁</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
 
-        <article class="item" data-cat="智能门锁" data-type="开放预订" data-conf="C" data-value="3"
-                 data-date="2026-12-23" data-event-date="2026-12-23" data-region="中国" data-window="in">
-          <h3>TCL 开启 X11 系列智能锁预售：三款覆盖 2000–4000 元档，2027 年 1 月上市</h3>
-          <div class="chips">
-            <span>2026-12-23</span><span>开放预订</span><span>中国</span>
-            <span class="stars">★★★☆☆</span><span class="conf">C</span><span>新</span>
-          </div>
-          <p class="fact">TCL 于 12 月中旬开启 X11 系列智能锁预售，2027 年 1 月三款同步上市；X11 Pro、X11D Pro、X11D Ultra 分别对应 2000、3000、4000 元价格段。</p>
-          <ul class="spec">
-            <li>屏幕：全系 5 吋双屏（门外 720×1280、500 尼特、触控响应 &lt;100ms；门内 5 吋 IPS），门上即可完成人脸/指纹录入。</li>
-            <li>感知：上下双摄（上 400 万像素 160°、下 200 万像素 120°），24GHz 毫米波雷达抓拍，包裹检测与双向音视频对讲。</li>
-            <li>语音：端侧 AI 语音芯片 + 伏羲 AI 大模型，支持普通话、四川话、闽南话、广东话、上海话，离线可用。</li>
-            <li>高端款：X11D Ultra 增掌静脉识别与离家守护；双锂电池；事件具体日期未披露，预售启动于 12 月中旬。</li>
-            <li>行业背景（奥维云网，经智电网转述）：2026 年前三季度中国智能门锁线上零售量 498.2 万套，同比 −12.7%；零售额 44.9 亿元，同比 −22.8%。</li>
-          </ul>
-          <div class="impact"><h4>商业影响</h4><p>中国智能锁市场从首装进入换新升级阶段，多摄、大屏、AI 语音成为中高端主打卖点；TCL 以三档价位段切入主流换新市场，对同价位段国产锁厂形成直接竞争。</p></div>
-          <div class="watch"><h4>后续观察</h4><p>2027 年 1 月正式开售价与 SKU 口径、线上线下铺货进度；Ultra 款掌静脉识别的实际良品率与用户反馈。</p></div>
-          <div class="src">来源：<a href="http://news.zdwang.com/a/202612/23104235.html" target="_blank" rel="noopener noreferrer">智电网 · TCL 发布 X11 系列智能锁（2026-12-23）</a></div>
-        </article>
+<article class="item" data-cat="智能门锁" data-type="正式发布" data-conf="A" data-value="3"
+         data-date="2026-12-28" data-event-date="2026-12-28" data-region="中国（品牌，官网面向海外）"
+         data-window="in" data-recent="1">
+  <h3>LNDU 凌度发布 H02 全自动智能锁：3D 人脸 + 掌静脉 + 猫眼大屏</h3>
+  <div class="chips"><span>2026-12-28</span><span>正式发布</span><span>近期观察</span><span>中国</span><span class="stars">★★★☆☆</span><span class="conf a">A</span></div>
+  <p class="fact">LNDU Group（凌度，深圳多美捷科技）英文官网发布 H02 全自动智能锁，集成 AI 3D 人脸与掌静脉识别、室内大屏与猫眼摄像头，面向住宅入户安防。</p>
+  <ul class="spec">
+    <li>识别方式：AI 3D 人脸、掌静脉、指纹等；PIR + 雷达移动侦测</li>
+    <li>屏幕与猫眼：4.5 英寸 HD 室内屏；高清猫眼摄像头，视场角 &gt;120°，红外夜视</li>
+    <li>锁体：全自动电子锁体，C 级锁芯；电池 4200mAh；配套 LNDU Home App</li>
+    <li>合规：符合 GA/T73-2015 智能门锁通用技术条件；售价、上市区域、FCC/CE 认证状态未披露</li>
+    <li>同品牌另一款执手锁 A03 Pro 于 12-25 公告，规格更低，本期不单独成条</li>
+  </ul>
+  <div class="impact"><h4>商业影响</h4><p>事实：该品牌原以车载电子/行车记录仪产品为主业，本次借 3D 人脸 + 掌静脉组合切入智能门锁。推断：属于消费电子 OEM 向安防品类延伸的个案，信号意义大于份额意义；多生物识别 + 大屏正在成为中低价位段产品的标配叙事。</p></div>
+  <div class="watch"><h4>后续观察</h4><p>2027Q1 内是否披露售价、目标市场与海外无线认证；同系列机型是否进入亚马逊等海外渠道。</p></div>
+  <div class="src">来源：<a href="https://lndu.com/en/news-activity/247.html" target="_blank" rel="noopener noreferrer">LNDU Group · H02 Full-Automatic Smart Lock News（2026-12-28）</a></div>
+</article>
 
-        <p class="audit" data-audit="智能门锁">双名检索台账｜中文名：TCL X11 系列（X11 Pro / X11D Pro / X11D Ultra）｜英文名或型号：未见独立英文名，型号 X11 Pro、X11D Pro、X11D Ultra｜结论：已查</p>
-      </div>
-    </section>
+<article class="item" data-cat="智能门锁" data-type="市场研究" data-conf="B" data-value="3"
+         data-date="2026-12-27" data-event-date="2026-11" data-region="中国" data-window="in">
+  <h3>2026 年 11 月中国智能门锁线上月报：两机构口径分列，量额双降、AI 与多摄占比抬升</h3>
+  <div class="chips"><span>2026-11 统计周期</span><span>市场研究</span><span>中国</span><span class="stars">★★★☆☆</span><span class="conf b">B</span></div>
+  <p class="fact">洛图科技（RUNTO）与奥维云网（AVC）分别发布 11 月线上监测数据；两机构统计渠道与口径不同，绝对值不可直接比较，仅可分别观察各自趋势。</p>
+  <ul class="spec">
+    <li>洛图科技（线上全渠道）：11 月销量 85.7 万套，同比 -0.4%、环比 +1.0%；销额 7.8 亿元，同比 -8.2%、环比 -5.8%。TOP4 品牌销量合计 47.1%、销额合计 64.8%。小米销额份额 21.0%（同比 -1.3pct、环比 +0.5pct）居首，销量份额 14.8%；成交均价 1291.4 元（同比 +5.6%、环比 +2.8%）。德施曼销量 16.3% 第一、销额 20.9% 第二；凯迪仕销量 12.0%、销额 16.5% 第三；萤石销量 3.4%、销额 6.5%。</li>
+    <li>奥维云网（线上，含传统电商与内容电商）：零售量 74.5 万套，同比 -7.8%；零售额 7.1 亿元，同比 -20.8%；均价 953 元，同比 -14.1%；环比零售量 -3.1%、零售额 -5.4%。500 元以下产品销量占比 27%（同比 +7.5pct）；千元以下销量占比突破六成（同比 +8.7pct）、销额占比 35%。猫眼大屏销量/销额占比 60%/80%；人脸识别销额占比 78%（同比 +10.2pct）；AI 智能锁销额占比 47%（同比 +20.3pct）、销量占比 +12.1pct；多摄产品销额占比 36%（同比 +17.5pct）。</li>
+    <li>口径提示：洛图与奥维样本渠道、均价计算方式不同；本报告不将两家数字拼成同一趋势线。</li>
+  </ul>
+  <div class="impact"><h4>商业影响</h4><p>事实：大盘量额同比下行、价格重心下沉。推断：人脸识别、多摄、猫眼大屏逐步走向标配后，其溢价空间被压缩；AI 智能锁与多摄是厂商对冲均价下行的主要结构抓手。品牌端小米以生态与中价位段走量，德施曼守中高端，凯迪仕、萤石居第三梯队。</p></div>
+  <div class="watch"><h4>后续观察</h4><p>12 月及 2027 年 1 月两机构月报：AI 智能锁销额占比、千元以下销量占比是否继续抬升；头部品牌份额排序是否变化。</p></div>
+  <div class="src">来源：<a href="https://pchome.tech/article/news/smart-lock-online-sales-november-xiaomi-desman" target="_blank" rel="noopener noreferrer">PChome 转述洛图科技（RUNTO）2026 年 11 月线上数据（2026-12-21）</a>；<a href="https://pchome.tech/article/news/smart-lock-online-market-november-ai-growth" target="_blank" rel="noopener noreferrer">PChome 转述奥维云网（AVC）2026 年 11 月线上监测（2026-12-27）</a></div>
+</article>
 
-    <section class="sec cat" id="cat-speaker">
-      <div class="sec-head"><span class="num">03</span><h2>智能音箱</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <div class="empty">本轮未核实到符合 7 天窗口的智能音箱新品、新报告或品牌动态。已执行检索：中文“智能音箱 新品 发布 上市 after:2026-12-26”；英文“smart speaker launch release after:2026-12-26”；品牌侧 Amazon Echo、Google Home、Apple HomePod、小米、华为、声阔、绿联近期动态。匿名传闻线索见“信息缺口”章节，未进入正文。</div>
-        <p class="audit" data-audit="智能音箱">双名检索台账｜中文名：无（本轮未检索到中国厂商新品）｜英文名或型号：未核实到｜结论：未核实到</p>
-      </div>
-    </section>
+<p class="audit" data-audit="智能门锁">双名检索台账｜中文名：凌度 H02 全自动智能锁（凌度集团，LNDU Group）｜英文名或型号：LNDU H02；同品牌 A03 Pro｜结论：已查</p>
+  </div>
+</section>
 
-    <section class="sec cat" id="cat-broadband">
-      <div class="sec-head"><span class="num">04</span><h2>无线宽带（FWA CPE / 终端）</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
+<section class="sec cat" id="cat-speaker">
+  <div class="sec-head"><span class="num">03</span><h2>智能音箱</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="empty">本轮未核实到符合窗口的智能音箱动态。已执行检索：<code>smart speaker launch OR shipments 2026 December</code>（recency:7）；<code>中国 智能音箱 市场 销量 2026 洛图 OR 奥维</code>（recency:30）；<code>洛图 2026年11月 智能音箱 线上 销量 销售额</code>。命中线索均为窗口外旧闻（Echo Show 16 于 12-16 开始发货、HomePod mini 2 于 10-30 发货），11 月音箱月度机构数据本轮未检索到公开稿。</div>
+    <p class="audit" data-audit="智能音箱">双名检索台账｜中文名：无（本轮未命中中国厂商音箱线索）｜英文名或型号：Amazon Echo Show 16、HomePod mini 2（均为窗口外旧闻，未纳入）｜结论：未核实到</p>
+  </div>
+</section>
 
-        <article class="item" data-cat="无线宽带" data-type="商用部署" data-conf="B" data-value="4"
-                 data-date="2026-12-24" data-event-date="2026-11-30" data-region="印度" data-window="in">
-          <h3>印度 TRAI 11 月：FWA 电话用户 1,983 万，Jio 占 77.60% 并拿走 97.7% 净增</h3>
-          <div class="chips">
-            <span>2026-12-24 发布</span><span>商用部署</span><span>印度</span>
-            <span class="stars">★★★★☆</span><span class="conf">B</span><span>新</span>
-          </div>
-          <p class="fact">据 TRAI 订阅报告（2026-12-24 发布），2026 年 11 月印度 FWA 电话用户 1,983 万，环比 +1.56%；其中 5G FWA 1,381 万，免许可频段（UBR）FWA 602 万。</p>
-          <ul class="spec">
-            <li>广义 FWA 宽带（含无电话业务连接）：2,025 万（10 月 1,998 万）。</li>
-            <li>运营商份额：Reliance Jio 1,571 万（77.60%，当月净增 297,821）；Bharti Airtel 412 万（20.33%，净增 6,903）；BSNL 22 万（1.08%）；IBUS 12 万（0.57%）；Intech Online 2 万（0.10%）。</li>
-            <li>口径提示：TRAI 口径下“FWA 电话用户”与“广义 FWA 宽带连接”不可混用；上述为机构统计实际值，非厂商自述。</li>
-            <li>同期背景：印度 M2M 用户 1.5177 亿（环比 +1.94%），Airtel 占 M2M 当月净增 58.2%。</li>
-          </ul>
-          <div class="impact"><h4>商业影响</h4><p>印度是当前 FWA 增长最快的大众市场之一，Jio 凭借 JioAirFiber 形成主导格局；持续放量直接拉动 5G FWA CPE 与配套模组采购，二线运营商的 CPE 选型空间有限。</p></div>
-          <div class="watch"><h4>后续观察</h4><p>2027 年 1 月下旬发布的 12 月 TRAI 月报：FWA 净增是否延续、5G FWA 占比变化、Airtel 能否缩小份额差距。</p></div>
-          <div class="src">来源：<a href="https://telecomlead.com/telecom-services/india-telecom-subscribers-november-2026-jio-airtel-vi-bsnl-129218" target="_blank" rel="noopener noreferrer">TelecomLead · TRAI November 2026 Telecom Subscribers（2026-12-24，原始口径：TRAI 订阅报告）</a></div>
-        </article>
+<section class="sec cat" id="cat-broadband">
+  <div class="sec-head"><span class="num">04</span><h2>无线宽带</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="empty">本轮未核实到窗口内的 FWA 运营商部署或 CPE 新品动态。已执行检索：<code>FWA fixed wireless access subscribers net adds December 2026 operator</code>（recency:7）；<code>5G CPE launch OR certification December 2026</code>；<code>T-Mobile OR Verizon OR AT&amp;T fixed wireless home internet subscribers December 2026</code>。美国市场 FWA 订阅与覆盖变化见研究章节 CostQuest 12 月版报告；印度 TRAI 11 月订阅数据与上期同周期，已去重。</div>
+    <p class="audit" data-audit="无线宽带">双名检索台账｜中文名：无（本轮线索均为海外运营商/机构数据）｜英文名或型号：CostQuest U.S. Licensed FWA Market（见研究章节）｜结论：已查</p>
+  </div>
+</section>
 
-        <p class="audit" data-audit="无线宽带">双名检索台账｜中文名：无（本条为海外主体统计与预测）｜英文名或型号：FWA / 5G FWA / UBR FWA｜结论：已查</p>
-      </div>
-    </section>
+<section class="sec cat" id="cat-router">
+  <div class="sec-head"><span class="num">05</span><h2>家庭路由器</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="empty">本轮未核实到符合窗口的家庭路由器新品或渠道动态。已执行检索：<code>Wi-Fi 7 router launch OR mesh router December 2026</code>；<code>路由器 新品 发布 上市 2026年12月 小米 OR 华为 OR TP-Link OR 中兴</code>；<code>Wi-Fi 8 IEEE 802.11bn progress 2026</code>。命中线索均超 7 天窗口（D-Link C36 BE3600 澳新 11-26、Ruijie RG-EW3600BE PRO 12-17、华为 Mesh X2 Pro 全球 12-10），未纳入正文。</div>
+    <p class="audit" data-audit="家庭路由器">双名检索台账｜中文名：无（未命中窗口内中国厂商路由器新品）｜英文名或型号：D-Link C36 BE3600（澳新，11-26 窗口外）｜结论：未核实到</p>
+  </div>
+</section>
 
-    <section class="sec cat" id="cat-router">
-      <div class="sec-head"><span class="num">05</span><h2>家庭路由器</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <div class="empty">本轮未核实到符合 7 天窗口的家庭路由器新品、上市或官方动态。已执行检索：中文“路由器 新品 发布 WiFi 7/8 after:2026-12-26”；英文“Wi-Fi 7 / Wi-Fi 8 home router launch after:2026-12-26”；品牌侧 GL.iNet、Ubiquiti、TP-Link、小米、华为、华硕、Netgear 近期动态。检索中出现的电商聚合页、旧闻转载不计入事实来源。</div>
-        <p class="audit" data-audit="家庭路由器">双名检索台账｜中文名：无｜英文名或型号：未核实到｜结论：未核实到</p>
-      </div>
-    </section>
+<section class="sec cat" id="cat-auto">
+  <div class="sec-head"><span class="num">06</span><h2>车载通信</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="empty">本轮未核实到符合窗口的车载通信定点、量产或模组动态。已执行检索：<code>T-Box OR NAD automotive connectivity design win OR mass production OR 5G modem December 2026</code>；<code>车联网 T-Box 定点 量产 5G模组 2026年12月下旬</code>；<code>车载通信 OR 车联网 模组 OR T-Box 合作 量产 定点 2026年12月下旬</code>。命中内容以旧稿转载与低质量行业聚合站为主，未取得窗口内可核验的一手事件。</div>
+    <p class="audit" data-audit="车载通信">双名检索台账｜中文名：无｜英文名或型号：T-Box / NAD / 5G automotive modem｜结论：未核实到</p>
+  </div>
+</section>
 
-    <section class="sec cat" id="cat-auto">
-      <div class="sec-head"><span class="num">06</span><h2>车载通信（T-Box / TCU）</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
+<section class="sec cat" id="cat-module">
+  <div class="sec-head"><span class="num">07</span><h2>通信模组及芯片</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
 
-        <article class="item" data-cat="车载通信" data-type="合作并购" data-conf="C" data-value="4"
-                 data-date="2026-12-23" data-event-date="2026-12-23" data-region="印度 / 韩国" data-window="in">
-          <h3>LG 电子印度进入 Vehicle Solutions 业务：Sri City 工厂先做 TCU，锁定一家全球车企项目，目标 2028 年销售</h3>
-          <div class="chips">
-            <span>2026-12-23</span><span>合作并购</span><span>印度 / 韩国</span>
-            <span class="stars">★★★★☆</span><span class="conf">C</span><span>新</span>
-          </div>
-          <p class="fact">LG Electronics India 于 2026-12-23（新德里）宣布进入汽车 Vehicle Solutions（VS）业务，为其首个汽车 B2B 业务线；拟在安得拉邦 Sri City 第三工厂分期建设 VS 产线，首期生产网联汽车 TCU（远程信息处理终端）。</p>
-          <ul class="spec">
-            <li>项目节点：已获得一家全球车企的 TCU 定点项目；2027 年建厂与产线分期安装，2028 年完成产品验证、SOP 并启动销售；客户名称未披露。</li>
-            <li>审批状态：业务线已于 2026-11-05 经董事会批准；尚待股东批准公司章程大纲（MOA）变更及适用监管批准。</li>
-            <li>全球基数：LG 2025 年居全球车联网（telematics）市场第一，份额 23%；VS 公司 2025 年收入 KRW 11.13 万亿（约 77.1 亿美元），在 15 个国家约 18,300 名员工。</li>
-            <li>市场背景（第三方测算，经稿件引用）：印度汽车电子市场 2022 年 91 亿美元，预计 2032 年达 637 亿美元；LGE India 当前 B2B 约占收入 10–11%，目标三年内超 15%。</li>
-          </ul>
-          <div class="impact"><h4>商业影响</h4><p>全球车联网 Tier1 将产能向印度本地化转移，受益于“Make in India”政策与本地车企、在印跨国车企需求；对印度本土 TCU 供应链及在印布局的模组厂商构成新的合作与竞争变量。</p></div>
-          <div class="watch"><h4>后续观察</h4><p>定点客户身份披露、MOA 变更与监管审批结果；2027 年产线建设进度；首批 TCU 的通信模组选型与车规认证。</p></div>
-          <div class="src">来源：<a href="https://theindiawatch.co.in/lg-electronics-india-enters-vehicle-solutions-business" target="_blank" rel="noopener noreferrer">The India Watch · LG Electronics India Enters Vehicle Solutions Business（2026-12-23，转述 LG 新闻稿）</a></div>
-        </article>
+<article class="item" data-cat="通信模组及芯片" data-type="认证" data-conf="A" data-value="4"
+         data-date="2026-12-16" data-event-date="2026-11" data-region="北美/美国" data-window="out">
+  <h3>Telit FE910C04-WW 成为 Verizon 首个通过 VoNR 认证的 5G RedCap 模组</h3>
+  <div class="chips"><span>2026-12-16 公告</span><span>认证</span><span>北美</span><span class="stars">★★★★☆</span><span class="conf a">A</span><span class="win">窗口外 +7 天</span></div>
+  <p class="fact">Telit Cinterion 宣布 FE910C04-WW 成为美国 Verizon 网络上首个通过 VoNR（5G 新空口语音）认证的 5G RedCap 模组；Verizon 于 2026 年 11 月完成该认证。</p>
+  <ul class="spec">
+    <li>制式：3GPP Release 17 RedCap，5G NR sub-6 GHz SA，LTE Cat 4 回退；支持 5G SA 直连 VoNR，语音无需回落 LTE</li>
+    <li>形态：28.2 × 28.2 × 2.4 mm LGA 封装，与 xE910 模组家族共用封装；集成 GNSS</li>
+    <li>认证库：Verizon Open Development 认证目录可查 FE910C04-WWD 条目；其余频段/区域版本与配套 CPE 未在本稿披露</li>
+  </ul>
+  <div class="why"><h4>纳入依据 · 窗口外 7 天</h4><p>这是 RedCap 语音能力进入北美运营商认证体系的首个公开坐标，关系到语音类 IoT 终端（可穿戴、手持对讲、视频对讲、工业手持设备）从 VoLTE 向 5G SA 迁移的路线；价值 ★★★★☆。下期处理：跟踪其他模组厂 RedCap VoNR 认证与搭载终端量产消息；若 30 天内无第二家跟进或终端落地，本条目不再重复列示。</p></div>
+  <div class="impact"><h4>商业影响</h4><p>链路：模组通过运营商认证 → 语音类 RedCap 终端获得准入前提 → 北美 RedCap 语音方案可选范围扩大。受益方为 Telit 在北美 RedCap 语音模组的卡位。注意：认证通过仅代表满足网络准入要求，不代表真实网络下的语音质量与覆盖已达标。</p></div>
+  <div class="watch"><h4>后续观察</h4><p>AT&amp;T、T-Mobile 是否跟进 RedCap VoNR 认证；搭载该模组的语音终端机型与商用时间表；其他模组厂（Quectel、Fibocom、u-blox 等）同类认证进展。</p></div>
+  <div class="src">来源：<a href="https://www.telit.com/press/telit-cinterion-fe910c04-ww-becomes-first-5g-redcap-module-approved-for-vonr-on-verizon/" target="_blank" rel="noopener noreferrer">Telit Cinterion 官方新闻稿（2026-12-16）</a>；<a href="https://opendevelopment.verizonwireless.com/design-and-build/approved-modules/module/33661" target="_blank" rel="noopener noreferrer">Verizon Open Development 认证目录 · FE910C04-WWD</a></div>
+</article>
 
-        <p class="audit" data-audit="车载通信">双名检索台账｜中文名：无（LG Electronics India，海外主体）｜英文名或型号：Vehicle Solutions（VS）/ TCU（Telematics Control Unit）｜结论：已查</p>
-      </div>
-    </section>
+<p class="audit" data-audit="通信模组及芯片">双名检索台账｜中文名：无（本条为海外模组厂商）｜英文名或型号：Telit Cinterion FE910C04-WW / FE910C04-WWD｜结论：已查</p>
+  </div>
+</section>
 
-    <section class="sec cat" id="cat-module">
-      <div class="sec-head"><span class="num">07</span><h2>通信模组及芯片</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
+<section class="sec" id="research">
+  <div class="sec-head"><span class="num">08</span><h2>近 30 天专业市场研究报告</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">只收专业研究机构产品（滚动 30 天）；覆盖面积（BSL）与订阅用户为两套口径，不可混用。付费/墙内内容未抓取。</div>
+    <table class="dt">
+      <thead><tr><th>机构</th><th>报告/核心结论</th><th>指标与口径</th><th>报告日期</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>CostQuest（美国宽带覆盖分析机构）</td>
+          <td>《Broadband in America: U.S. Licensed Fixed Wireless Access Market》2026 年 12 月版。结论：美国持证 FWA 可服务覆盖增长停滞，下一步增长取决于移动网络容量、固定移动捆绑、卫星与 WISP 竞争及联邦光纤建设节奏。</td>
+          <td>订阅用户（运营商披露口径）：T-Mobile 8.45M、Verizon 6.37M、AT&amp;T Internet Air 2.23M。可服务覆盖（BSL，FCC BDC 口径）：全国 57,625,435 BSL，2025-12 至 2026-06 仅 +0.24%；Verizon 覆盖约 -1.8M BSL（-5.8%），T-Mobile 约 +2.5M BSL（+9.8%），AT&amp;T +12.1%。BEAD 奖励中持证 FWA 占获奖 BSL 的 12%；SpaceX 通知州级宽带办公室放弃约 7.38 亿美元 BEAD 支持。数据周期：FCC BDC v8（2025-12）→ v9（2026-06）；BEAD 图数据截至 2026-11-25，仍为初步值。公开摘要 + 公开 PDF，非付费全文。</td>
+          <td>2026-12-10</td>
+          <td><a href="https://www.costquest.com/resources/articles/broadband-in-america/broadband-in-america-report-us-licensed-fixed-wireless-access-market-winter-2026-edition/" target="_blank" rel="noopener noreferrer">CostQuest 官方报告页</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
 
-        <article class="item" data-cat="通信模组及芯片" data-type="认证" data-conf="C" data-value="3"
-                 data-date="2026-12-28" data-event-date="2026-12-28" data-region="中国 / 欧盟" data-window="in">
-          <h3>广和通 FG670-EAU 5G FWA 模组通过欧盟 CE 认证，基于紫光展锐 V620 平台</h3>
-          <div class="chips">
-            <span>2026-12-28</span><span>认证</span><span>中国 / 欧盟</span>
-            <span class="stars">★★★☆☆</span><span class="conf">C</span><span>新</span>
-          </div>
-          <p class="fact">广和通新一代 5G FWA 模组 FG670-EAU 正式通过欧盟 CE 认证，射频性能、电磁兼容与电气安全相关测试及技术文件审核均已通过，具备面向全球客户规模化交付条件。</p>
-          <ul class="spec">
-            <li>平台：紫光展锐新一代 5G FWA 平台 V620。</li>
-            <li>认证口径：CE 覆盖射频、EMC、电气安全合规；具体频段、传输速率与配套 CPE 机型未在公开消息中披露。</li>
-            <li>来源说明：消息经证券时报·人民财讯转述广和通口径；本轮未在广和通官网检索到对应新闻稿，可信度按 C 级处理。</li>
-          </ul>
-          <div class="impact"><h4>商业影响</h4><p>展锐 V620 平台在 5G FWA 模组侧再落一子，CE 认证打开欧洲与出海终端客户的合规通道；对基于高通平台的同类 FWA 模组形成价位段竞争。</p></div>
-          <div class="watch"><h4>后续观察</h4><p>配套 CPE 终端机型与客户名单；V620 平台在欧洲运营商的认证清单；2027 年一季度出货口径。</p></div>
-          <div class="src">来源：<a href="https://stcn.com/article/detail/4397950.html" target="_blank" rel="noopener noreferrer">证券时报·人民财讯 · 广和通 FG670-EAU 通过 CE 认证（2026-12-28）</a></div>
-        </article>
+<section class="sec" id="players">
+  <div class="sec-head"><span class="num">09</span><h2>重点企业 / 竞争动态</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">
+      <p><b>Telit Cinterion：</b>FE910C04-WW 取得 Verizon RedCap VoNR 认证，卡位北美语音类 RedCap 终端（详见模组章节）。</p>
+      <p><b>LNDU 凌度（深圳多美捷科技）：</b>发布 H02 全自动智能锁，由车载电子品类延伸至入户安防；海外认证与售价待披露。</p>
+      <p><b>小米 / 德施曼 / 凯迪仕 / 萤石：</b>洛图 11 月线上口径下分居销额、销量与第三梯队；小米均价 1291.4 元，德施曼守中高端。品牌格局数据为单月线上口径，不等同全渠道全年份额。</p>
+      <p><b>T-Mobile / Verizon / AT&amp;T：</b>CostQuest 口径下美国 FWA 订阅分列 8.45M / 6.37M / 2.23M；覆盖扩张与收缩方向分化，Verizon 以 16 亿美元收购 Starry（2026-01-30 交割）补充多 dwelling 专用 FWA 容量。</p>
+    </div>
+  </div>
+</section>
 
-        <article class="item" data-cat="通信模组及芯片" data-type="出货" data-conf="B" data-value="3"
-                 data-date="2026-12-22" data-event-date="2026-12-22" data-region="全球 / 欧洲" data-window="in">
-          <h3>Telit Cinterion CMB100 嵌入式模组入驻 Mouser：RedCap / Cat 4 / Cat 1 bis / Cat M1 共用封装</h3>
-          <div class="chips">
-            <span>2026-12-22</span><span>出货</span><span>全球 / 欧洲</span>
-            <span class="stars">★★★☆☆</span><span class="conf">B</span><span>新</span>
-          </div>
-          <p class="fact">Mouser Electronics 开始备货销售 Telit Cinterion CMB100 系列嵌入式蜂窝模组；四款制式共用同一 PCB 封装，支持在不同连接制式间迁移。</p>
-          <ul class="spec">
-            <li>制式：5G NR RedCap、LTE Cat 4、LTE Cat 1 bis、Cat M1。</li>
-            <li>接口与能力：USB / UART / GPIO；内置 TCP/IP 与 UDP/IP 协议栈；集成 GNSS；零接触入网、远程配置与 FOTA。</li>
-            <li>开发生态：配套 CMB100 开发板，板载 STM32 主控，兼容约 2,000 款 mikroBUS Click 扩展板，支持四款模组变体。</li>
-            <li>应用场景：IoT 设备、智能传感器与监测设备、商用与工业产品、超紧凑计算系统。</li>
-          </ul>
-          <div class="impact"><h4>商业影响</h4><p>多制式共封装降低客户认证、库存与设计迁移成本，模组分销渠道进一步下沉到工程师选型环节；RedCap 版本与 Cat 1 bis 版本直接对标国内同类多模模组。</p></div>
-          <div class="watch"><h4>后续观察</h4><p>RedCap 变体的量产机型与客户；CMB100 在欧洲运营商的认证进展；定价与供货周期。</p></div>
-          <div class="src">来源：<a href="https://www.mouser.com/en/new/telit-cinterion/telit-cinterion-cmb100-embedded-modems/" target="_blank" rel="noopener noreferrer">Mouser Electronics · Telit Cinterion CMB100 Embedded Modems 产品页（2026-12-22）</a>；<a href="https://www.militaryaerospace.com/directory/communications-and-peripherals/data-buses-and-networking-wireless-networks/press-release/55426764/telit-cinterions-cmb100-embedded-modems-now-available-at-mouser-reduce-development-complexity-and-time-to-market" target="_blank" rel="noopener noreferrer">Military Aerospace 转载 Mouser 新闻稿（2026-12-22）</a></div>
-        </article>
+<section class="sec" id="policy">
+  <div class="sec-head"><span class="num">10</span><h2>标准、监管与频谱政策</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">本轮未核实到窗口内新发布或生效的标准、监管与频谱文件。窗口外政策线索（TC260 网络安全标签实践指南征求意见稿 2026-11-20、三部门《新一代通信网建设实施方案》2026-11-26）已列入信息缺口台账，不在正文展开。</div>
+  </div>
+</section>
 
-        <article class="item" data-cat="通信模组及芯片" data-type="预告" data-conf="C" data-value="4"
-                 data-date="2026-12-25" data-event-date="2026-12-20" data-region="法国 / 美国" data-window="in">
-          <h3>Sequans 目标 2027 年底送样 eRedCap 芯片，AT&amp;T 计划 2027H2 全国商用</h3>
-          <div class="chips">
-            <span>2026-12-25 整合报道</span><span>预告</span><span>法国 / 美国</span>
-            <span class="stars">★★★★☆</span><span class="conf">C</span><span>新</span>
-          </div>
-          <p class="fact">Sequans 称其 eRedCap 测试芯片已在内部六个月，目标 2027 年底向客户送样；AT&amp;T 计划 2027 年下半年经 5G 独立组网（SA）软件升级全国商用 eRedCap，更广泛部署预计在 2028 年。</p>
-          <ul class="spec">
-            <li>速率：Ericsson 侧口径 eRedCap 峰值双向各 10 Mbps；应用包括智能电表、资产追踪、低端摄像头与非流媒体车载远程通信。</li>
-            <li>模组路线：两款 pin 兼容、同软件接口模组——Monarch（回退 LTE-M）、Calliope（回退 Cat 1 bis）；不规划 2G/3G 回退。</li>
-            <li>网络前提：5G SA 为 eRedCap 前提，全球约 100 张 SA 网络；Ericsson 预计网络基础设施 2027H2 就绪。</li>
-            <li>成本：芯片成本目标对标 Cat 1 bis；全双工模组较半双工版本示例溢价 1–2 美元（厂家估算，随产量与频段变化）；AT&amp;T 认证是合规销售前提。</li>
-            <li>来源说明：原始报道 American Market News 2026-12-20，Droam 2026-12-25 整合 Ericsson 与模组侧信息；属公司计划/运营商规划，非承诺。</li>
-          </ul>
-          <div class="impact"><h4>商业影响</h4><p>eRedCap 定位填补 Cat 1 bis 与 RedCap 之间的低中速段，2027H2 是北美商用关键节点；Sequans、AT&amp;T、Ericsson 三方节奏为模组厂排产与认证提供时间坐标。</p></div>
-          <div class="watch"><h4>后续观察</h4><p>2027 年底送样节点；AT&amp;T 认证名单与合规模组型号；2028 年规模化部署口径。</p></div>
-          <div class="src">来源：<a href="https://droam.news/iot-m2m/sequans-targets-eredcap-chip-samples-as-att-eyes-2027-launch/" target="_blank" rel="noopener noreferrer">Droam · Sequans targets eRedCap chip samples as AT&amp;T eyes 2027 launch（2026-12-25）</a></div>
-        </article>
+<section class="sec" id="chain">
+  <div class="sec-head"><span class="num">11</span><h2>产业链影响与当日洞察</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">
+      <p><b>门锁：</b>国内线上大盘量额承压 → 价格重心下沉（奥维口径千元以下销量占比破六成）→ 头部厂商以 AI 识别、多摄、猫眼大屏做结构升级对冲均价下行 → 品牌端分化为生态走量（小米）与中高端守势（德施曼）；海外 OEM 品牌开始以同类功能叙事试水。缺证据环节：国内线下工程渠道与海外出货本轮无数据，不做推断。</p>
+      <p><b>无线宽带（美国）：</b>可服务覆盖半年仅 +0.24% → 增长约束从需求转向移动网络容量 → 运营商分化为扩覆盖（T-Mobile）与收缩提质（Verizon）→ 下一阶段竞争在固定移动捆绑、专用 FWA 容量建设与 BEAD 资金落地。事实层为 CostQuest 公开摘要；“容量约束”为机构判断转述，非本报告测算。</p>
+      <p><b>模组：</b>RedCap 先解决数据连接，语音化是第二能力台阶；北美运营商认证路径打通后，语音类 RedCap 方案才具备准入前提。认证坐标先于终端落地出现，属产业链上游信号。</p>
+      <p>分层说明：以上份额、订阅、占比均为事实并标注口径；品牌分化与容量约束为推断；本报告不作行情或出货预测。</p>
+    </div>
+  </div>
+</section>
 
-        <p class="audit" data-audit="通信模组及芯片">双名检索台账｜中文名：广和通 FG670-EAU、泰利特 CMB100、Sequans eRedCap｜英文名或型号：FG670-EAU / CMB100（5G NR RedCap、LTE Cat 4、Cat 1 bis、Cat M1）/ Monarch、Calliope｜结论：已查</p>
-      </div>
-    </section>
+<section class="sec" id="watchlist">
+  <div class="sec-head"><span class="num">12</span><h2>未来 30 天观察清单</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <table class="dt">
+      <thead><tr><th>观察项</th><th>验证指标</th><th>时间点</th></tr></thead>
+      <tbody>
+        <tr><td>国内门锁线上结构升级</td><td>洛图/奥维 12 月及 1 月月报：AI 智能锁销额占比、千元以下销量占比、头部品牌份额排序</td><td>2027 年 1 月下旬</td></tr>
+        <tr><td>RedCap 语音化北美进展</td><td>其他模组厂 RedCap VoNR 认证；搭载终端机型；AT&amp;T/T-Mobile 认证目录更新</td><td>2027Q1</td></tr>
+        <tr><td>美国 FWA 竞争与资金落地</td><td>运营商 4Q26 订阅披露；BEAD 第二轮（BOB2）安排；卫星运营商 BEAD 取舍</td><td>2027Q1</td></tr>
+        <tr><td>CES 2027 前后新品</td><td>门锁、音箱、Wi-Fi 7/8 路由器、车载连接产品正式发布与开售信息</td><td>2027 年 1 月上旬展会期</td></tr>
+        <tr><td>LNDU H02/A03 Pro 商业化</td><td>售价、目标市场、FCC/CE 认证、渠道上架情况</td><td>2027Q1</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
 
-    <section class="sec" id="research">
-      <div class="sec-head"><span class="num">08</span><h2>近 30 天专业市场研究报告</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <div class="note">仅收滚动 30 天内专业机构报告；付费报告只引用公开摘要，指标、周期、地域、口径与预测属性均标注。</div>
-        <table class="dt">
-          <thead><tr><th>机构</th><th>报告 / 核心结论</th><th>指标与口径</th><th>报告日期</th><th>来源</th></tr></thead>
-          <tbody>
-            <tr>
-              <td>Omdia</td>
-              <td>全球 FWA 用户预计 2024 年 7,100 万增至 2030 年 1.5 亿；5G FWA 细分 CAGR 23%；2030 年 FWA 服务总收入 460 亿美元，高端 5G 服务占更大份额。地区：印度 2030 年 3,700 万（占全球 40%，最大市场）；美国 2,000 万；尼日利亚、意大利、日本进入前五。分析师 Nicole McCormick。<b>付费报告，仅引用公开摘要。</b></td>
-              <td>指标：FWA 订阅用户数（百万）、服务收入（十亿美元）；周期：2024–2030；地域：全球及主要市场；属性：机构预测；口径：FWA 含 4G LTE、5G 与专有 FWA/WiMax，摘要中“1.5 亿”为全球 FWA 用户口径。</td>
-              <td>2026-12-22</td>
-              <td><a href="https://www.199it.com/archives/1791589.html" target="_blank" rel="noopener noreferrer">199IT 转述 Omdia 公开摘要</a></td>
-            </tr>
-            <tr>
-              <td>中国信通院（CAICT）工物所</td>
-              <td>《智能物联网技术与应用研究报告（2026 年）》：从智能嵌入、能力协同、反馈闭环三个维度界定智能物联网内涵；演进脉络为物品识别→感知互联→泛在连接→智联阶段；研判关键技术、典型应用、产业链布局与商业模式。引用《推动物联网产业创新发展行动方案（2026—2028 年）》；ITU-T 2026 年 6 月批准 Y.4618《智能物联网——参考模型与要求》。</td>
-              <td>指标：定性框架与阶段划分；周期：2026 年；地域：中国为主，参照国际标准；属性：官方研究观点；无市场规模预测数字。</td>
-              <td>2026-12-25</td>
-              <td><a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261225414174150570.pdf" target="_blank" rel="noopener noreferrer">中国信通院官方报告 PDF</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+<section class="sec" id="gaps">
+  <div class="sec-head"><span class="num">13</span><h2>信息缺口与待核实事项</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <div class="note">
+      <h3 class="sub-h">窗口外 / 旧闻回收线索（未纳入正文）</h3>
+      <p>· Häfele Classical Digital Lock（NWID-8700）：原始印度发布稿为 2025-09-22，12-28 聚合站转载，旧闻回收。<br>
+      · D-Link C36 BE3600 澳新发售（11-26）；Ruijie Reyee RG-EW3600BE PRO（12-17）；华为 Mesh X2 Pro 全球发布（12-10）。<br>
+      · Telit Cinterion 美国宾夕法尼亚工厂开业（12-17）；Quectel × Canonical 智能模组 Ubuntu 认证合作（12-01）；Ericsson × Altair ALT1550 eRedCap 首次网络连接（11-19）；Quectel EG216Q-GL / BG950Q-GL 稿件（11-12）；SIMCom SIM9650W（MWC 2026，3 月发布）。<br>
+      · Omdia 卫星 IoT 连接预测（2026-08-25，超 30 天）；Broadcom Wi-Fi 8 硅片生态（2025-10-14）；克罗地亚 HAKOM Q3 FWA 报告（12-15）；印尼 Surge FWA 用户报道（12-07）；Echo Show 16 开始发货（12-16）。</p>
+      <h3 class="sub-h">政策窗口外线索</h3>
+      <p>· TC260《网络安全标签》相关实践指南征求意见稿（2026-11-20，意见截止 12-20），覆盖智能门锁、智能音箱、儿童手表等品类；<br>
+      · 工信部、网信办、发改委《新一代通信网建设实施方案》（2026-11-26），涉及 5G-A/6G、卫星互联网、车联网规模化部署。两份文件均超本轮动态/研究窗口，后续出现配套解读或地方落地文件时再评估纳入。</p>
+      <h3 class="sub-h">D 级与未证实线索</h3>
+      <p>· 匿名供应链消息称 OpenAI 智能音箱推迟至 2027 年 3/4 月最早推出；单一未证实来源，仅在此登记，不进入结论。</p>
+      <h3 class="sub-h">空检索说明（没有发现，不等于没有发生）</h3>
+      <p>智能音箱、家庭路由器、车载通信三个方向本轮窗口内未检索到可核验新事件；年末 CES 展会前为厂商常见静默期，不排除存在仅通过本地渠道或线下发布的产品。电商聚合页、招聘页、企业信息查询站未作为事实来源。</p>
+    </div>
+  </div>
+</section>
 
-    <section class="sec" id="players">
-      <div class="sec-head"><span class="num">09</span><h2>重点企业 / 竞争动态</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <ul>
-          <li><b>广和通（Fibocom）：</b>5G FWA 模组 FG670-EAU（展锐 V620）通过欧盟 CE，具备规模化交付条件；官方新闻稿待补，当前为媒体转述口径。</li>
-          <li><b>Telit Cinterion：</b>CMB100 多制式模组经 Mouser 全球铺货，RedCap/Cat 4/Cat 1 bis/Cat M1 共封装，配套 STM32 开发板与 mikroBUS 生态。</li>
-          <li><b>Sequans：</b>eRedCap 芯片 2027 年底送样目标；Monarch/Calliope 两款 pin 兼容模组分别回退 LTE-M、Cat 1 bis；成本目标对标 Cat 1 bis。</li>
-          <li><b>LG Electronics India：</b>进入汽车 VS 业务，Sri City 工厂先产 TCU，锁定一家全球车企项目，2028 年销售；审批与客户身份待披露。</li>
-          <li><b>运营商侧：</b>Reliance Jio 印度 FWA 份额 77.60%，当月净增占比 97.7%；Airtel 在 M2M 连接份额领先（61.07%）。</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec" id="policy">
-      <div class="sec-head"><span class="num">10</span><h2>标准、监管与频谱政策</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <div class="empty">本轮 7 天窗口内未核实到新发布或生效的 IoT 相关标准、监管文件或频谱政策。已检索：工信部/CAICT 公告、FCC、Ofcom、欧盟、3GPP/GSMA/WFA/CSA/Thread Group 近期动态；上期已报的 FCC UWB 规则现代化、CSA Aliro 白皮书、河北 6G 部省协同试点无实质新增。报告内引用的 ITU-T Y.4618 为 2026 年 6 月批准的既有标准，列入研究报告背景，不视为本期政策进展。</div>
-      </div>
-    </section>
-
-    <section class="sec" id="chain">
-      <div class="sec-head"><span class="num">11</span><h2>产业链影响与当日洞察</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <h3 class="sub-h">1. FWA：运营商扩张传导到 CPE 与模组需求</h3>
-        <p><b>事实：</b>印度 11 月 FWA 电话用户 1,983 万、环比 +1.56%，Jio 主导；Omdia 预测 2030 年全球 FWA 1.5 亿、印度居首。<b>推断：</b>大众市场 FWA 放量优先拉动室内 CPE 与 5G 模组出货，价格敏感型市场对模组成本与认证速度要求提高。<b>预测（机构口径）：</b>2030 年 FWA 服务收入 460 亿美元，高端 5G 服务占比上升；该预测来自 Omdia 付费报告公开摘要，实际节奏取决于网络覆盖与套餐捆绑。</p>
-        <h3 class="sub-h">2. 模组：多制式共封装 + eRedCap 补位</h3>
-        <p><b>事实：</b>CMB100 四制式共用封装；Sequans eRedCap 2027 年底送样、AT&amp;T 2027H2 商用。<b>推断：</b>共封装降低认证与库存成本，是模组厂应对制式碎片化的通用策略；eRedCap 成熟后将在电表、追踪、低端摄像头等中速场景分流部分 Cat 1 bis 需求。<b>待验证：</b>eRedCap 实际成本能否贴近 Cat 1 bis，取决于量产规模与频段。</p>
-        <h3 class="sub-h">3. 车载通信：TCU 本地化制造与新进入者</h3>
-        <p><b>事实：</b>LG 在印度布局 TCU 产线并锁定全球车企项目。<b>推断：</b>印度汽车电子本地化政策与本土车联网需求，吸引消费电子与座舱 Tier1 向下游终端延伸；前期 TCU 仍以成熟蜂窝模组为主，车规认证是进入门槛。<b>风险提示：</b>LG 印度业务尚待 MOA 变更与监管批准，项目节点存在不确定性。</p>
-        <h3 class="sub-h">4. 消费端：智能锁换新驱动多摄/大屏/AI 语音</h3>
-        <p><b>事实：</b>奥维云网口径前三季度线上零售量额双降，但中高端价格段逆势增长；TCL X11 三款以双屏、双摄、端侧语音切入换新市场。<b>推断：</b>换新用户更关注全家可用性与门口看护，双摄、大屏与本地语音成为差异化配置；具体份额变化需待后续零售月报验证。</p>
-      </div>
-    </section>
-
-    <section class="sec" id="watchlist">
-      <div class="sec-head"><span class="num">12</span><h2>未来 30 天观察清单</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <table class="dt">
-          <thead><tr><th>观察项</th><th>验证指标</th><th>时间点</th></tr></thead>
-          <tbody>
-            <tr><td>印度 FWA 月度走势</td><td>12 月 FWA 电话用户净增、5G FWA 占比、Jio/Airtel 份额变化</td><td>2027-01 下旬（TRAI 12 月月报）</td></tr>
-            <tr><td>TCL X11 系列上市表现</td><td>三款实际开售价、SKU 口径、线上线下铺货与首月零售量</td><td>2027-01 上市后</td></tr>
-            <tr><td>LG India VS 业务落地</td><td>定点客户身份、MOA 变更与监管审批、2027 产线进度、TCU 模组选型</td><td>2027 年上半年</td></tr>
-            <tr><td>eRedCap 商用节奏</td><td>Sequans 送样节点、AT&amp;T 认证模组名单、2028 规模化部署口径</td><td>2027 年底送样；2027H2 商用</td></tr>
-            <tr><td>展锐 V620 FWA 模组出海</td><td>FG670-EAU 配套 CPE 机型、欧洲运营商认证、一季度出货口径</td><td>2027 年一季度</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="sec" id="gaps">
-      <div class="sec-head"><span class="num">13</span><h2>信息缺口与待核实事项</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <ul>
-          <li><b>OpenAI 智能音箱（D 级线索，不入结论）：</b>媒体传其智能音箱最早推迟至 2027 年 3/4 月发布，售价或超 300 美元、无屏、带摄像头与麦克风；来源为匿名报道与供应链信息，未获官方证实，仅作待核实线索。</li>
-          <li><b>Nordic nRF93M1 / nRF91M1 量产：</b>官方新闻稿日期 2026-12-10，已超出 7 天窗口；本轮未纳入正文，下期若无新进展不再列。</li>
-          <li><b>甄鸿芯（MaxWave Micro / 智汇芯联）5G-A 无源 IoT 标签：</b>基于 3GPP R19 的无电池芯片与标签在 2026 年 6G 发展大会展示，通信距离 150–200 米，已在仓储、制造、医院、博物馆/档案等场景开展 10 个试点；12 月 28 日地方媒体为企业专访，事件本身窗口外，待后续官方产品发布口径。</li>
-          <li><b>EZVIZ Y3000FVP Plus 阿联酋上市：</b>BusinessWire 原始稿件日期 2025-08-18，12 月聚合站转载，属旧闻回收，未纳入本期。</li>
-          <li><b>Ubiquiti Whole-Home WiFi（UniFi Express 7 / UX7）：</b>官方博客 2026-11-26、首发 2026-09-02，超出 30 天窗口；Notebookcheck 12-22 为迟来报道。</li>
-          <li><b>TP-Link 日本 Wi-Fi 8 系列（Archer 8 Ultra BN800）：</b>发布日期 2026-12-02，超出 7 天窗口。</li>
-          <li><b>Harman 印度浦那工厂扩建（INR 3.45B / 约 4,200 万美元）：</b>事件日期 2025-10-27，旧闻。</li>
-          <li><b>美格 SLM750 日本 SoftBank / Docomo / KDDI 认证：</b>官方页面日期 2022-11-02，旧闻被聚合站转载。</li>
-          <li><b>空检索记录：</b>“智能音箱 新品 after:2026-12-26”“家庭路由器新品 after:2026-12-26”“5G CPE 品牌新品 after:2026-12-26”“车载 T-Box 定点/量产 after:2026-12-26”“IoT 政策/标准 after:2026-12-22”——本轮未发现符合窗口与可信度要求的新条目。以上为“本轮未核实到”，不等同于相关市场没有发生变化。</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec" id="dedup">
-      <div class="sec-head"><span class="num">14</span><h2>跨期去重与窗口合规台账</h2><button class="toggle" aria-expanded="true">收起</button></div>
-      <div class="sec-body">
-        <h3 class="sub-h">① 本期剔除（上期已报、无实质新增）</h3>
-        <table class="dt">
-          <thead><tr><th>上期条目（2026-12-28 期）</th><th>品类</th><th>剔除理由</th></tr></thead>
-          <tbody>
-            <tr><td>DESLOC S150 Max 北美双摄智能锁 399.99 美元</td><td>智能门锁</td><td>同产品，本期无价格/渠道/认证新增，剔除。</td></tr>
-            <tr><td>洛图：2026 年 1–8 月中国音箱线上 181.2 万台、同比 −42.7%、均价 277.6 元</td><td>智能音箱</td><td>同一份统计，本期无新口径数据，剔除。</td></tr>
-            <tr><td>etisalat 9-29 上线 U6GHz；du 商用 CPE 5Gbps</td><td>无线宽带</td><td>同事件，本期无新增，剔除。</td></tr>
-            <tr><td>GL.iNet 云帆 V7（Velica 7 / GL-VB7200BE）国内开售主路由 1,099 元</td><td>家庭路由器</td><td>同产品，本期无新增 SKU/价格信息，剔除。</td></tr>
-            <tr><td>Docomo HR03 2027 年 1 月下旬支持 Matter/Thread</td><td>家庭路由器</td><td>同预告，本期无新增，剔除。</td></tr>
-            <tr><td>印度 Minda × 经纬恒润合作协议</td><td>车载通信</td><td>同合作事件，本期无定点/量产新增，剔除。</td></tr>
-            <tr><td>上海海思 Hi3322V RISC-V 穿戴芯片（&lt;2 美元、星闪 2.0）</td><td>模组芯片</td><td>同产品，本期无新增，剔除。</td></tr>
-            <tr><td>Counterpoint Q3 模组出货 +14%、营收 +25%，存储短缺 2027 年底前不缓解</td><td>模组芯片</td><td>同一份报告；本期转载补充 Quectel 36.5% 份额、Cat 1 bis 近 60% 占比等细节，但属同一报告口径复述，无新增统计周期或口径修正，剔除。</td></tr>
-            <tr><td>韩国 UNIUNI SAVVY SPACE AI 获 CES 2027 Best of Innovation</td><td>企业动态</td><td>同事件，本期无新增，剔除。</td></tr>
-            <tr><td>FCC 拟现代化 UWB 规则；CSA 白皮书绑定 Aliro 智能锁</td><td>标准监管</td><td>同政策/标准进展，本期无新增文件或生效节点，剔除。</td></tr>
-            <tr><td>河北成为工信部 6G 部省协同试点首批省份、雄安示范区</td><td>标准监管</td><td>同政策事件，本期无新增，剔除。</td></tr>
-          </tbody>
-        </table>
-        <h3 class="sub-h">② 本期较上期更新</h3>
-        <p>无。本期 6 条品类动态均为上期未覆盖的新主体/新事件；上期报告条目本期无实质新增。</p>
-        <h3 class="sub-h">③ 窗口外纳入依据</h3>
-        <p>本期未将窗口外条目纳入正文。窗口外线索（Nordic 量产稿 12-10、EZVIZ 阿联酋 2025-08、甄鸿芯 6G 大会展示等）已列入“信息缺口”，未占正文条目。</p>
-        <p class="audit" data-audit="跨期去重">跨期去重台账｜上期：2026-12-28 期（11 条已推）｜比对范围：archive/2026-12-28.html 全部条目｜剔除：11 条｜更新：0 条｜窗口外：0 条纳入｜结论：本期无同产品、同事件、同报告新增，上期条目全部剔除；本期 6 条品类动态 + 2 份研究报告均为新线索。</p>
-      </div>
-    </section>
+<section class="sec" id="dedup">
+  <div class="sec-head"><span class="num">14</span><h2>跨期去重与窗口合规台账</h2><button class="toggle" aria-expanded="true">收起</button></div>
+  <div class="sec-body">
+    <h3 class="sub-h">① 本期剔除（上期已报、本期无实质新增）</h3>
+    <table class="dt">
+      <thead><tr><th>上期条目</th><th>上期期号</th><th>本期比对结论</th></tr></thead>
+      <tbody>
+        <tr><td>TCL X11 系列（X11 Pro / X11D Pro / X11D Ultra）预售</td><td>2026-12-29</td><td>无新价格、认证、开卖或渠道新增，剔除</td></tr>
+        <tr><td>印度 TRAI 11 月 FWA 电话用户（Jio 15.71M 等）</td><td>2026-12-29</td><td>同报告周期；核对 PIB 12-24 原始件无新增数据，剔除</td></tr>
+        <tr><td>LG Electronics India 进入 Vehicle Solutions 业务</td><td>2026-12-29</td><td>无新定点、量产节点或监管批准进展，剔除</td></tr>
+        <tr><td>广和通 FG670-EAU 通过欧盟 CE</td><td>2026-12-29</td><td>无新频段、客户或交付信息，剔除</td></tr>
+        <tr><td>Telit CMB100 嵌入式模组入驻 Mouser 备货</td><td>2026-12-29</td><td>与本期 FE910 为不同模组，无关联新增，剔除</td></tr>
+        <tr><td>Sequans eRedCap 芯片送样与 AT&amp;T 2027H2 商用节奏</td><td>2026-12-29</td><td>无时间表或客户更新，剔除</td></tr>
+        <tr><td>Omdia 全球 FWA 用户预测（2030 年 1.5 亿）</td><td>2026-12-29</td><td>同报告公开摘要复述，剔除</td></tr>
+        <tr><td>信通院《智能物联网技术与应用研究报告（2026 年）》</td><td>2026-12-29</td><td>无新版本或补充口径，剔除</td></tr>
+        <tr><td>Counterpoint Q3 模组出货/份额（12-25 转载补充口径）</td><td>2026-12-28 已剔</td><td>无新统计周期或口径修正，仍属同一报告复述，剔除</td></tr>
+      </tbody>
+    </table>
+    <h3 class="sub-h">② 本期较上期更新</h3>
+    <p>无。本期纳入条目与上期产品、事件、报告均不重叠。</p>
+    <h3 class="sub-h">③ 窗口外纳入依据</h3>
+    <table class="dt">
+      <thead><tr><th>条目</th><th>窗口外天数</th><th>纳入依据与下期处理</th></tr></thead>
+      <tbody>
+        <tr><td>Telit FE910C04-WW Verizon RedCap VoNR 认证（公告 12-16，认证完成于 11 月）</td><td>+7 天</td><td>RedCap 语音进入北美运营商认证体系的首个公开坐标；价值 ★★★★☆。30 天内若无第二家跟进或终端落地，不再重复列示。</td></tr>
+      </tbody>
+    </table>
+    <p class="audit" data-audit="跨期去重">跨期去重台账｜上期：2026-12-29（另比对 2026-12-28 已剔清单）｜比对范围：六品类动态 + 研究报告｜剔除：9 条｜更新：0 条｜窗口外：1 条｜结论：本期新增线索与上期无实质重叠，窗口外仅纳入 1 条高价值认证坐标。</p>
+  </div>
+</section>
 
     <footer class="rpt">
-      数据截止：2026-12-29 09:06 CST｜时区：Asia/Shanghai（UTC+8）｜生成时间：2026-12-29 09:09 CST<br>
-      本报告仅基于公开来源整理，事实、推断、预测分层标注；不构成投资建议。<br>
-      报告为独立 HTML 文件，请下载后本地归档；本系统不托管、不写入用户设备或云盘。
+      数据截止：2026-12-30 09:06 CST｜时区：Asia/Shanghai（UTC+8）｜生成时间：2026-12-30 09:10 CST<br>本报告仅基于公开来源整理，事实、推断、预测分层标注；不构成投资建议。<br>报告为独立 HTML 文件，请下载后本地归档；本系统不托管、不写入用户设备或云盘。
     </footer>
   </main>
 </div>
@@ -549,6 +485,7 @@ footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;
 </script>
 <script>
 (function(){
+  /* 外部链接一律新窗口打开，避免覆盖当前报告页；站内锚点不受影响 */
   document.querySelectorAll('a[href^="http"]').forEach(function(a){
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
