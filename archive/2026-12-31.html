@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球 IoT 市场每日资讯简报 2026-12-31</title>
+<style>
+:root{
+  --navy:#0e2438; --navy2:#1b3b56; --accent:#3d7ea6; --accent2:#6aa6c8;
+  --ink:#1c2b36; --muted:#5b6b78; --line:#dde4ea; --gray:#f4f6f8; --white:#fff;
+  --star:#b07d2b; --a:#1f7a4d; --b:#3d7ea6; --c:#8a6d3b; --d:#8c3a3a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gray);color:var(--ink);
+  font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
+a{color:var(--navy2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+
+/* header */
+.masthead{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:34px 0 26px}
+.masthead .kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);margin:0 0 10px}
+.masthead h1{margin:0 0 8px;font-size:30px;line-height:1.35;font-weight:600;letter-spacing:.01em}
+.masthead .sub{margin:0;color:#c8d6e2;font-size:14px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:22px}
+.meta div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:9px 12px}
+.meta dt{font-size:11px;letter-spacing:.06em;color:#9db6c9;margin:0 0 3px}
+.meta dd{margin:0;font-size:13px;color:#fff;line-height:1.5;word-break:break-word}
+
+/* toolbar */
+.toolbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);
+  backdrop-filter:blur(6px)}
+.toolbar .inner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0}
+#q{flex:1 1 260px;min-width:180px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;font-size:14px;background:#fff;color:var(--ink)}
+#q:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(61,126,166,.14)}
+.filters{display:flex;gap:6px}
+.filters button{border:1px solid var(--line);background:#fff;color:var(--muted);font-size:12px;padding:7px 11px;border-radius:6px;cursor:pointer}
+.filters button.on{background:var(--navy2);color:#fff;border-color:var(--navy2)}
+.btn{border:1px solid var(--line);background:#fff;color:var(--navy2);font-size:13px;padding:8px 13px;border-radius:6px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.hits{font-size:12px;color:var(--muted);min-width:76px}
+
+/* layout */
+.layout{display:grid;grid-template-columns:236px minmax(0,1fr);gap:28px;padding:28px 0 60px;align-items:start}
+nav.toc{position:sticky;top:64px;max-height:calc(100vh - 90px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 10px}
+nav.toc h4{margin:0 0 8px;padding:0 8px;font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:600}
+nav.toc a{display:block;padding:6px 8px;font-size:13px;color:var(--navy2);border-left:2px solid transparent;border-radius:0 4px 4px 0}
+nav.toc a:hover{background:var(--gray);text-decoration:none}
+nav.toc a.active{border-left-color:var(--accent);background:#eef4f8;color:var(--navy);font-weight:600}
+nav.toc .grp{margin:10px 8px 4px;font-size:11px;color:#93a3b0;letter-spacing:.08em}
+
+/* sections */
+main{min-width:0}
+section.sec{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:22px;overflow:hidden}
+.sec-head{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbfcfd,#f4f7fa)}
+.sec-head h2{margin:0;font-size:17px;font-weight:600;color:var(--navy);flex:1;line-height:1.4}
+.sec-head .num{font-size:11px;color:var(--accent);border:1px solid #cfe0ea;background:#f2f8fb;border-radius:4px;padding:2px 7px;letter-spacing:.04em}
+.toggle{border:none;background:none;color:var(--muted);font-size:12px;cursor:pointer;padding:2px 4px}
+.toggle:hover{color:var(--accent)}
+.sec-body{padding:6px 18px 18px}
+.sec.collapsed .sec-body{display:none}
+.sec-body>p{color:#33454f}
+
+/* items */
+.item{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;padding:14px 16px;margin:14px 0;background:#fff}
+.item h3{margin:0 0 8px;font-size:15.5px;font-weight:600;line-height:1.5;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chips span{font-size:11.5px;color:var(--muted);background:var(--gray);border:1px solid var(--line);border-radius:4px;padding:2px 7px;line-height:1.6}
+.chips .stars{color:var(--star);background:#fdf7ec;border-color:#f0e2c4}
+.chips .conf{font-weight:700}
+.chips .conf.a{color:var(--a);border-color:#bfe0cf;background:#f0faf5}
+.chips .conf.b{color:var(--b);border-color:#c9dfeb;background:#eff7fb}
+.chips .conf.c{color:var(--c);border-color:#e6d9bd;background:#fdf9ef}
+.chips .conf.d{color:var(--d);border-color:#e8c9c9;background:#fdf1f1}
+.chips .win{color:#8a3a3a;background:#fdf1f1;border-color:#e8c9c9;font-weight:600}
+.fact{margin:0 0 10px;color:#22323d}
+.spec{margin:0 0 10px;padding-left:18px;color:var(--muted);font-size:13.5px}
+.spec li{margin:2px 0}
+.impact,.watch{background:var(--gray);border-radius:6px;padding:9px 12px;margin:8px 0}
+.impact h4,.watch h4{margin:0 0 4px;font-size:12px;letter-spacing:.06em;color:var(--accent);font-weight:600}
+.impact p,.watch p{margin:0;font-size:13.5px;color:#2b3d49}
+.src{font-size:12px;color:var(--muted);margin-top:8px;word-break:break-all}
+.src a{color:var(--accent)}
+.empty{color:var(--muted);font-size:13.5px;background:var(--gray);border:1px dashed var(--line);border-radius:6px;padding:12px 14px;margin:12px 0}
+
+/* charts */
+.chart{margin:16px 0;border:1px solid var(--line);border-radius:6px;padding:12px;background:#fff}
+.chart svg{width:100%;height:auto;display:block}
+.cap{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.cap b{color:var(--navy2);font-weight:600}
+table.chart-table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:13px}
+table.chart-table th,table.chart-table td{border:1px solid var(--line);padding:7px 10px;text-align:left}
+table.chart-table th{background:var(--gray);color:var(--navy);font-weight:600}
+
+/* tables & callouts */
+table.dt{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
+table.dt th,table.dt td{border:1px solid var(--line);padding:8px 10px}
+table.dt th{background:var(--gray);color:var(--navy);text-align:left;font-weight:600}
+.note{border-left:3px solid var(--accent);background:#f2f8fb;padding:10px 14px;margin:12px 0;font-size:13.5px;color:#2b3d49}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;background:#eef4f8;color:var(--navy2);border:1px solid #d5e4ec;margin-right:4px}
+h3.sub-h{margin:18px 0 6px;font-size:14.5px;color:var(--navy);font-weight:600}
+footer.rpt{color:var(--muted);font-size:12px;text-align:center;padding:0 0 40px;line-height:1.8}
+
+@media (max-width:1000px){
+  .layout{grid-template-columns:1fr;gap:18px}
+  nav.toc{position:static;max-height:none;display:none}
+  .masthead h1{font-size:23px}
+}
+.audit{margin:12px 0 0;padding:7px 10px;border-left:3px solid var(--line);background:#fafbfc;color:var(--muted);font-size:12.5px;line-height:1.6;border-radius:0 4px 4px 0}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff}
+  .toolbar,nav.toc,.toggle,#top{display:none !important}
+  .layout{display:block;padding:0}
+  section.sec{border:1px solid #ccc;page-break-inside:auto;margin-bottom:14px}
+  .sec-body{display:block !important}
+  .sec-head{page-break-after:avoid;break-after:avoid}
+  .item{page-break-inside:auto;break-inside:auto}
+  .item .impact,.item .watch,.item .src,.item h3,.item .chips{page-break-inside:avoid;break-inside:avoid}
+  .audit{background:#fff;color:#333;border-left-color:#999}
+  h3.sub-h,table.dt,.chart,table.chart-table{page-break-inside:avoid;break-inside:avoid}
+  .masthead{background:#fff;color:#000;border-bottom:2px solid #0e2438;padding:0 0 14px}
+  .masthead .kick{color:#3d7ea6}
+  .masthead h1,.masthead .sub{color:#000}
+  .meta div{background:#fff;border-color:#ccc}
+  .meta dt{color:#555}
+  .meta dd{color:#000}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div id="top"></div>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="kick">Global IoT Competitive Intelligence</p>
+    <h1>全球 IoT 市场每日资讯简报</h1>
+    <p class="sub">2026-12-31 · 六大品类 · 48 小时新品 / 30 天研究报告 / 7 天动态</p>
+    <dl class="meta">
+      <div><dt>生成时间</dt><dd>2026-12-31 09:07 CST</dd></div>
+      <div><dt>数据截止</dt><dd>2026-12-31 09:06 CST</dd></div>
+      <div><dt>时区</dt><dd>Asia/Shanghai（UTC+8）</dd></div>
+      <div><dt>时间窗口</dt><dd>新品 48h：2026-12-29 09:06 — 2026-12-31 09:06；动态 7d：2026-12-24 09:06 — 2026-12-31 09:06；研究报告 30d：2026-12-01 09:06 — 2026-12-31 09:06</dd></div>
+      <div><dt>报告版本</dt><dd>v1.0</dd></div>
+      <div><dt>口径说明</dt><dd>一手官方优先；份额/价格均注口径；付费报告仅引用公开摘要</dd></div>
+    </dl>
+  </div>
+</header>
